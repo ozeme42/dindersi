@@ -6,10 +6,14 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, PartyPopper, Users, UserPlus, Trash2, Shuffle, Book, Library, ListTodo, Settings, UserCheck, GitBranch, Map } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { collection, getDocs, query, orderBy, where } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import type { UserProfile, Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { Loader2 } from "lucide-react";
+import {
+    getGameSetupInitialDataAction,
+    getGameSetupGuestStudentsAction,
+    getCourseUnitsForSetupAction,
+    getUnitTopicsForSetupAction,
+} from "@/app/teacher/smartboard/setup-actions";
 import { SelectionGrid } from "@/components/selection-grid";
 import { useToast } from "@/hooks/use-toast";
 import { Input } from "@/components/ui/input";
@@ -73,18 +77,13 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
   const fetchInitialData = useCallback(async () => {
     setIsLoading(true);
     try {
-        const [classesSnap, coursesSnap, studentsSnap] = await Promise.all([
-            getDocs(query(collection(db, 'classes'), orderBy('name'))),
-            getDocs(query(collection(db, 'courses'))),
-            getDocs(query(collection(db, 'users'), where('role', '==', 'guest')))
+        const [{ classes, courses }, students] = await Promise.all([
+            getGameSetupInitialDataAction(),
+            getGameSetupGuestStudentsAction(),
         ]);
-
-        const classes = classesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass));
-        const students = studentsSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
-        setAllClasses(classes);
-        setAllStudents(students);
-        setAllCourses(coursesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course)));
-        
+        setAllClasses(classes as SchoolClass[]);
+        setAllStudents(students as UserProfile[]);
+        setAllCourses(courses as Course[]);
     } catch (e) {
         console.error("Initial data fetch failed:", e);
         toast({ title: 'Hata', description: 'Gerekli veriler yüklenemedi.' });
@@ -135,10 +134,16 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
   const handleSelectCourse = async (courseId: string, courseName: string) => {
     setSelection(prev => ({ ...prev, courseId, courseName, unitId: '', unitName: '', topicId: '', topicName: '' }));
     setIsDataLoading(true);
-    const unitsRef = collection(db, `courses/${courseId}/units`);
-    const q = query(unitsRef, orderBy("title"));
-    const unitsSnapshot = await getDocs(q);
-    setUnits(unitsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Unit)));
+    const foundCourse = allCourses.find(c => c.id === courseId) || courses.find(c => c.id === courseId);
+    if (foundCourse && foundCourse.units && foundCourse.units.length > 0) {
+      setUnits(foundCourse.units);
+      setTopics([]);
+      setIsDataLoading(false);
+      handleNext();
+      return;
+    }
+    const loadedUnits = await getCourseUnitsForSetupAction(courseId);
+    setUnits(loadedUnits as Unit[]);
     setTopics([]);
     setIsDataLoading(false);
     handleNext();
@@ -146,11 +151,15 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
   
   const handleSelectUnit = async (unitId: string, unitName: string) => {
     setSelection(prev => ({...prev, unitId, unitName}));
+    const foundUnit = units.find(u => u.id === unitId);
+    if (foundUnit && foundUnit.topics && foundUnit.topics.length > 0) {
+      setTopics(foundUnit.topics);
+      handleNext();
+      return;
+    }
     setIsDataLoading(true);
-    const topicsRef = collection(db, `courses/${selection.courseId}/units/${unitId}/topics`);
-    const q = query(topicsRef, orderBy("title"));
-    const topicsSnapshot = await getDocs(q);
-    setTopics(topicsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Topic)));
+    const loadedTopics = await getUnitTopicsForSetupAction({ courseId: selection.courseId, unitId });
+    setTopics(loadedTopics as Topic[]);
     setIsDataLoading(false);
     handleNext();
   };

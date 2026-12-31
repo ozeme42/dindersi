@@ -3,8 +3,6 @@
 import { Suspense, useEffect, useState, useRef, useCallback } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { Loader2, ArrowLeft, BookOpen, Wand2, LayoutTemplate, Sparkles, StickyNote, Minus, Plus } from 'lucide-react';
-import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import type { Unit, Topic, ActivityItem } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -16,25 +14,7 @@ import { prepareNotebookSheetForIframe } from '@/lib/notebook-sheet-template';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary } from '@/lib/structured-summary';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
-
-async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
-    if (!topicId) return [];
-    try {
-        const q = query(collection(db, "activityItems"), where("topicId", "==", topicId), where("type", "==", "definition"));
-        const querySnapshot = await getDocs(q);
-        return querySnapshot.docs.map(doc => {
-            const item = doc.data() as ActivityItem;
-            return {
-                concept: item.content?.term || '',
-                definition: item.content?.definition || ''
-            };
-        }).filter(item => item.concept && item.definition);
-    } catch (error) {
-        console.error("Error fetching definitions for topic:", error);
-        return [];
-    }
-}
+import { getOzetPageDataAction } from '@/app/ozetler/actions';
 
 type ContentType = {
     title: string;
@@ -45,72 +25,16 @@ type ContentType = {
 
 async function getContent(courseId: string, unitId: string, topicId?: string): Promise<ContentType | null> {
     try {
-        let title = '';
-        let htmlContent = '';
-        let conceptDefinitions: { concept: string; definition: string }[] = [];
-        let notes: string[] = [];
-        const targetId = topicId || unitId;
-
-        // 1. Önce statik HTML dosyasından anında oku (0ms gecikme)
-        try {
-            const staticRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
-            if (staticRes.ok) {
-                const text = await staticRes.text();
-                if (text && text.trim().length > 0) {
-                    htmlContent = text;
-                }
-            }
-        } catch (staticErr) {}
-
-        if (topicId) {
-            const docRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-            const docSnap = await getDoc(docRef);
-            if (docSnap.exists()) {
-                const data = docSnap.data() as Topic;
-                title = data.title || 'Konu Özeti';
-                if (!htmlContent) htmlContent = data.htmlContent || '';
-                conceptDefinitions = await getDefinitionsForTopic(topicId);
-                notes = data.writingContent?.notes || [];
-            }
-        } else {
-            const unitRef = doc(db, 'courses', courseId, 'units', unitId);
-            const unitSnap = await getDoc(unitRef);
-            if (unitSnap.exists()) {
-                const data = unitSnap.data() as Unit;
-                title = data.title || 'Ünite Özeti';
-                htmlContent = data.htmlContent || '';
-
-                const topicsSnap = await getDocs(query(collection(db, 'courses', courseId, 'units', unitId, 'topics')));
-                const sortedTopics = topicsSnap.docs
-                    .map(d => ({ ...d.data() as Topic, id: d.id }))
-                    .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
-
-                for (const tData of sortedTopics) {
-                    const tTitle = tData.title || 'Konu';
-                    
-                    const defs = await getDefinitionsForTopic(tData.id);
-                    if (defs.length > 0) {
-                        conceptDefinitions.push({ concept: '[BAŞLIK]', definition: tTitle });
-                        conceptDefinitions = [...conceptDefinitions, ...defs];
-                    }
-                    
-                    if (tData.writingContent?.notes && tData.writingContent.notes.length > 0) {
-                        notes.push(`[BAŞLIK] ${tTitle.toUpperCase()}`);
-                        notes = [...notes, ...tData.writingContent.notes];
-                    }
-                }
-            }
-        }
-        
+        const res = await getOzetPageDataAction(courseId, unitId, topicId || null);
+        if (!res.success || !res.data) return null;
+        const { title, htmlContent, conceptDefinitions, notes } = res.data;
         if (!htmlContent && conceptDefinitions.length === 0 && notes.length === 0) return null;
-        
         return { title, htmlContent, conceptDefinitions, notes };
     } catch (e) {
         console.error("Error fetching content:", e);
         return null;
     }
 }
-
 
 function UnitOzetDisplayPage() {
     const searchParams = useSearchParams();

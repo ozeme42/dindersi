@@ -28,8 +28,7 @@ import {
 import { Alert, AlertTitle } from "@/components/ui/alert";
 import type { Announcement } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { db } from "@/lib/firebase";
-import { collection, query, where, orderBy, onSnapshot, Timestamp } from "firebase/firestore";
+
 
 
 function CreateAnnouncementDialog({ isOpen, onOpenChange, onCreated, category }: { isOpen: boolean; onOpenChange: (open: boolean) => void; onCreated: () => void; category: 'general' | 'exam' }) {
@@ -113,40 +112,53 @@ export function AnnouncementsSection({ category }: { category: 'general' | 'exam
     const { toast } = useToast();
     const [isCreateOpen, setIsCreateOpen] = useState(false);
 
-    useEffect(() => {
-        setIsLoading(true);
-        const q = query(
-            collection(db, 'announcements'), 
-            where('category', '==', category), 
-            orderBy('createdAt', 'desc')
-        );
-
-        const unsubscribe = onSnapshot(q, (querySnapshot) => {
-            const fetchedAnnouncements: Announcement[] = [];
-            querySnapshot.forEach((doc) => {
-                const data = doc.data();
-                fetchedAnnouncements.push({
-                    id: doc.id,
-                    ...data,
-                    createdAt: (data.createdAt as Timestamp)?.toDate().toISOString() || new Date().toISOString(),
-                } as Announcement);
-            });
-            setAnnouncements(fetchedAnnouncements);
-            setIsLoading(false);
-            setError(null);
-        }, (err) => {
-            console.error("Error fetching announcements in real-time: ", err);
-            setError("Duyurular yüklenirken bir hata oluştu.");
-            setIsLoading(false);
-        });
-
-        return () => unsubscribe();
+    const loadAnnouncements = useCallback(async (silent = false) => {
+        if (!silent) setIsLoading(true);
+        try {
+            const result = await getAnnouncements(category);
+            if (result.success && Array.isArray(result.data)) {
+                setAnnouncements(result.data as Announcement[]);
+                setError(null);
+            } else if (!silent) {
+                setError(result.error || "Duyurular yüklenirken bir hata oluştu.");
+            }
+        } catch (err) {
+            console.error("Error fetching announcements: ", err);
+            if (!silent) setError("Duyurular yüklenirken bir hata oluştu.");
+        } finally {
+            if (!silent) setIsLoading(false);
+        }
     }, [category]);
+
+    useEffect(() => {
+        loadAnnouncements();
+    }, [loadAnnouncements]);
+
+    // Sekmeye geri dönüldüğünde duyuruları sessizce tazele (en fazla 30 sn'de bir).
+    useEffect(() => {
+        let lastRefreshAt = Date.now();
+        const maybeRefresh = () => {
+            if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
+            if (Date.now() - lastRefreshAt < 30_000) return;
+            lastRefreshAt = Date.now();
+            void loadAnnouncements(true);
+        };
+        const onVisibility = () => {
+            if (document.visibilityState === 'visible') maybeRefresh();
+        };
+        window.addEventListener('focus', maybeRefresh);
+        document.addEventListener('visibilitychange', onVisibility);
+        return () => {
+            window.removeEventListener('focus', maybeRefresh);
+            document.removeEventListener('visibilitychange', onVisibility);
+        };
+    }, [loadAnnouncements]);
 
     const handleDelete = async (id: string) => {
         const result = await deleteAnnouncement(id);
         if (result.success) {
             toast({ title: "Başarılı", description: "Duyuru silindi." });
+            setAnnouncements((prev) => prev.filter((a) => a.id !== id));
         } else {
             toast({ title: "Hata", description: result.error, variant: 'destructive' });
         }
@@ -236,7 +248,7 @@ export function AnnouncementsSection({ category }: { category: 'general' | 'exam
                     </Button>
                 </div>
             }
-             <CreateAnnouncementDialog isOpen={isCreateOpen} onOpenChange={setIsCreateOpen} onCreated={() => {}} category={category} />
+             <CreateAnnouncementDialog isOpen={isCreateOpen} onOpenChange={setIsCreateOpen} onCreated={loadAnnouncements} category={category} />
         </Card>
     );
 }

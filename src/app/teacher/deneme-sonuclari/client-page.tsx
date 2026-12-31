@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { format, isValid } from 'date-fns';
 import { tr } from 'date-fns/locale';
@@ -36,6 +36,7 @@ import {
     type ExamResultOverviewItem,
     type ExamResultsOverviewData,
 } from './actions';
+import { useCachedAction } from '@/hooks/use-cached-action';
 
 type SortKey = 'recent' | 'title' | 'participation' | 'success';
 
@@ -88,34 +89,14 @@ function successTone(rate: number | null) {
 }
 
 export function ExamResultsClientPage() {
-    const [data, setData] = useState<ExamResultsOverviewData | null>(null);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null);
+    const { data, error, isLoading, isRefreshing, refresh } = useCachedAction<ExamResultsOverviewData>({
+        cacheKey: 'teacher-exam-overview',
+        fetcher: getTeacherExamResultsOverview,
+    });
     const [searchQuery, setSearchQuery] = useState('');
     const [classFilter, setClassFilter] = useState('all');
     const [sortBy, setSortBy] = useState<SortKey>('recent');
     const [onlyWithResults, setOnlyWithResults] = useState(false);
-
-    const fetchResults = useCallback(async () => {
-        setIsLoading(true);
-        setError(null);
-        try {
-            const result = await getTeacherExamResultsOverview();
-            if (result.success && result.data) {
-                setData(result.data);
-            } else {
-                setError(result.error || 'Deneme sonuçları yüklenemedi.');
-            }
-        } catch (err: any) {
-            setError(err?.message || 'Deneme sonuçları yüklenemedi.');
-        } finally {
-            setIsLoading(false);
-        }
-    }, []);
-
-    useEffect(() => {
-        fetchResults();
-    }, [fetchResults]);
 
     const exams = data?.exams || [];
 
@@ -194,6 +175,15 @@ export function ExamResultsClientPage() {
             rightActions={
                 <div className="flex flex-wrap items-center gap-2">
                     <Button
+                        type="button"
+                        variant="outline"
+                        onClick={() => void refresh()}
+                        disabled={isRefreshing}
+                        className="h-11 touch-manipulation rounded-xl border-slate-200 bg-white px-4 font-bold text-slate-700 hover:bg-slate-50 cursor-pointer"
+                    >
+                        <RotateCcw className={cn('mr-1.5 h-4 w-4', isRefreshing && 'animate-spin')} /> Yenile
+                    </Button>
+                    <Button
                         asChild
                         variant="outline"
                         className="h-11 touch-manipulation rounded-xl border-indigo-200 bg-white px-4 font-bold text-indigo-700 hover:bg-indigo-50 cursor-pointer"
@@ -223,7 +213,7 @@ export function ExamResultsClientPage() {
                             type="button"
                             variant="outline"
                             size="sm"
-                            onClick={fetchResults}
+                            onClick={() => void refresh()}
                             className="h-10 rounded-xl border-rose-200 bg-white font-bold text-rose-700 hover:bg-rose-100 cursor-pointer"
                         >
                             <RotateCcw className="mr-1.5 h-4 w-4" /> Tekrar Dene

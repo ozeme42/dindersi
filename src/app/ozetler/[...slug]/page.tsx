@@ -12,9 +12,7 @@ import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import Link from 'next/link';
-import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { getOzetPageDataAction } from '../actions';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { SketchnoteNotesViewer } from '@/components/sketchnote-notes-viewer';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
@@ -26,24 +24,6 @@ import { isGameVisibleForUser } from '@/lib/game-visibility';
 import { SummaryVisualEditorToolbar } from '@/components/summary-visual-editor-toolbar';
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary, serializeStructuredSummaryToHtml } from '@/lib/structured-summary';
-
-async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
-    if (!topicId) return [];
-    try {
-        const q = query(collection(db, "activityItems"), where("topicId", "==", topicId), where("type", "==", "definition"));
-        const querySnapshot = await getDocs(q);
-        return querySnapshot.docs.map(doc => {
-            const item = doc.data() as any;
-            return {
-                concept: item.content?.term || '',
-                definition: item.content?.definition || ''
-            };
-        }).filter((item: any) => item.concept && item.definition);
-    } catch (error) {
-        console.error("Error fetching definitions for topic:", error);
-        return [];
-    }
-}
 
 // --- ARKA PLAN ---
 const MagnificentLightBackground = () => (
@@ -307,136 +287,17 @@ function OzetDisplayPage() {
             }
 
             try {
-                const docRef = topicId && topicId !== 'undefined'
-                    ? doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId)
-                    : doc(db, 'courses', courseId, 'units', unitId);
-                
-                const [docSnap, courseSnap] = await Promise.all([
-                    getDoc(docRef),
-                    getDoc(doc(db, 'courses', courseId))
-                ]);
-
+                const res = await getOzetPageDataAction(
+                    courseId,
+                    unitId,
+                    topicId && topicId !== 'undefined' ? topicId : null
+                );
                 if (!isMounted) return;
-
-                if (!docSnap.exists()) {
-                    const targetId = (topicId && topicId !== 'undefined') ? topicId : unitId;
-                    let foundTitle = (topicId && topicId !== 'undefined') ? 'Konu Özeti' : 'Ünite Özeti';
-                    let courseTitle = 'Ders';
-
-                    try {
-                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-                        if (mRes.ok) {
-                            const manifest = await mRes.json();
-                            for (const g of manifest.classGroups || []) {
-                                for (const c of g.courses || []) {
-                                    if (c.id === courseId) courseTitle = c.title;
-                                    for (const u of c.units || []) {
-                                        if (u.id === targetId) foundTitle = u.title;
-                                        for (const t of u.topics || []) {
-                                            if (t.id === targetId) { foundTitle = t.title; break; }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    } catch (mErr) {}
-
-                    let htmlContent = '';
-                    try {
-                        const ozRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
-                        if (ozRes.ok) htmlContent = await ozRes.text();
-                    } catch (ozErr) {}
-
-                    let conceptDefinitions: { concept: string; definition: string }[] = [];
-                    let notes: string[] = [];
-                    try {
-                        const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${targetId}.json`);
-                        if (yRes.ok) {
-                            const yData = await yRes.json();
-                            notes = yData.notes || [];
-                            if (Array.isArray(yData.conceptDefinitions)) {
-                                conceptDefinitions = yData.conceptDefinitions;
-                            }
-                        }
-                    } catch (yErr) {}
-
-                    if (!isMounted) return;
-
-                    if (htmlContent || conceptDefinitions.length > 0 || notes.length > 0) {
-                        setContent({
-                            title: foundTitle,
-                            courseName: courseTitle,
-                            htmlContent,
-                            conceptDefinitions,
-                            notes,
-                            unitId,
-                            courseId
-                        });
-                        setIsLoading(false);
-                        return;
-                    }
-
-                    setError("İçerik bulunamadı.");
-                    setIsLoading(false);
-                    return;
-                }
-
-                const data = docSnap.data();
-                const courseData = courseSnap.data();
-
-                let conceptDefinitions: { concept: string; definition: string }[] = [];
-                let notes: string[] = [];
-
-                if (!topicId || topicId === 'undefined') {
-                    const topicsSnap = await getDocs(query(collection(db, 'courses', courseId, 'units', unitId, 'topics')));
-                    if (!isMounted) return;
-
-                    const sortedTopics = topicsSnap.docs
-                        .map(d => ({ id: d.id, ...d.data() as any }))
-                        .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
-
-                    for (const tData of sortedTopics) {
-                        const tTitle = tData.title || 'Konu';
-                        const defs = await getDefinitionsForTopic(tData.id);
-                        if (!isMounted) return;
-
-                        if (defs.length > 0) {
-                            conceptDefinitions.push({ concept: '[BAŞLIK]', definition: tTitle });
-                            conceptDefinitions = [...conceptDefinitions, ...defs];
-                        }
-                        if (tData.writingContent?.notes && tData.writingContent.notes.length > 0) {
-                            notes.push(`[BAŞLIK] ${tTitle.toUpperCase()}`);
-                            notes = [...notes, ...tData.writingContent.notes];
-                        }
-                    }
+                if (res.success && res.data) {
+                    setContent(res.data);
                 } else {
-                    conceptDefinitions = await getDefinitionsForTopic(topicId);
-                    if (!isMounted) return;
-                    notes = data.writingContent?.notes || [];
+                    setError(res.error || "İçerik bulunamadı.");
                 }
-
-                const targetId = (topicId && topicId !== 'undefined') ? topicId : unitId;
-                let finalHtml = data.htmlContent || '';
-                try {
-                    const staticRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
-                    if (staticRes.ok) {
-                        const text = await staticRes.text();
-                        if (text && text.trim().length > 0) {
-                            finalHtml = text;
-                        }
-                    }
-                } catch (staticErr) {}
-
-                if (isMounted) {
-                    setContent({ 
-                        title: data.title || 'İsimsiz İçerik', 
-                        htmlContent: finalHtml || '<p class="text-center p-10">Özet içeriği bulunmuyor.</p>', 
-                        courseName: courseData?.title || 'Ders',
-                        conceptDefinitions,
-                        notes
-                    });
-                }
-
             } catch (e: any) {
                 if (isMounted) setError("Sunucu hatası oluştu.");
             } finally {

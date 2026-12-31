@@ -11,12 +11,52 @@ import type { CategorizationGameData, ActivityItem } from "@/lib/types";
 import fs from 'fs/promises';
 import path from 'path';
 import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
-import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+import {
+    ensureContainerCurriculumFresh,
+    isStaticCurriculumSyncHealthy,
+    readCurriculumJsonCached,
+    recordCurriculumUpdate,
+} from '@/lib/live-curriculum-sync';
 
 const ACTIVITIES_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activities');
 const ACTIVITY_ITEMS_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
 const ACTIVITY_ITEMS_LEGACY_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activity-items');
 const ACTIVITY_COUNTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
+
+/**
+ * Bir konunun etkinlik öğelerini statik dosyadan (mtime önbellekli, 0 Firestore okuması)
+ * döner; dosya yoksa ve statik senkronizasyon sağlıksızsa Admin SDK fallback çalışır.
+ */
+export async function getTopicActivityItemsAction(topicId: string): Promise<ActivityItem[]> {
+    if (!topicId) return [];
+    await ensureContainerCurriculumFresh().catch(() => false);
+    const safeTopicId = sanitizePathSegment(topicId);
+    const staticList = await readCurriculumJsonCached<any[]>(`activityItems/${safeTopicId}.json`);
+    if (Array.isArray(staticList)) {
+        return staticList.map((item: any) => ({
+            ...item,
+            createdAt: item?.createdAt || new Date(0).toISOString(),
+        })) as ActivityItem[];
+    }
+    if (isStaticCurriculumSyncHealthy()) {
+        return [];
+    }
+    try {
+        const adminDb = getAdminDb();
+        const snap = await adminDb.collection('activityItems').where('topicId', '==', topicId).get();
+        return snap.docs.map((d) => {
+            const data = serializeFirestoreData(d.data() as any) as any;
+            return {
+                id: d.id,
+                ...data,
+                createdAt: data?.createdAt || new Date(0).toISOString(),
+            } as ActivityItem;
+        });
+    } catch (error) {
+        console.warn('getTopicActivityItemsAction warning:', error);
+        return [];
+    }
+}
 
 let activityCountsWriteQueue: Promise<void> = Promise.resolve();
 

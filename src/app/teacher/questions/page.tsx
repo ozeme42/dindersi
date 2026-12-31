@@ -79,14 +79,13 @@ import {
 } from "@/components/ui/accordion";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
-import { db } from "@/lib/firebase";
-import { collection, doc, getDoc, getDocs, query, orderBy, where, Timestamp } from "firebase/firestore";
 import type { Question, Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useToast } from "@/hooks/use-toast";
 import { AIGenerationDialog } from "@/components/ai-generation-dialog";
 import { BulkImportDialog } from "@/components/bulk-import-dialog";
 import { cn } from "@/lib/utils";
-import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import { invalidateClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import { getContentTreeAction } from "@/app/teacher/smartboard/setup-actions";
 import { useCurriculumAutoRefresh } from "@/hooks/use-curriculum-auto-refresh";
 import {
     saveQuestion,
@@ -96,7 +95,9 @@ import {
     saveBulkQuestions,
     saveGeneratedQuestions,
     syncAllQuestionBankFiles,
+    getTopicQuestionsAction,
 } from "./actions";
+import { getTopicSourceTextAction } from "@/app/teacher/source-texts/actions";
 import { Checkbox } from "@/components/ui/checkbox";
 import { QuestionEditorDialog } from "@/components/question-editor-dialog";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -349,93 +350,11 @@ export default function ExamQuestionBankPage() {
     const fetchInitialTree = useCallback(async (silent = false) => {
         if (!silent) setIsLoading(true);
         try {
-            const [manifestRes, countsRes, classesSnapshot] = await Promise.all([
-                fetchCurriculumFresh('/curriculum/manifest.json'),
-                fetchCurriculumFresh('/curriculum/question-counts.json').catch(() => null),
-                getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc"))).catch(() => null)
-            ]);
-
-            let mData: any = null;
-            if (manifestRes.ok) {
-                mData = await manifestRes.json();
-            }
-
-            let countsMap: Record<string, number> = {};
-            if (countsRes && countsRes.ok) {
-                try {
-                    countsMap = await countsRes.json();
-                } catch (e) {}
-            }
-            setTopicCounts(countsMap);
-
-            const firestoreClasses = classesSnapshot 
-                ? classesSnapshot.docs.map(d => ({ id: d.id, ...d.data() } as SchoolClass))
-                : [];
-
-            let classesList: SchoolClass[] = [];
-            const classIdToNameMap = new Map<string, string>();
-            const gradeNameToClassIdMap = new Map<string, string>();
-
-            if (firestoreClasses.length > 0) {
-                classesList = firestoreClasses.map(c => ({
-                    ...c,
-                    name: c.name.includes('Sınıf') ? c.name : `${c.name}. Sınıf`
-                }));
-                firestoreClasses.forEach(c => {
-                    const formattedName = c.name.includes('Sınıf') ? c.name : `${c.name}. Sınıf`;
-                    classIdToNameMap.set(c.id, formattedName);
-                    const grade = c.name.replace(/[^0-9]/g, '');
-                    if (grade) {
-                        gradeNameToClassIdMap.set(grade, c.id);
-                        gradeNameToClassIdMap.set(c.name, c.id);
-                    }
-                });
-            } else if (mData?.classGroups) {
-                classesList = mData.classGroups.map((cg: any) => ({
-                    id: cg.name,
-                    name: `${cg.name}. Sınıf`,
-                    grade: cg.name,
-                    branches: ['A', 'B', 'C', 'D'],
-                    createdAt: new Date().toISOString()
-                }));
-                classesList.forEach(c => {
-                    classIdToNameMap.set(c.id, c.name);
-                    gradeNameToClassIdMap.set(c.id, c.id);
-                });
-            }
-
-            const coursesList: EnrichedCourse[] = [];
-            if (mData?.classGroups) {
-                for (const cg of mData.classGroups) {
-                    const classId = gradeNameToClassIdMap.get(cg.name) || cg.name;
-                    const className = classIdToNameMap.get(classId) || `${cg.name}. Sınıf`;
-
-                    for (const c of cg.courses || []) {
-                        coursesList.push({
-                            id: c.id,
-                            title: c.title,
-                            classId: classId,
-                            className: className,
-                            isTeacherOnly: false,
-                            units: (c.units || []).map((u: any) => ({
-                                id: u.id,
-                                title: u.title,
-                                courseId: c.id,
-                                topics: (u.topics || []).map((t: any) => ({
-                                    id: t.id,
-                                    title: t.title,
-                                    unitId: u.id,
-                                    sourceText: t.sourceText || '',
-                                }))
-                            }))
-                        } as EnrichedCourse);
-                    }
-                }
-            }
-
+            const { classes, courses, counts } = await getContentTreeAction('question-counts.json');
+            setTopicCounts(counts || {});
             setAllData({
-                classes: classesList,
-                courses: coursesList,
+                classes: classes as SchoolClass[],
+                courses: courses as EnrichedCourse[],
             });
         } catch (error) {
             console.error("Error fetching curriculum tree:", error);
@@ -525,39 +444,7 @@ export default function ExamQuestionBankPage() {
         if (!topicId) return;
         if (!silent) setIsQuestionsLoading(true);
         try {
-            const qRef = query(collection(db, "questions"), where("topicId", "==", topicId));
-            let fetchedQuestions: Question[] = [];
-
-            try {
-                const snap = await getDocs(qRef);
-                fetchedQuestions = snap.docs.map(doc => {
-                    const data = doc.data();
-                    const createdAt = (data.createdAt as Timestamp)?.toDate?.()?.toISOString?.() || 
-                        (typeof data.createdAt === 'string' ? data.createdAt : new Date(0).toISOString());
-                    return {
-                        ...data,
-                        id: doc.id,
-                        createdAt,
-                    } as Question;
-                });
-            } catch (queryErr) {
-                console.warn("Firestore query error:", queryErr);
-            }
-
-            if (fetchedQuestions.length === 0 && (topicCountsRef.current[topicId] || 0) > 0) {
-                try {
-                    const staticRes = await fetchCurriculumFresh(`/curriculum/questions/${topicId}.json`);
-                    if (staticRes.ok) {
-                        const staticList = await staticRes.json();
-                        fetchedQuestions = staticList.map((q: any) => ({
-                            ...q,
-                            createdAt: q.createdAt || new Date(0).toISOString(),
-                        }));
-                    }
-                } catch (err) {
-                    console.warn("Could not load static questions:", err);
-                }
-            }
+            const fetchedQuestions = await getTopicQuestionsAction(topicId);
 
             setQuestions(fetchedQuestions);
             setTopicCounts(prev => ({ ...prev, [topicId]: fetchedQuestions.length }));
@@ -577,14 +464,7 @@ export default function ExamQuestionBankPage() {
         }
         setIsSourceTextLoading(true);
         try {
-            const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-            const snap = await getDoc(topicRef);
-            if (snap.exists()) {
-                const data = snap.data();
-                setTopicSourceText(data.sourceText || '');
-            } else {
-                setTopicSourceText('');
-            }
+            setTopicSourceText(await getTopicSourceTextAction({ courseId, unitId, topicId }));
         } catch (err) {
             console.warn("Could not fetch topic source text:", err);
             setTopicSourceText('');

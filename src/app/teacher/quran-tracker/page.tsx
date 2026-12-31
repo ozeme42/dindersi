@@ -2,8 +2,7 @@
 
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import Link from 'next/link';
-import { db } from '@/lib/firebase';
-import { collection, getDocs, query, orderBy } from 'firebase/firestore';
+import { getGameSetupClassesAction } from '@/app/teacher/smartboard/setup-actions';
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import {
@@ -295,9 +294,8 @@ export default function QuranTrackerPage() {
         const fetchClasses = async () => {
             setIsLoadingClasses(true);
             try {
-                const snap = await getDocs(query(collection(db, 'classes'), orderBy('name')));
-                const cls = snap.docs.map(d => ({ id: d.id, ...d.data() }) as SchoolClass);
-                setAllClasses(cls);
+                const cls = await getGameSetupClassesAction();
+                setAllClasses(cls as SchoolClass[]);
 
                 // Sınıf ve şube ilk başta seçili gelmeyecek; öğretmen kendisi seçecek
             } catch (err) {

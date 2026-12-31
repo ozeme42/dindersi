@@ -8,8 +8,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { db } from '@/lib/firebase';
-import { collection, getDocs, query, where, orderBy } from 'firebase/firestore';
+import { getGameSetupClassesAction, getGameSetupGuestStudentsAction } from '@/app/teacher/smartboard/setup-actions';
 import type { SchoolClass, UserProfile } from '@/lib/types';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Label } from '@/components/ui/label';
@@ -313,13 +312,13 @@ export function PresentationWheelModal({
         const fetchInitialData = async () => {
             setIsLoadingData(true);
             try {
-                const [classesSnap, studentsSnap] = await Promise.all([
-                    getDocs(query(collection(db, 'classes'), orderBy('name'))),
-                    getDocs(query(collection(db, 'users'), where('role', '==', 'guest')))
+                const [classesRaw, studentsRaw] = await Promise.all([
+                    getGameSetupClassesAction(),
+                    getGameSetupGuestStudentsAction(),
                 ]);
 
-                const loadedClasses = classesSnap.docs.map(d => ({ id: d.id, ...d.data() } as SchoolClass));
-                const loadedStudents = studentsSnap.docs.map(d => ({ uid: d.id, ...d.data() } as UserProfile));
+                const loadedClasses = (classesRaw as SchoolClass[]).slice().sort((a, b) => String(a.name || '').localeCompare(String(b.name || ''), 'tr', { numeric: true }));
+                const loadedStudents = studentsRaw as UserProfile[];
 
                 cachedClasses = loadedClasses;
                 cachedStudents = loadedStudents;

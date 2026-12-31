@@ -3,6 +3,7 @@
 import { getAdminDb } from '@/lib/firebase-admin';
 import { FieldValue } from 'firebase-admin/firestore';
 import { requireTeacher, commitBatchInChunks } from '@/lib/server-auth';
+import { ensureContainerCurriculumFresh, readCurriculumManifestCached } from '@/lib/live-curriculum-sync';
 
 type ScoreUpdate = {
     userId: string;

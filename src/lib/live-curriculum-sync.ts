@@ -1,5 +1,6 @@
 import fs from 'fs/promises';
 import path from 'path';
+import { FieldPath } from 'firebase-admin/firestore';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { sanitizePathSegment, serializeFirestoreData } from '@/lib/server-auth';
 import { deduplicateStudents } from '@/lib/utils';
@@ -15,7 +16,10 @@ const SYNC_VERSION_DOC_ID = 'curriculumSyncVersion';
 // How often a running server instance checks Firestore for new edits.
 // 1 tiny Firestore document read per cooldown window (shared across concurrent requests).
 // Teacher saves bypass this via the explicit force path so edits still appear immediately.
-const FRESH_CHECK_COOLDOWN_MS = 5 * 60_000;
+const FRESH_CHECK_COOLDOWN_MS = 60_000;
+// Dosya sistemi salt-okunur ise (ör. serverless deploy) sürekli başarısız yazma
+// denemesi yapıp Firestore okumalarını artırmamak için daha uzun bekle.
+const READONLY_RETRY_COOLDOWN_MS = 10 * 60_000;
 
 export interface DirtySyncInput {
     questions?: string[];
@@ -23,6 +27,8 @@ export interface DirtySyncInput {
     flows?: string[];
     ozetler?: string[];
     yazilacaklar?: string[];
+    examQuestions?: string[];
+    autoExams?: boolean;
     manifest?: boolean;
     sourceTexts?: boolean;
     guestStudents?: boolean;
@@ -39,11 +45,13 @@ interface CurriculumSyncDoc {
     classesUpdatedAt?: number;
     extraPagesUpdatedAt?: number;
     classTestsUpdatedAt?: number;
+    autoExamsUpdatedAt?: number;
     questions?: Record<string, number>;
     activities?: Record<string, number>;
     flows?: Record<string, number>;
     ozetler?: Record<string, number>;
     yazilacaklar?: Record<string, number>;
+    examQuestions?: Record<string, number>;
 }
 
 let versionWriteQueue: Promise<number> = Promise.resolve(0);
@@ -52,6 +60,37 @@ let lastFreshCheckAt = 0;
 let freshCheckPromise: Promise<boolean> | null = null;
 let cachedManifestState: { mtimeMs: number; data: any } | null = null;
 const cachedJsonFiles = new Map<string, { mtimeMs: number; data: any }>();
+const cachedTextFiles = new Map<string, { mtimeMs: number; text: string }>();
+// Set when writing synced curriculum files to disk fails (e.g. read-only cloud FS).
+// When true, callers must keep comparing against live Firestore data for freshness.
+let staticSyncWriteFailed = false;
+let writabilityProbed = false;
+
+/**
+ * Sunucu ilk açıldığında curriculum klasörüne yazılabiliyor mu diye bir kez dener.
+ * Salt-okunur ortamda (serverless/App Hosting) baştan canlı Firestore moduna geçilir;
+ * böylece ilk 60 saniyede bayat statik içerik gösterilmez.
+ */
+async function probeStaticWritability(): Promise<void> {
+    if (writabilityProbed) return;
+    writabilityProbed = true;
+    try {
+        const probePath = path.join(CURRICULUM_DIR, `.write-probe-${process.pid}`);
+        await fs.writeFile(probePath, 'ok', 'utf-8');
+        await fs.unlink(probePath).catch(() => {});
+    } catch {
+        staticSyncWriteFailed = true;
+    }
+}
+
+/**
+ * Whether this server instance can persist synced curriculum files to its local disk.
+ * On writable hosts (local dev / persistent container) static files are authoritative
+ * after `ensureContainerCurriculumFresh()`. On read-only hosts we fall back to live reads.
+ */
+export function isStaticCurriculumSyncHealthy(): boolean {
+    return !staticSyncWriteFailed;
+}
 
 /**
  * Reads `public/curriculum/manifest.json` with mtime-based caching so the manifest is never stale
@@ -77,6 +116,25 @@ export async function readCurriculumManifestCached(): Promise<any | null> {
  * Reads any static JSON file under `public/curriculum` with mtime-based caching.
  * Returns null when the file does not exist or cannot be parsed.
  */
+/**
+ * Reads any text file under `public/curriculum` (e.g. HTML summaries) with mtime-based caching.
+ */
+export async function readCurriculumTextCached(relativePath: string): Promise<string | null> {
+    const filePath = path.join(CURRICULUM_DIR, relativePath);
+    try {
+        const stat = await fs.stat(filePath);
+        const cached = cachedTextFiles.get(filePath);
+        if (cached && cached.mtimeMs === stat.mtimeMs) {
+            return cached.text;
+        }
+        const text = await fs.readFile(filePath, 'utf-8');
+        cachedTextFiles.set(filePath, { mtimeMs: stat.mtimeMs, text });
+        return text;
+    } catch {
+        return null;
+    }
+}
+
 export async function readCurriculumJsonCached<T = any>(relativePath: string): Promise<T | null> {
     const filePath = path.join(CURRICULUM_DIR, relativePath);
     try {
@@ -203,8 +261,9 @@ export async function recordCurriculumUpdate(input: DirtySyncInput): Promise<voi
         if (input.classes) payload.classesUpdatedAt = now;
         if (input.extraPages) payload.extraPagesUpdatedAt = now;
         if (input.classTests) payload.classTestsUpdatedAt = now;
+        if (input.autoExams) payload.autoExamsUpdatedAt = now;
 
-        const addMap = (key: keyof Omit<DirtySyncInput, 'manifest' | 'sourceTexts' | 'guestStudents' | 'classes' | 'extraPages' | 'classTests'>) => {
+        const addMap = (key: 'questions' | 'activities' | 'flows' | 'ozetler' | 'yazilacaklar' | 'examQuestions') => {
             const list = input[key];
             if (!list || list.length === 0) return;
             const cleanIds: string[] = [];
@@ -226,6 +285,7 @@ export async function recordCurriculumUpdate(input: DirtySyncInput): Promise<voi
         addMap('flows');
         addMap('ozetler');
         addMap('yazilacaklar');
+        addMap('examQuestions');
 
         const batch = adminDb.batch();
         batch.set(adminDb.collection(SYNC_COLLECTION).doc(SYNC_DOC_ID), payload, { merge: true });
@@ -403,6 +463,19 @@ async function syncDirtyTopicItemsFromFirestore(
     const dirtyFlows = getNewerIds(syncDoc.flows);
     const dirtyOzetler = getNewerIds(syncDoc.ozetler);
     const dirtyYazilacaklar = getNewerIds(syncDoc.yazilacaklar);
+    const dirtyExamQuestions = getNewerIds(syncDoc.examQuestions);
+
+    if (dirtyExamQuestions.length > 0) {
+        const { syncTopicExamQuestionsFromFirestore } = await import('@/lib/exam-questions-static');
+        await syncTopicExamQuestionsFromFirestore(adminDb, dirtyExamQuestions, { skipRecord: true });
+        syncedAnything = true;
+    }
+
+    if ((syncDoc.autoExamsUpdatedAt || 0) > localSyncVersion) {
+        const { syncAutoExamsStaticFromFirestore } = await import('@/lib/exam-questions-static');
+        await syncAutoExamsStaticFromFirestore(adminDb, { skipRecord: true });
+        syncedAnything = true;
+    }
 
     if (dirtyQuestions.length > 0) {
         const { syncTopicQuestionsFiles } = await import('@/app/teacher/questions/actions');
@@ -416,18 +489,79 @@ async function syncDirtyTopicItemsFromFirestore(
         syncedAnything = true;
     }
 
+    const manifest = await readCurriculumManifestCached().catch(() => null);
+    const topicLocations = new Map<string, { courseId: string; unitId: string }>();
+    const unitLocations = new Map<string, { courseId: string }>();
+    if (manifest?.classGroups) {
+        for (const cg of manifest.classGroups) {
+            for (const course of cg.courses || []) {
+                for (const unit of course.units || []) {
+                    if (unit?.id) unitLocations.set(unit.id, { courseId: course.id });
+                    for (const topic of unit.topics || []) {
+                        if (topic?.id) topicLocations.set(topic.id, { courseId: course.id, unitId: unit.id });
+                    }
+                }
+            }
+        }
+    }
+
+    const DIRTY_DOC_FIELDS = ['steps', 'htmlContent', 'writingContent'];
     const topicDocCache = new Map<string, any>();
+    let groupFallbackCache: Map<string, any> | null = null;
+
+    const loadFallbackFromGroups = async (id: string) => {
+        if (!groupFallbackCache) {
+            const [topicSnap, unitSnap] = await Promise.all([
+                adminDb.collectionGroup('topics').select(...DIRTY_DOC_FIELDS).get().catch(() => null),
+                adminDb.collectionGroup('units').select(...DIRTY_DOC_FIELDS).get().catch(() => null),
+            ]);
+            const map = new Map<string, any>();
+            topicSnap?.docs.forEach(d => map.set(d.id, serializeFirestoreData(d.data())));
+            unitSnap?.docs.forEach(d => {
+                if (!map.has(d.id)) map.set(d.id, serializeFirestoreData(d.data()));
+            });
+            groupFallbackCache = map;
+        }
+        return groupFallbackCache.get(id) || null;
+    };
+
     const loadTopicOrUnitData = async (id: string) => {
         if (topicDocCache.has(id)) return topicDocCache.get(id);
-        const [topicMatches, unitMatches] = await Promise.all([
-            adminDb.collectionGroup('topics').get().catch(() => null),
-            adminDb.collectionGroup('units').get().catch(() => null),
-        ]);
-        topicMatches?.docs.forEach(d => topicDocCache.set(d.id, serializeFirestoreData(d.data())));
-        unitMatches?.docs.forEach(d => {
-            if (!topicDocCache.has(d.id)) topicDocCache.set(d.id, serializeFirestoreData(d.data()));
-        });
-        return topicDocCache.get(id) || null;
+        let docData: any = null;
+        try {
+            const topicLoc = topicLocations.get(id);
+            if (topicLoc) {
+                const snap = await adminDb
+                    .collection('courses').doc(topicLoc.courseId)
+                    .collection('units').doc(topicLoc.unitId)
+                    .collection('topics')
+                    .select(...DIRTY_DOC_FIELDS)
+                    .where(FieldPath.documentId(), '==', id)
+                    .limit(1)
+                    .get();
+                if (!snap.empty) docData = serializeFirestoreData(snap.docs[0].data());
+            }
+            if (!docData) {
+                const unitLoc = unitLocations.get(id);
+                if (unitLoc) {
+                    const snap = await adminDb
+                        .collection('courses').doc(unitLoc.courseId)
+                        .collection('units')
+                        .select(...DIRTY_DOC_FIELDS)
+                        .where(FieldPath.documentId(), '==', id)
+                        .limit(1)
+                        .get();
+                    if (!snap.empty) docData = serializeFirestoreData(snap.docs[0].data());
+                }
+            }
+            if (!docData && !topicLocations.has(id) && !unitLocations.has(id)) {
+                docData = await loadFallbackFromGroups(id);
+            }
+        } catch {
+            docData = await loadFallbackFromGroups(id).catch(() => null);
+        }
+        topicDocCache.set(id, docData);
+        return docData;
     };
 
     const flowsDir = path.join(CURRICULUM_DIR, 'flows');
@@ -527,9 +661,13 @@ export async function ensureContainerCurriculumFresh(force: boolean = false): Pr
     if (process.env.NEXT_PHASE === 'phase-production-build') {
         return false;
     }
+    await probeStaticWritability();
     const now = Date.now();
-    if (!force && lastFreshCheckAt > 0 && now - lastFreshCheckAt < FRESH_CHECK_COOLDOWN_MS) {
-        return false;
+    if (!force && lastFreshCheckAt > 0) {
+        const cooldown = staticSyncWriteFailed ? READONLY_RETRY_COOLDOWN_MS : FRESH_CHECK_COOLDOWN_MS;
+        if (now - lastFreshCheckAt < cooldown) {
+            return false;
+        }
     }
     if (freshCheckPromise) {
         return freshCheckPromise;
@@ -563,12 +701,14 @@ export async function ensureContainerCurriculumFresh(force: boolean = false): Pr
 
             appliedChanges = await syncDirtyTopicItemsFromFirestore(adminDb, syncDoc, localSyncVersion);
             await bumpCurriculumFileVersion(undefined, { syncVersion: remoteVersion });
+            staticSyncWriteFailed = false;
             if (appliedChanges) {
                 const { invalidateAllCurriculumCaches } = await import('@/lib/cache-invalidation');
                 await invalidateAllCurriculumCaches();
             }
         } catch (err) {
             lastFreshCheckAt = Date.now();
+            staticSyncWriteFailed = true;
             console.warn('Curriculum freshness check skipped:', err);
         } finally {
             freshCheckPromise = null;

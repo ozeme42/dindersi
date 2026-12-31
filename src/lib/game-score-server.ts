@@ -1,14 +1,5 @@
-import { db } from '@/lib/firebase';
-import {
-  collection,
-  doc,
-  getCountFromServer,
-  increment,
-  query,
-  serverTimestamp,
-  where,
-  writeBatch,
-} from 'firebase/firestore';
+import { FieldValue } from 'firebase-admin/firestore';
+import { getAdminDb } from '@/lib/firebase-admin';
 
 export interface GameMissionOptions {
   isMission?: boolean;
@@ -38,6 +29,7 @@ const DEFAULT_MAX_ATTEMPTS = 10;
 /**
  * Oyun puanlarını sunucu tarafında üst sınır (maxScore) ve deneme limiti (maxAttempts)
  * kurallarıyla doğrulayıp users/{uid} ve scoreEvents koleksiyonuna yazar.
+ * Admin SDK kullanır; deneme sayımı aggregation (count) ile yapılır (belge okumaz).
  */
 export async function submitStandardGameScore({
   userId,
@@ -65,28 +57,22 @@ export async function submitStandardGameScore({
   }
 
   try {
-    const scoreEventsRef = collection(db, 'scoreEvents');
+    const adminDb = getAdminDb();
+    const scoreEventsRef = adminDb.collection('scoreEvents');
     const activeGameType = isMission && missionGameType ? missionGameType : gameType;
     const typesToMatch = isMission
       ? [activeGameType]
       : Array.from(new Set(matchGameTypes && matchGameTypes.length > 0 ? matchGameTypes : [gameType]));
 
-    const attemptsQuery =
+    let attemptsQuery = scoreEventsRef
+      .where('userId', '==', userId)
+      .where('context', '==', context);
+    attemptsQuery =
       typesToMatch.length > 1
-        ? query(
-            scoreEventsRef,
-            where('userId', '==', userId),
-            where('gameType', 'in', typesToMatch),
-            where('context', '==', context)
-          )
-        : query(
-            scoreEventsRef,
-            where('userId', '==', userId),
-            where('gameType', '==', typesToMatch[0]),
-            where('context', '==', context)
-          );
+        ? attemptsQuery.where('gameType', 'in', typesToMatch)
+        : attemptsQuery.where('gameType', '==', typesToMatch[0]);
 
-    const attemptsSnapshot = await getCountFromServer(attemptsQuery);
+    const attemptsSnapshot = await attemptsQuery.count().get();
     const attemptCount = attemptsSnapshot.data().count;
 
     if (attemptCount >= maxAttempts) {
@@ -100,19 +86,16 @@ export async function submitStandardGameScore({
 
       // Görev modunda puan limiti dolmuş olsa bile görev tamamlama statüsü kaydedilir, ancak ek XP verilmez.
       if (completed) {
-        const batch = writeBatch(db);
-        const eventRef = doc(scoreEventsRef);
-        batch.set(eventRef, {
+        await scoreEventsRef.add({
           userId,
           points: 0,
-          timestamp: serverTimestamp(),
+          timestamp: FieldValue.serverTimestamp(),
           gameType: missionGameType || gameType,
           context,
           attemptNumber: attemptCount + 1,
           isMission: true,
           completed: true,
         });
-        await batch.commit();
       }
 
       return {
@@ -122,18 +105,18 @@ export async function submitStandardGameScore({
       };
     }
 
-    const batch = writeBatch(db);
+    const batch = adminDb.batch();
 
     if (sanitizedScore > 0) {
-      const userRef = doc(db, 'users', userId);
-      batch.update(userRef, { score: increment(sanitizedScore) });
+      const userRef = adminDb.collection('users').doc(userId);
+      batch.update(userRef, { score: FieldValue.increment(sanitizedScore) });
     }
 
-    const eventRef = doc(scoreEventsRef);
+    const eventRef = adminDb.collection('scoreEvents').doc();
     batch.set(eventRef, {
       userId,
       points: sanitizedScore,
-      timestamp: serverTimestamp(),
+      timestamp: FieldValue.serverTimestamp(),
       gameType: isMission && missionGameType ? missionGameType : gameType,
       context,
       attemptNumber: attemptCount + 1,

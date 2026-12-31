@@ -28,8 +28,7 @@ import { generateQuestionsWithAI } from '@/app/teacher/questions/actions';
 import { saveSystemAiConfigAction } from '@/ai/ai-config-service';
 import type { AIGeneratedQuestions } from '@/ai/flows/generate-questions-flow';
 import { cn } from '@/lib/utils';
-import { db } from '@/lib/firebase';
-import { doc, getDoc } from 'firebase/firestore';
+import { getTopicSourceTextAction } from '@/app/teacher/source-texts/actions';
 
 // ══ GEMINI MODELLERİ (Güncel ve Doğrulanmış Sürümler) ══
 const FREE_GEMINI_MODELS = [
@@ -188,11 +187,12 @@ export function AIGenerationDialog({
       setIsFetchingRemoteText(true);
       const fetchTopic = async () => {
         try {
-          const topicRef = doc(db, 'courses', context.selection.courseId, 'units', context.selection.unitId, 'topics', context.selection.topicId);
-          const snap = await getDoc(topicRef);
-          if (isMounted && snap.exists()) {
-            const data = snap.data();
-            const text = data.sourceText || '';
+          const text = await getTopicSourceTextAction({
+            courseId: context.selection.courseId,
+            unitId: context.selection.unitId,
+            topicId: context.selection.topicId,
+          });
+          if (isMounted) {
             setLocalSourceText(text);
             setIsSourceTextOpen(text.length < 150);
           }

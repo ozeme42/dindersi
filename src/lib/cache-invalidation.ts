@@ -42,6 +42,7 @@ export async function invalidateAllCurriculumCaches(extraPaths: string[] = []): 
         import('@/app/teacher/ders-akisi/actions').then(m => m.clearFlowDataCache()),
         import('@/app/student/soru-bankasi/actions').then(m => m.clearQuestionBankCache()),
         import('@/app/teacher/activities/actions').then(m => m.clearActivitiesManifestCache()),
+        import('@/app/teacher/smartboard/yazilacaklar/actions').then(m => m.clearLiveTopicYazilacaklarCache()),
     ]);
 
     try {

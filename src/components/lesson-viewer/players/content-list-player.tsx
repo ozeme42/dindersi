@@ -83,10 +83,25 @@ export function ContentListPlayer({
     const [manualFocusIndex, setManualFocusIndex] = useState<number | null>(null);
     const [visualViewMode, setVisualViewMode] = useState<'overlay' | 'split' | 'image-only'>('overlay');
     const [overlayTextPos, setOverlayTextPos] = useState<'bottom' | 'top'>('bottom');
+    const [isCompactViewport, setIsCompactViewport] = useState(false);
 
     useEffect(() => {
-        setVisualViewMode('overlay');
-    }, [step]);
+        if (typeof window === 'undefined') return;
+        const mediaQuery = window.matchMedia('(max-width: 767px)');
+        const updateViewport = () => setIsCompactViewport(mediaQuery.matches);
+        updateViewport();
+        if (typeof mediaQuery.addEventListener === 'function') {
+            mediaQuery.addEventListener('change', updateViewport);
+            return () => mediaQuery.removeEventListener('change', updateViewport);
+        }
+        mediaQuery.addListener(updateViewport);
+        return () => mediaQuery.removeListener(updateViewport);
+    }, []);
+
+    useEffect(() => {
+        // Mobilde görselli adımlar varsayılan olarak yan yana, geniş ekranda tam sahne açılır.
+        setVisualViewMode(isCompactViewport ? 'split' : 'overlay');
+    }, [step, isCompactViewport]);
 
     useEffect(() => {
         if (typeof window === 'undefined') return;
@@ -204,6 +219,7 @@ export function ContentListPlayer({
         opts?: { syncedTypewriter?: boolean }
     ) => {
         e?.stopPropagation?.();
+        if (!isTeacher) return;
         if (typeof window === 'undefined') return;
 
         const resolvedIdx = idx === 9999 ? modalTargetIndexRef.current : idx;
@@ -274,7 +290,7 @@ export function ContentListPlayer({
                 onAnimationEndRef.current?.();
             },
         });
-    }, [speakingIndex, stopSpeech, markSentenceCompleted, animationSpeed]);
+    }, [isTeacher, speakingIndex, stopSpeech, markSentenceCompleted, animationSpeed]);
 
     // handleSpeakSentence referansını kararlı tutarak gereksiz tetiklenmeleri önle
     const speakSentenceRef = useRef(handleSpeakSentence);
@@ -816,21 +832,23 @@ export function ContentListPlayer({
                                     Kelimeleri Aç
                                 </button>
                             )}
-                            <button
-                                type="button"
-                                onClick={(e) => handleSpeakSentence(e, latestSentence, 9999)}
-                                className={cn(
-                                    "p-3 rounded-2xl transition-all cursor-pointer border",
-                                    speakingIndex === 9999
-                                        ? "bg-emerald-500 text-white border-emerald-400 shadow-lg"
-                                        : (isSketchnote || isLightBoard)
-                                            ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
-                                            : "bg-white/10 hover:bg-white/20 text-white/85 hover:text-white border-white/20"
-                                )}
-                                title="Seslendir"
-                            >
-                                {speakingIndex === 9999 ? <VolumeX className="h-6 w-6" /> : <Volume2 className="h-6 w-6" />}
-                            </button>
+                            {isTeacher && (
+                                <button
+                                    type="button"
+                                    onClick={(e) => handleSpeakSentence(e, latestSentence, 9999)}
+                                    className={cn(
+                                        "p-3 rounded-2xl transition-all cursor-pointer border",
+                                        speakingIndex === 9999
+                                            ? "bg-emerald-500 text-white border-emerald-400 shadow-lg"
+                                            : (isSketchnote || isLightBoard)
+                                                ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
+                                                : "bg-white/10 hover:bg-white/20 text-white/85 hover:text-white border-white/20"
+                                    )}
+                                    title="Seslendir"
+                                >
+                                    {speakingIndex === 9999 ? <VolumeX className="h-6 w-6" /> : <Volume2 className="h-6 w-6" />}
+                                </button>
+                            )}
                             <button 
                                 onClick={() => {
                                     stopSpeech();
@@ -955,7 +973,7 @@ export function ContentListPlayer({
                                                 {step.title}
                                             </h2>
                                             <p className={cn("hidden sm:block text-[11px] sm:text-xs font-medium", isEditorialGold ? "text-amber-900/70" : isLightBoard ? "text-slate-500" : "text-slate-400")}>
-                                                Maddelere tıklayarak odağı değiştirebilir, hoparlör ikonuyla seslendirebilirsiniz.
+                                                Maddelere tıklayarak odağı değiştirebilir{isTeacher ? ', hoparlör ikonuyla seslendirebilirsiniz.' : 'siniz.'}
                                             </p>
                                         </>
                                     )}
@@ -1155,17 +1173,19 @@ export function ContentListPlayer({
                                     >
                                         ◫ Yan Yana
                                     </button>
-                                    <button
-                                        type="button"
-                                        onClick={(e) => handleSpeakSentence(e, activeSentence, activeIndex)}
-                                        className={cn(
-                                            "w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer",
-                                            speakingIndex === activeIndex ? "bg-emerald-500 text-white" : "bg-white/10 hover:bg-white/20 text-white"
-                                        )}
-                                        title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
-                                    >
-                                        {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                                    </button>
+                                    {isTeacher && (
+                                        <button
+                                            type="button"
+                                            onClick={(e) => handleSpeakSentence(e, activeSentence, activeIndex)}
+                                            className={cn(
+                                                "w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer",
+                                                speakingIndex === activeIndex ? "bg-emerald-500 text-white" : "bg-white/10 hover:bg-white/20 text-white"
+                                            )}
+                                            title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
+                                        >
+                                            {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                        </button>
+                                    )}
                                     <button
                                         type="button"
                                         onClick={() => setZoomedVisualUrl(activeImageUrl)}
@@ -1188,20 +1208,20 @@ export function ContentListPlayer({
                                         initial={animationSpeed !== 'off' ? { opacity: 0, y: overlayTextPos === 'top' ? -10 : 12 } : false}
                                         animate={{ opacity: 1, y: 0 }}
                                         transition={{ duration: 0.22 }}
-                                        className="w-full max-w-5xl mx-auto text-center flex flex-col items-center gap-2.5 pointer-events-auto"
+                                        className="w-full max-w-6xl mx-auto text-center flex flex-col items-center gap-2.5 pointer-events-auto"
                                     >
                                         <div
                                             style={{
                                                 textShadow: '0 2px 6px rgba(0,0,0,0.95), 0 4px 20px rgba(0,0,0,0.9), 0 0 2px rgba(0,0,0,1)',
                                             }}
                                             className={cn(
-                                                "visual-hero-subtitle select-text break-words [overflow-wrap:anywhere] leading-snug text-white [&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:text-amber-300",
+                                                "visual-hero-subtitle select-text break-words [overflow-wrap:anywhere] leading-tight text-white [&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:text-amber-300",
                                                 fontClass,
                                                 fontSizeScale === 'xl' || fontSizeScale === 'huge'
-                                                    ? (!isTeacher ? "text-xl sm:text-3xl font-black" : "text-3xl sm:text-4xl md:text-5xl font-black")
+                                                    ? (!isTeacher ? "text-2xl sm:text-4xl md:text-5xl font-black" : "text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black")
                                                     : fontSizeScale === 'lg'
-                                                        ? (!isTeacher ? "text-lg sm:text-2xl font-black" : "text-2xl sm:text-3xl md:text-4xl font-black")
-                                                        : (!isTeacher ? "text-base sm:text-xl font-bold" : "text-xl sm:text-3xl md:text-[2.15rem] font-black"),
+                                                        ? (!isTeacher ? "text-xl sm:text-3xl md:text-4xl font-black" : "text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black")
+                                                        : (!isTeacher ? "text-lg sm:text-2xl md:text-3xl font-bold" : "text-2xl sm:text-4xl md:text-5xl lg:text-[3.4rem] font-black"),
                                                 isMasked && maskClasses
                                             )}
                                         >
@@ -1234,7 +1254,7 @@ export function ContentListPlayer({
 
                 // 2) YAN YANA DÜZEN (İstenirse 1 tıkla geçilir)
                 return (
-                    <div className={cn("w-full flex-1 flex flex-col justify-center min-h-0", isTeacher ? "pb-20 sm:pb-24" : "pb-6")}>
+                    <div className={cn("w-full flex-1 flex flex-col justify-center min-h-0", isTeacher ? "pb-20 sm:pb-24" : "pb-3 sm:pb-6")}>
                         {isGame3D && (
                             <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 rounded-2xl bg-slate-900/90 border border-amber-400/35 text-amber-200">
                                 <h2 className="font-black text-base sm:text-xl truncate">{step.title}</h2>
@@ -1244,7 +1264,7 @@ export function ContentListPlayer({
                             </div>
                         )}
                         <div className={cn(
-                            "w-full rounded-3xl border-2 p-3.5 sm:p-5 md:p-6 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-center",
+                            "w-full rounded-3xl border-2 p-2.5 sm:p-4 md:p-6 shadow-2xl grid grid-cols-1 md:grid-cols-12 gap-2.5 sm:gap-4 md:gap-6 items-center",
                             isSketchnote
                                 ? "bg-[#fffdf7] border-[3px] border-[#1e293b] shadow-[6px_6px_0_#1e293b] text-slate-900"
                                 : isEditorialGold
@@ -1255,13 +1275,13 @@ export function ContentListPlayer({
                         )}>
                             {/* GÖRSEL PANELİ */}
                             <div className={cn(
-                                "lg:col-span-5 flex flex-col gap-2 min-w-0",
-                                isImageRight && "lg:order-2"
+                                "order-1 md:col-span-5 flex flex-col gap-2 min-w-0",
+                                isImageRight && "md:order-2"
                             )}>
                                 <div
                                     onClick={() => setZoomedVisualUrl(activeImageUrl)}
                                     className={cn(
-                                        "group relative w-full aspect-[4/3] max-h-[54vh] rounded-2xl overflow-hidden cursor-zoom-in border-2 shadow-lg",
+                                        "group relative w-full aspect-[16/9] max-h-[32vh] md:aspect-[4/3] md:max-h-[54vh] rounded-xl sm:rounded-2xl overflow-hidden cursor-zoom-in border-2 shadow-lg",
                                         isSketchnote
                                             ? "border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
                                             : isEditorialGold
@@ -1280,28 +1300,28 @@ export function ContentListPlayer({
                                         transition={{ duration: 0.25 }}
                                         className="w-full h-full object-cover"
                                     />
-                                    <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full text-[11px] font-black bg-slate-950/75 text-white backdrop-blur-md border border-white/20">
+                                    <div className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 px-1.5 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-[11px] font-black bg-slate-950/75 text-white backdrop-blur-md border border-white/20">
                                         Görsel {activeIndex + 1} / {totalVisualCount}
                                     </div>
                                     <button
                                         type="button"
                                         onClick={(e) => { e.stopPropagation(); setZoomedVisualUrl(activeImageUrl); }}
-                                        className="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-slate-950/75 hover:bg-slate-900 text-white flex items-center justify-center border border-white/20 opacity-85 group-hover:opacity-100 transition-opacity cursor-pointer"
+                                        className="absolute top-1.5 right-1.5 sm:top-2.5 sm:right-2.5 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-slate-950/75 hover:bg-slate-900 text-white flex items-center justify-center border border-white/20 opacity-85 group-hover:opacity-100 transition-opacity cursor-pointer"
                                         title="Görseli Büyüt"
                                     >
-                                        <Maximize2 className="w-4 h-4" />
+                                        <Maximize2 className="w-3 h-3 sm:w-4 sm:h-4" />
                                     </button>
                                 </div>
                             </div>
 
                             {/* KONU CÜMLESİ PANELİ */}
                             <div className={cn(
-                                "lg:col-span-7 flex flex-col justify-between gap-4 min-w-0 h-full",
-                                isImageRight && "lg:order-1"
+                                "order-2 md:col-span-7 flex flex-col justify-between gap-2 sm:gap-4 min-w-0 h-full",
+                                isImageRight && "md:order-1"
                             )}>
-                                <div className="flex items-center justify-between gap-2">
+                                <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2">
                                     <span className={cn(
-                                        "px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider border",
+                                        "px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[9px] sm:text-xs leading-none font-black uppercase tracking-wide sm:tracking-wider border",
                                         isEditorialGold
                                             ? "bg-[#0f5132] text-amber-100 border-[#c8a24a]"
                                             : isSketchnote
@@ -1313,42 +1333,44 @@ export function ContentListPlayer({
                                         {isQuote ? '✦ Ayet / Hadis / İlke' : `Madde ${activeIndex + 1} / ${sentences.length}`}
                                     </span>
 
-                                    <div className="flex items-center gap-1.5">
+                                    <div className="flex items-center gap-1 sm:gap-1.5">
                                         <button
                                             type="button"
                                             onClick={() => setVisualViewMode('overlay')}
                                             className={cn(
-                                                "px-2.5 py-1 rounded-xl text-xs font-black border cursor-pointer",
+                                                "px-1.5 py-1 sm:px-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs font-black border cursor-pointer",
                                                 (isLightBoard || isSketchnote || isEditorialGold) ? "bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border-indigo-200" : "bg-white/10 hover:bg-white/20 text-white border-white/15"
                                             )}
                                             title="Tam Sahne (Görsel Üzerinde Yazı)"
                                         >
-                                            🖼️ Tam Sahne
+                                            🖼️ <span className="hidden sm:inline">Tam Sahne</span>
                                         </button>
                                         {isMasked && (
                                             <button
                                                 type="button"
                                                 onClick={() => setRevealedKeywords(prev => ({ ...prev, [activeIndex]: true }))}
-                                                className="px-3 py-1 rounded-xl text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 cursor-pointer"
+                                                className="px-2 py-1 rounded-lg sm:rounded-xl text-[10px] sm:text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 cursor-pointer"
                                             >
                                                 Kelimeyi Aç
                                             </button>
                                         )}
-                                        <button
-                                            type="button"
-                                            onClick={(e) => handleSpeakSentence(e, activeSentence, activeIndex)}
-                                            className={cn(
-                                                "w-9 h-9 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
-                                                speakingIndex === activeIndex
-                                                    ? "bg-emerald-500 text-white border-emerald-400"
-                                                    : (isLightBoard || isSketchnote)
-                                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
-                                                        : "bg-white/10 hover:bg-white/20 text-white border-white/15"
-                                            )}
-                                            title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
-                                        >
-                                            {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                                        </button>
+                                        {isTeacher && (
+                                            <button
+                                                type="button"
+                                                onClick={(e) => handleSpeakSentence(e, activeSentence, activeIndex)}
+                                                className={cn(
+                                                    "w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border flex items-center justify-center transition-all cursor-pointer",
+                                                    speakingIndex === activeIndex
+                                                        ? "bg-emerald-500 text-white border-emerald-400"
+                                                        : (isLightBoard || isSketchnote)
+                                                            ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                                            : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                                )}
+                                                title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
+                                            >
+                                                {speakingIndex === activeIndex ? <VolumeX className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> : <Volume2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />}
+                                            </button>
+                                        )}
                                     </div>
                                 </div>
 
@@ -1362,10 +1384,10 @@ export function ContentListPlayer({
                                         "my-auto select-text break-words [overflow-wrap:anywhere] leading-snug",
                                         fontClass,
                                         fontSizeScale === 'xl' || fontSizeScale === 'huge'
-                                            ? (!isTeacher ? "text-xl sm:text-3xl font-black" : "text-2xl sm:text-4xl md:text-5xl font-black")
+                                            ? (!isTeacher ? "text-xl sm:text-4xl md:text-5xl font-black" : "text-2xl sm:text-4xl md:text-6xl font-black")
                                             : fontSizeScale === 'lg'
-                                                ? (!isTeacher ? "text-lg sm:text-2xl font-black" : "text-2xl sm:text-3xl md:text-4xl font-black")
-                                                : (!isTeacher ? "text-base sm:text-xl font-bold" : "text-xl sm:text-2xl md:text-3xl font-black"),
+                                                ? (!isTeacher ? "text-lg sm:text-3xl md:text-4xl font-black" : "text-xl sm:text-3xl md:text-5xl font-black")
+                                                : (!isTeacher ? "text-base sm:text-2xl md:text-3xl font-bold" : "text-lg sm:text-2xl md:text-4xl font-black"),
                                         isSketchnote
                                             ? "text-[#1e293b] [&_strong]:bg-[#fef08a] [&_strong]:text-[#854d0e] [&_strong]:px-1.5 [&_strong]:rounded"
                                             : (isEditorialGold || isLightBoard)
@@ -1386,7 +1408,7 @@ export function ContentListPlayer({
                                 {/* Alt Slayt Geçiş & Madde Sekmeleri */}
                                 {visibleSentences.length > 1 && (
                                     <div className={cn(
-                                        "pt-3 border-t flex items-center justify-between gap-2",
+                                        "pt-2 sm:pt-3 border-t flex flex-wrap sm:flex-nowrap items-center justify-between gap-1.5 sm:gap-2",
                                         (isLightBoard || isSketchnote || isEditorialGold) ? "border-slate-200" : "border-white/10"
                                     )}>
                                         <button
@@ -1394,20 +1416,21 @@ export function ContentListPlayer({
                                             onClick={() => setManualFocusIndex(Math.max(0, activeIndex - 1))}
                                             disabled={activeIndex === 0}
                                             className={cn(
-                                                "h-9 px-3 rounded-xl border text-xs font-black flex items-center gap-1 cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed",
+                                                "h-8 sm:h-9 px-2 sm:px-3 rounded-lg sm:rounded-xl border text-[10px] sm:text-xs font-black flex items-center gap-1 cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed",
                                                 (isLightBoard || isSketchnote || isEditorialGold) ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800" : "bg-white/10 hover:bg-white/20 border-white/15 text-white"
                                             )}
                                         >
-                                            <ChevronLeft className="w-4 h-4" /> Önceki
+                                            <ChevronLeft className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                                            <span className="hidden sm:inline">Önceki</span>
                                         </button>
-                                        <div className="flex items-center gap-1.5">
+                                        <div className="flex flex-wrap items-center justify-center gap-1 sm:gap-1.5">
                                             {visibleSentences.map((_, idx) => (
                                                 <button
                                                     key={idx}
                                                     type="button"
                                                     onClick={() => setManualFocusIndex(idx)}
                                                     className={cn(
-                                                        "h-7 min-w-7 px-2 rounded-lg text-xs font-black border transition-all cursor-pointer",
+                                                        "h-6 min-w-6 px-1.5 sm:h-7 sm:min-w-7 sm:px-2 rounded-md sm:rounded-lg text-[10px] sm:text-xs font-black border transition-all cursor-pointer",
                                                         idx === activeIndex
                                                             ? (isEditorialGold ? "bg-[#0f5132] text-amber-100 border-[#c8a24a]" : "bg-indigo-600 text-white border-indigo-400")
                                                             : ((isLightBoard || isSketchnote || isEditorialGold) ? "bg-slate-100 text-slate-600 border-slate-200" : "bg-white/10 text-slate-300 border-white/15")
@@ -1422,11 +1445,12 @@ export function ContentListPlayer({
                                             onClick={() => setManualFocusIndex(Math.min(visibleSentences.length - 1, activeIndex + 1))}
                                             disabled={activeIndex >= visibleSentences.length - 1}
                                             className={cn(
-                                                "h-9 px-3 rounded-xl border text-xs font-black flex items-center gap-1 cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed",
+                                                "h-8 sm:h-9 px-2 sm:px-3 rounded-lg sm:rounded-xl border text-[10px] sm:text-xs font-black flex items-center gap-1 cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed",
                                                 (isLightBoard || isSketchnote || isEditorialGold) ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800" : "bg-white/10 hover:bg-white/20 border-white/15 text-white"
                                             )}
                                         >
-                                            Sonraki <ChevronRight className="w-4 h-4" />
+                                            <span className="hidden sm:inline">Sonraki</span>
+                                            <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                                         </button>
                                     </div>
                                 )}
@@ -1542,8 +1566,8 @@ export function ContentListPlayer({
                                     }))}
                                     revealedCount={visibleSentences.length}
                                     onItemClick={(idx) => setManualFocusIndex(idx)}
-                                    onSpeakItem={(e, txt, idx) => handleSpeakSentence(e, txt, idx)}
-                                    speakingIndex={speakingIndex}
+                                    onSpeakItem={isTeacher ? (e, txt, idx) => handleSpeakSentence(e, txt, idx) : undefined}
+                                    speakingIndex={isTeacher ? speakingIndex : null}
                                     fontSizeScale={fontSizeScale}
                                 />
                             </div>
@@ -1613,22 +1637,24 @@ export function ContentListPlayer({
                                         </div>
 
                                         {/* Sesli Okuma Butonu */}
-                                        <button
-                                            type="button"
-                                            onClick={(e) => {
-                                                e.stopPropagation();
-                                                handleSpeakSentence(e, sentence, index);
-                                            }}
-                                            className={cn(
-                                                "w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center transition-all cursor-pointer shrink-0 mt-0.5 border",
-                                                speakingIndex === index
-                                                    ? "bg-amber-400 text-amber-950 border-amber-300 shadow-md ring-2 ring-amber-200"
-                                                    : "bg-white/10 hover:bg-white/20 text-white/75 hover:text-white border-white/20"
-                                            )}
-                                            title={speakingIndex === index ? "Durdur" : "Seslendir"}
-                                        >
-                                            {speakingIndex === index ? <VolumeX size={18} /> : <Volume2 size={18} />}
-                                        </button>
+                                        {isTeacher && (
+                                            <button
+                                                type="button"
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    handleSpeakSentence(e, sentence, index);
+                                                }}
+                                                className={cn(
+                                                    "w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center transition-all cursor-pointer shrink-0 mt-0.5 border",
+                                                    speakingIndex === index
+                                                        ? "bg-amber-400 text-amber-950 border-amber-300 shadow-md ring-2 ring-amber-200"
+                                                        : "bg-white/10 hover:bg-white/20 text-white/75 hover:text-white border-white/20"
+                                                )}
+                                                title={speakingIndex === index ? "Durdur" : "Seslendir"}
+                                            >
+                                                {speakingIndex === index ? <VolumeX size={18} /> : <Volume2 size={18} />}
+                                            </button>
+                                        )}
                                     </motion.div>
                                 );
                             })}
@@ -1729,21 +1755,23 @@ export function ContentListPlayer({
                                                 Kelimeyi Aç
                                             </button>
                                         )}
-                                        <button
-                                            type="button"
-                                            onClick={(e) => handleSpeakSentence(e, spotSentence, activeIndex)}
-                                            className={cn(
-                                                "w-9 h-9 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
-                                                speakingIndex === activeIndex
-                                                    ? "bg-emerald-500 text-white border-emerald-400"
-                                                    : isLightBoard
-                                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
-                                                        : "bg-white/10 hover:bg-white/20 text-white border-white/15"
-                                            )}
-                                            title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
-                                        >
-                                            {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                                        </button>
+                                        {isTeacher && (
+                                            <button
+                                                type="button"
+                                                onClick={(e) => handleSpeakSentence(e, spotSentence, activeIndex)}
+                                                className={cn(
+                                                    "w-9 h-9 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
+                                                    speakingIndex === activeIndex
+                                                        ? "bg-emerald-500 text-white border-emerald-400"
+                                                        : isLightBoard
+                                                            ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                                            : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                                )}
+                                                title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
+                                            >
+                                                {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                            </button>
+                                        )}
                                         <button
                                             type="button"
                                             onClick={() => {
@@ -1979,19 +2007,21 @@ export function ContentListPlayer({
                                             </div>
 
                                             <div className="sm:hidden flex items-center gap-1.5 ml-auto">
-                                                <button
-                                                    type="button"
-                                                    onClick={(e) => handleSpeakSentence(e, sentence, index)}
-                                                    title={speakingIndex === index ? "Okumayı Durdur" : "Cümleyi Sesli Oku (TTS)"}
-                                                    className={cn(
-                                                        "w-9 h-9 rounded-lg flex items-center justify-center transition-all cursor-pointer",
-                                                        speakingIndex === index 
-                                                            ? "bg-emerald-400 text-slate-950 font-black shadow-md ring-2 ring-emerald-300" 
-                                                            : actionBtnCls
-                                                    )}
-                                                >
-                                                    {speakingIndex === index ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                                                </button>
+                                                {isTeacher && (
+                                                    <button
+                                                        type="button"
+                                                        onClick={(e) => handleSpeakSentence(e, sentence, index)}
+                                                        title={speakingIndex === index ? "Okumayı Durdur" : "Cümleyi Sesli Oku (TTS)"}
+                                                        className={cn(
+                                                            "w-9 h-9 rounded-lg flex items-center justify-center transition-all cursor-pointer",
+                                                            speakingIndex === index 
+                                                                ? "bg-emerald-400 text-slate-950 font-black shadow-md ring-2 ring-emerald-300" 
+                                                                : actionBtnCls
+                                                        )}
+                                                    >
+                                                        {speakingIndex === index ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                                    </button>
+                                                )}
 
                                                 <button
                                                     type="button"
@@ -2117,19 +2147,21 @@ export function ContentListPlayer({
                                         </div>
 
                                         <div className="hidden sm:flex items-center gap-1.5 shrink-0 self-center">
-                                            <button
-                                                type="button"
-                                                onClick={(e) => handleSpeakSentence(e, sentence, index)}
-                                                title={speakingIndex === index ? "Okumayı Durdur" : "Cümleyi Sesli Oku (TTS)"}
-                                                className={cn(
-                                                    "w-9 h-9 rounded-xl flex items-center justify-center transition-all cursor-pointer",
-                                                    speakingIndex === index 
-                                                        ? "bg-emerald-400 text-slate-950 font-black shadow-md ring-2 ring-emerald-300" 
-                                                        : actionBtnCls
-                                                )}
-                                            >
-                                                {speakingIndex === index ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                                            </button>
+                                            {isTeacher && (
+                                                <button
+                                                    type="button"
+                                                    onClick={(e) => handleSpeakSentence(e, sentence, index)}
+                                                    title={speakingIndex === index ? "Okumayı Durdur" : "Cümleyi Sesli Oku (TTS)"}
+                                                    className={cn(
+                                                        "w-9 h-9 rounded-xl flex items-center justify-center transition-all cursor-pointer",
+                                                        speakingIndex === index 
+                                                            ? "bg-emerald-400 text-slate-950 font-black shadow-md ring-2 ring-emerald-300" 
+                                                            : actionBtnCls
+                                                    )}
+                                                >
+                                                    {speakingIndex === index ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                                </button>
+                                            )}
 
                                             <button
                                                 type="button"

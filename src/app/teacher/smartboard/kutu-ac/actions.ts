@@ -1,20 +1,10 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { 
-  doc, 
-  increment, 
-  collection, 
-  serverTimestamp, 
-  writeBatch, 
-  query, 
-  where, 
-  getCountFromServer,
-} from 'firebase/firestore';
 import { unstable_noStore as noStore } from 'next/cache';
 import type { Question } from '@/lib/types';
 import { getQuestionsFromBank, getRegisteredStudioItemsForGame } from "@/lib/quiz-actions";
 import { prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore } from '@/lib/game-score-server';
 
 export async function getKutuAcQuestionsAction(
   { courseId, unitId, topicId, questionCount }: { courseId?: string; unitId?: string; topicId?: string; questionCount?: number }
@@ -90,42 +80,12 @@ export async function getKutuAcQuestionsAction(
 }
 
 export async function submitKutuAcScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-  if (!userId || score <= 0) {
-    return { success: true };
-  }
-
-  try {
-    const attemptsQuery = query(
-      collection(db, 'scoreEvents'),
-      where('userId', '==', userId),
-      where('gameType', '==', 'Kutu Aç'),
-      where('context', '==', context)
-    );
-    const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-    if (attemptsSnapshot.data().count >= 10) {
-      return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-    }
-
-    const batch = writeBatch(db);
-    
-    const userRef = doc(db, 'users', userId);
-    batch.update(userRef, { score: increment(score) });
-
-    const eventRef = doc(collection(db, 'scoreEvents'));
-    batch.set(eventRef, {
-      userId: userId,
-      points: score,
-      timestamp: serverTimestamp(),
-      gameType: 'Kutu Aç',
-      context: context,
-      attemptNumber: attemptsSnapshot.data().count + 1
-    });
-
-    await batch.commit();
-
-    return { success: true };
-  } catch (error: any) {
-    console.error("Error submitting Kutu Aç score:", error);
-    return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-  }
+  const result = await submitStandardGameScore({
+    userId,
+    score,
+    context,
+    gameType: 'Kutu Aç',
+    maxScore: Math.max(0, Number(score) || 0),
+  });
+  return { success: result.success, error: result.error };
 }

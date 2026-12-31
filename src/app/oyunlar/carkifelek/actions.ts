@@ -1,8 +1,6 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, getDocs } from "firebase/firestore";
 import type { Question, GetQuizInput } from "@/lib/types";
 import { getQuestionsFromBank, getStaticGameData, getUnitOrTopicGameQuestionsAction } from "@/lib/quiz-actions";
 import { unstable_noStore as noStore } from 'next/cache';

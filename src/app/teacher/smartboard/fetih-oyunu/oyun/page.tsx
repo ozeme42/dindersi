@@ -14,8 +14,6 @@ import { playSound } from "@/lib/audio-service";
 import { FullscreenToggle } from "@/components/fullscreen-toggle";
 import { QuestionDialog } from "@/components/question-dialog";
 import { Loader2 } from "lucide-react";
-import { db } from "@/lib/firebase";
-import { doc, getDoc } from "firebase/firestore";
 import type { UserProfile, GetQuizInput, GetQuizOutput, Question } from "@/lib/types";
 import { getQuestionsFromBank } from "@/lib/quiz-actions";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";

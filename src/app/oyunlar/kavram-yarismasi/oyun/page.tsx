@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { useToast } from "@/hooks/use-toast";
 import { useAuth } from "@/context/auth-context";
-import { submitConceptQuizScoreAction, getConceptQuizAction } from '../actions';
+import { submitConceptQuizScoreAction, getConceptQuizAction, checkConceptQuizAttemptLimitAction } from '../actions';
 import { recordGameMasteryAction } from '@/app/student/ustalik/actions';
 import type { ConceptQuizQuestion } from '../actions';
 import { Loader2, ArrowLeft, Timer, User, Users, Trophy, CheckCircle2, Lock, ArrowRight, Home, Repeat, XOctagon, Layers, LayoutDashboard, Gamepad2, LogIn } from "lucide-react";
@@ -13,8 +13,6 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import { cn } from "@/lib/utils";
 import { playSound, stopSound } from '@/lib/audio-service';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { collection, getDocs, query, where } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import Confetti from 'react-dom-confetti';
 import { getGameBackUrl } from '@/lib/game-navigation';
 import { GameEndScreen } from '@/components/game-end-screen';
@@ -360,20 +358,15 @@ function KavramYarismaGame() {
 
         try {
             // --- SINIR KONTROLÜ (MAX 10 KEZ) ---
-            const q = query(
-                collection(db, 'scoreEvents'),
-                where('userId', '==', user.uid),
-                where('gameType', 'in', ['Kavram Yarışması', 'kavram-yarismasi'])
-            );
-            
-            const snapshot = await getDocs(q);
-            // Context (oyun adı) içinde konu ismi geçiyorsa veya topicId varsa say.
-            const attemptsCount = snapshot.docs.filter(doc => {
-                const data = doc.data();
-                return data.context === topicId || (data.context && typeof data.context === 'string' && data.context.includes(topicName));
-            }).length;
+            // Sunucu tarafında yalnızca `context` alanı seçilerek sayılır (0 istemci Firestore okuması).
+            const { limitReached } = await checkConceptQuizAttemptLimitAction({
+                userId: user.uid,
+                topicId: topicId || undefined,
+                topicName: topicName || undefined,
+                maxAttempts: MAX_ATTEMPTS_PER_TOPIC,
+            });
 
-            if (attemptsCount >= MAX_ATTEMPTS_PER_TOPIC) {
+            if (limitReached) {
                 toast({ 
                     title: 'Sınır Aşıldı', 
                     description: `Bu konudan en fazla ${MAX_ATTEMPTS_PER_TOPIC} kez puan alabilirsin. Puanın kaydedilmedi.`, 

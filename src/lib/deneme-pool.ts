@@ -1,5 +1,10 @@
 import type { Question } from '@/lib/types';
 import { serializeFirestoreData } from '@/lib/server-auth';
+import { ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy } from '@/lib/live-curriculum-sync';
+import {
+    getAllStaticSkillQuestions,
+    lookupStaticSkillQuestionsByIds,
+} from '@/lib/exam-questions-static';
 
 export type SkillPoolQueryInput = {
     classId?: string;
@@ -63,20 +68,32 @@ export async function getAllSkillQuestions(
     }
 
     const loadPromise = (async () => {
-        const snap = await adminDb
-            .collection('examQuestions')
-            .where('isSkillBased', '==', true)
-            .get();
+        await ensureContainerCurriculumFresh().catch(() => false);
 
-        const questions = snap.docs.map(
-            doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as Question)
-        );
+        // Statik dosyalar güncelse Firestore'a hiç dokunmadan havuzu döndür.
+        const staticQuestions = isStaticCurriculumSyncHealthy()
+            ? await getAllStaticSkillQuestions()
+            : null;
+        let questions: Question[];
 
-        questions.sort((a, b) => {
-            const timeDiff = getTimeValue(b.createdAt) - getTimeValue(a.createdAt);
-            if (timeDiff !== 0) return timeDiff;
-            return String(a.text || '').localeCompare(String(b.text || ''), 'tr');
-        });
+        if (staticQuestions !== null) {
+            questions = staticQuestions;
+        } else {
+            const snap = await adminDb
+                .collection('examQuestions')
+                .where('isSkillBased', '==', true)
+                .get();
+
+            questions = snap.docs.map(
+                doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as Question)
+            );
+
+            questions.sort((a, b) => {
+                const timeDiff = getTimeValue(b.createdAt) - getTimeValue(a.createdAt);
+                if (timeDiff !== 0) return timeDiff;
+                return String(a.text || '').localeCompare(String(b.text || ''), 'tr');
+            });
+        }
 
         skillPoolCache = {
             data: questions,
@@ -181,7 +198,9 @@ export async function fetchQuestionsByIds(adminDb: FirebaseFirestore.Firestore, 
     const uniqueIds = Array.from(new Set((ids || []).filter(Boolean)));
     if (uniqueIds.length === 0) return [];
 
-    const found = new Map<string, Question>();
+    const found = isStaticCurriculumSyncHealthy()
+        ? await lookupStaticSkillQuestionsByIds(uniqueIds)
+        : new Map<string, Question>();
 
     const fetchFromCollection = async (collectionName: 'examQuestions' | 'questions', idList: string[]) => {
         for (let i = 0; i < idList.length; i += 30) {
@@ -197,10 +216,13 @@ export async function fetchQuestionsByIds(adminDb: FirebaseFirestore.Firestore, 
         }
     };
 
-    await fetchFromCollection('examQuestions', uniqueIds);
-    const missingIds = uniqueIds.filter(id => !found.has(id));
-    if (missingIds.length > 0) {
-        await fetchFromCollection('questions', missingIds);
+    const missingFromStatic = uniqueIds.filter(id => !found.has(id));
+    if (missingFromStatic.length > 0) {
+        await fetchFromCollection('examQuestions', missingFromStatic);
+        const missingIds = uniqueIds.filter(id => !found.has(id));
+        if (missingIds.length > 0) {
+            await fetchFromCollection('questions', missingIds);
+        }
     }
 
     return ids.map(id => found.get(id)).filter((q): q is Question => Boolean(q));

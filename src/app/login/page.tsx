@@ -24,27 +24,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { signInWithEmailAndPassword } from 'firebase/auth';
-import { auth, db } from '@/lib/firebase';
-import {
-  collection,
-  doc,
-  query,
-  where,
-  getDoc,
-  getDocFromServer,
-  getDocs,
-  getDocsFromServer,
-  type Query,
-  type DocumentReference,
-  type DocumentData,
-} from 'firebase/firestore';
+import { auth } from '@/lib/firebase';
+import { resolveLoginCandidatesAction, getLoginProfileAction, type LoginCandidate } from './actions';
 import type { UserProfile } from '@/lib/types';
-
-type LoginCandidate = {
-  uid?: string;
-  email: string;
-  profile?: UserProfile;
-};
 
 function sanitizeLoginIdentifier(raw: string): string {
   return (raw || '')
@@ -74,28 +56,6 @@ function getAuthErrorMessage(code?: string): string {
       return 'Bu hesap devre dışı bırakılmış. Lütfen öğretmeninizle iletişime geçin.';
     default:
       return 'Giriş sırasında bir hata oluştu. Lütfen tekrar deneyin.';
-  }
-}
-
-async function getDocsPreferServer(q: Query<DocumentData>) {
-  try {
-    return await getDocsFromServer(q);
-  } catch (err: any) {
-    if (err?.code === 'unavailable' || err?.code === 'failed-precondition') {
-      return await getDocs(q);
-    }
-    throw err;
-  }
-}
-
-async function getDocPreferServer(ref: DocumentReference<DocumentData>) {
-  try {
-    return await getDocFromServer(ref);
-  } catch (err: any) {
-    if (err?.code === 'unavailable' || err?.code === 'failed-precondition') {
-      return await getDoc(ref);
-    }
-    throw err;
   }
 }
 
@@ -170,104 +130,10 @@ export default function LoginPage() {
     let redirectStarted = false;
 
     try {
-      const candidates: LoginCandidate[] = [];
-      const seenEmails = new Set<string>();
-      let sawPendingOnly = false;
-
-      const addDocCandidates = (docs: Array<{ id: string; data: () => DocumentData }>) => {
-        for (const d of docs) {
-          const data = d.data() as UserProfile;
-          const email = (data.email || '').trim();
-          if (data.role === 'pending') {
-            sawPendingOnly = true;
-            continue;
-          }
-          if (!email) continue;
-          const key = email.toLowerCase();
-          if (seenEmails.has(key)) continue;
-          seenEmails.add(key);
-          candidates.push({ uid: d.id, email, profile: { ...data, uid: d.id } });
-        }
-      };
-
+      const lookup = await resolveLoginCandidatesAction({ loginInput, normalizedUsername });
+      const candidates: LoginCandidate[] = lookup.candidates || [];
+      const sawPendingOnly = Boolean(lookup.sawPendingOnly);
       const isEmailInput = loginInput.includes('@') && !loginInput.startsWith('@');
-
-      // 1. E-posta ile giriş (başında '@' olan kullanıcı adlarını hariç tut)
-      if (isEmailInput) {
-        const lowerEmail = loginInput.toLowerCase();
-        const emailSnap = await getDocsPreferServer(
-          query(collection(db, 'users'), where('email', '==', lowerEmail))
-        );
-        if (!emailSnap.empty) {
-          addDocCandidates(emailSnap.docs);
-        } else if (loginInput !== lowerEmail) {
-          const rawEmailSnap = await getDocsPreferServer(
-            query(collection(db, 'users'), where('email', '==', loginInput))
-          );
-          if (!rawEmailSnap.empty) {
-            addDocCandidates(rawEmailSnap.docs);
-          }
-        }
-      }
-
-      // 2. Kullanıcı Adı ile giriş ('@kullanici' veya büyük/küçük harf duyarsız)
-      if (candidates.length === 0 && !isEmailInput && normalizedUsername) {
-        const usernameSnap = await getDocsPreferServer(
-          query(collection(db, 'users'), where('username', '==', normalizedUsername))
-        );
-        if (!usernameSnap.empty) {
-          addDocCandidates(usernameSnap.docs);
-        } else if (loginInput !== normalizedUsername && !loginInput.startsWith('@')) {
-          const rawSnap = await getDocsPreferServer(
-            query(collection(db, 'users'), where('username', '==', loginInput))
-          );
-          if (!rawSnap.empty) {
-            addDocCandidates(rawSnap.docs);
-          }
-        }
-      }
-
-      // 3. Ad Soyad ile giriş (eski kayıtlar ve öğretmen panelinden eklenenler için uyumluluk)
-      if (candidates.length === 0 && !isEmailInput && !loginInput.startsWith('@')) {
-        const exactSnap = await getDocsPreferServer(
-          query(collection(db, 'users'), where('displayName', '==', loginInput))
-        );
-        if (!exactSnap.empty) {
-          addDocCandidates(exactSnap.docs);
-        }
-
-        if (candidates.length === 0) {
-          const titleCased = loginInput
-            .split(/\s+/)
-            .filter(Boolean)
-            .map(
-              (word) =>
-                word.charAt(0).toLocaleUpperCase('tr-TR') +
-                word.slice(1).toLocaleLowerCase('tr-TR')
-            )
-            .join(' ');
-          if (titleCased && titleCased !== loginInput) {
-            const titledSnap = await getDocsPreferServer(
-              query(collection(db, 'users'), where('displayName', '==', titleCased))
-            );
-            if (!titledSnap.empty) {
-              addDocCandidates(titledSnap.docs);
-            }
-          }
-        }
-
-        if (candidates.length === 0) {
-          const upperCased = loginInput.toLocaleUpperCase('tr-TR');
-          if (upperCased && upperCased !== loginInput) {
-            const upperSnap = await getDocsPreferServer(
-              query(collection(db, 'users'), where('displayName', '==', upperCased))
-            );
-            if (!upperSnap.empty) {
-              addDocCandidates(upperSnap.docs);
-            }
-          }
-        }
-      }
 
       // E-posta sorgusu boş dönse bile (ör. büyük/küçük harf farkı) Firebase Auth ile doğrudan dene
       if (isEmailInput && candidates.length === 0 && !sawPendingOnly) {
@@ -331,10 +197,8 @@ export default function LoginPage() {
           : null;
 
       if (!profile || !profile.role) {
-        const userSnap = await getDocPreferServer(doc(db, 'users', signedInCredential.user.uid));
-        if (userSnap.exists()) {
-          profile = { ...(userSnap.data() as UserProfile), uid: signedInCredential.user.uid };
-        }
+        const fetched = await getLoginProfileAction(signedInCredential.user.uid);
+        if (fetched) profile = fetched;
       }
 
       if (!profile || !profile.role) {

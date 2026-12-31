@@ -4,7 +4,7 @@ import { unstable_noStore as noStore } from 'next/cache';
 import { FieldValue } from 'firebase-admin/firestore';
 import type { Assignment, Question, SchoolClass, UserProfile } from '@/lib/types';
 import { getAdminDb } from '@/lib/firebase-admin';
-import { requireTeacher, serializeFirestoreData } from '@/lib/server-auth';
+import { requireTeacher, sanitizePathSegment, serializeFirestoreData } from '@/lib/server-auth';
 import { generateSkillQuestions } from '@/ai/flows/generate-skill-questions-flow';
 import { buildAutoExamPlans } from '@/lib/auto-exams';
 import {
@@ -15,6 +15,43 @@ import {
     querySkillPool,
     type SkillPoolQueryInput,
 } from '@/lib/deneme-pool';
+import {
+    getAllStaticSkillQuestions,
+    getStaticAutoExams,
+    getStaticTopicKeysForQuestionIds,
+    removeStaticSkillQuestions,
+    toStaticAutoExamFromAssignment,
+    upsertStaticSkillQuestions,
+    writeAllSkillQuestionsStatic,
+    writeStaticAutoExams,
+} from '@/lib/exam-questions-static';
+import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+
+function getDirtyTopicKey(topicId: unknown): string {
+    const raw = String(topicId || '').trim();
+    if (!raw) return '_untopiced';
+    try {
+        return sanitizePathSegment(raw);
+    } catch {
+        return '_untopiced';
+    }
+}
+
+function extractTopicFields(source: any): Record<string, string> {
+    const fields: Record<string, string> = {};
+    const topicId = String(source?.topicId || '').trim();
+    const unitId = String(source?.unitId || '').trim();
+    const topicName = String(source?.topicName || source?.topic || '').trim();
+    const unitName = String(source?.unitName || '').trim();
+    if (topicId) fields.topicId = topicId;
+    if (unitId) fields.unitId = unitId;
+    if (topicName) {
+        fields.topicName = topicName;
+        fields.topic = topicName;
+    }
+    if (unitName) fields.unitName = unitName;
+    return fields;
+}
 
 function normalizeClassName(value: unknown): string {
     const name = String(value ?? '').trim();
@@ -243,6 +280,7 @@ export async function saveSkillQuestion(questionToSave: Question): Promise<{
             courseName = '';
         }
 
+        const topicFields = extractTopicFields(questionToSave);
         const basePayload: Record<string, any> = {
             text: stem,
             type: 'Çoktan Seçmeli',
@@ -260,6 +298,7 @@ export async function saveSkillQuestion(questionToSave: Question): Promise<{
             courseId,
             courseName,
             isSkillBased: true,
+            ...topicFields,
         };
 
         const nowIso = new Date().toISOString();
@@ -271,16 +310,25 @@ export async function saveSkillQuestion(questionToSave: Question): Promise<{
                 createdAt: FieldValue.serverTimestamp(),
                 updatedAt: FieldValue.serverTimestamp(),
             });
+            const savedQuestion = {
+                ...basePayload,
+                id: docRef.id,
+                teacherId: caller.uid,
+                createdAt: nowIso,
+                updatedAt: nowIso,
+            } as Question;
             invalidateSkillPoolCache();
+            try {
+                await upsertStaticSkillQuestions([savedQuestion]);
+            } catch (staticError) {
+                console.warn('Static skill question upsert skipped:', staticError);
+            }
+            await recordCurriculumUpdate({
+                examQuestions: [getDirtyTopicKey(basePayload.topicId)],
+            }).catch(() => {});
             return {
                 success: true,
-                question: {
-                    ...basePayload,
-                    id: docRef.id,
-                    teacherId: caller.uid,
-                    createdAt: nowIso,
-                    updatedAt: nowIso,
-                } as Question,
+                question: savedQuestion,
             };
         }
 
@@ -290,21 +338,36 @@ export async function saveSkillQuestion(questionToSave: Question): Promise<{
             return { success: false, error: 'Düzenlenecek soru bulunamadı.' };
         }
 
+        const previousTopicKey = getDirtyTopicKey(existingSnap.data()?.topicId);
         await docRef.update({
             ...basePayload,
             updatedAt: FieldValue.serverTimestamp(),
         });
+        const savedQuestion = {
+            ...(serializeFirestoreData(existingSnap.data() || {}) as any),
+            ...basePayload,
+            id: rawId,
+            teacherId: existingSnap.data()?.teacherId || caller.uid,
+            createdAt: serializeFirestoreData(existingSnap.data()?.createdAt) || nowIso,
+            updatedAt: nowIso,
+        } as Question;
         invalidateSkillPoolCache();
+        try {
+            await upsertStaticSkillQuestions([savedQuestion]);
+        } catch (staticError) {
+            console.warn('Static skill question upsert skipped:', staticError);
+        }
+        const dirtyTopicKeys = Array.from(new Set([
+            previousTopicKey,
+            getDirtyTopicKey(savedQuestion.topicId),
+        ]));
+        await recordCurriculumUpdate({
+            examQuestions: dirtyTopicKeys,
+        }).catch(() => {});
 
         return {
             success: true,
-            question: {
-                ...basePayload,
-                id: rawId,
-                teacherId: existingSnap.data()?.teacherId || caller.uid,
-                createdAt: serializeFirestoreData(existingSnap.data()?.createdAt) || nowIso,
-                updatedAt: nowIso,
-            } as Question,
+            question: savedQuestion,
         };
     } catch (error: any) {
         console.error('Error saving skill question:', error);
@@ -324,6 +387,7 @@ export async function deleteSkillQuestions(ids: string[]): Promise<{ success: bo
         }
 
         const adminDb = getAdminDb();
+        const indexedTopicKeys = await getStaticTopicKeysForQuestionIds(uniqueIds).catch(() => [] as string[]);
         const chunkSize = 450;
         for (let i = 0; i < uniqueIds.length; i += chunkSize) {
             const chunk = uniqueIds.slice(i, i + chunkSize);
@@ -334,6 +398,21 @@ export async function deleteSkillQuestions(ids: string[]): Promise<{ success: bo
             await batch.commit();
         }
         invalidateSkillPoolCache();
+
+        let removedTopicKeys: string[] = [];
+        try {
+            const removed = await removeStaticSkillQuestions(uniqueIds);
+            removedTopicKeys = removed.topicKeys;
+        } catch (staticError) {
+            console.warn('Static skill question removal skipped:', staticError);
+        }
+        const dirtyTopicKeys = Array.from(new Set([
+            ...indexedTopicKeys,
+            ...removedTopicKeys,
+        ]));
+        if (dirtyTopicKeys.length > 0) {
+            await recordCurriculumUpdate({ examQuestions: dirtyTopicKeys }).catch(() => {});
+        }
 
         return { success: true, count: uniqueIds.length };
     } catch (error: any) {
@@ -418,6 +497,7 @@ function validateSkillQuestionInput(
             courseId: String(input?.courseId || '').trim(),
             courseName: String(input?.courseName || options?.courseName || '').trim(),
             isSkillBased: true,
+            ...extractTopicFields(input),
         },
     };
 }
@@ -497,6 +577,8 @@ export async function saveSkillQuestionsBulk(
 
         const chunkSize = 400;
         const collectionRef = adminDb.collection('examQuestions');
+        const nowIso = new Date().toISOString();
+        const createdQuestions: Question[] = [];
         for (let i = 0; i < prepared.length; i += chunkSize) {
             const chunk = prepared.slice(i, i + chunkSize);
             const batch = adminDb.batch();
@@ -508,10 +590,28 @@ export async function saveSkillQuestionsBulk(
                     createdAt: FieldValue.serverTimestamp(),
                     updatedAt: FieldValue.serverTimestamp(),
                 });
+                createdQuestions.push({
+                    ...payload,
+                    id: docRef.id,
+                    teacherId: caller.uid,
+                    createdAt: nowIso,
+                    updatedAt: nowIso,
+                } as Question);
             }
             await batch.commit();
         }
         invalidateSkillPoolCache();
+        try {
+            await upsertStaticSkillQuestions(createdQuestions);
+        } catch (staticError) {
+            console.warn('Static bulk skill question upsert skipped:', staticError);
+        }
+        const dirtyTopicKeys = Array.from(new Set(
+            createdQuestions.map(question => getDirtyTopicKey(question.topicId))
+        ));
+        if (dirtyTopicKeys.length > 0) {
+            await recordCurriculumUpdate({ examQuestions: dirtyTopicKeys }).catch(() => {});
+        }
 
         return { success: true, count: prepared.length };
     } catch (error: any) {
@@ -580,6 +680,7 @@ export async function generateAutoExamsAction(): Promise<{
         const existingIds = new Set(existingSnaps.filter(snap => snap.exists).map(snap => snap.id));
         const missingPlans = plans.filter(plan => !existingIds.has(plan.id));
 
+        const nowIso = new Date().toISOString();
         const chunkSize = 400;
         for (let i = 0; i < missingPlans.length; i += chunkSize) {
             const chunk = missingPlans.slice(i, i + chunkSize);
@@ -614,6 +715,67 @@ export async function generateAutoExamsAction(): Promise<{
             }
             await batch.commit();
         }
+
+        // Statik dosyaları güncel tut: soru dosyaları eksik/bayat ise yeniden yaz,
+        // otomatik deneme indeksini Firestore'daki mevcut + yeni planlarla oluştur.
+        let writtenQuestionTopics: string[] = [];
+        try {
+            const staticQuestions = await getAllStaticSkillQuestions();
+            if (!staticQuestions || staticQuestions.length !== allQuestions.length) {
+                const written = await writeAllSkillQuestionsStatic(allQuestions);
+                writtenQuestionTopics = written.topics;
+            }
+        } catch (staticError) {
+            console.warn('Static skill questions refresh skipped:', staticError);
+        }
+
+        try {
+            const staticMap = new Map<string, any>();
+            const previousStatic = (await getStaticAutoExams()) || [];
+            for (const exam of previousStatic) staticMap.set(exam.id, exam);
+            existingSnaps
+                .filter(snap => snap.exists)
+                .forEach(snap => {
+                    if (plans.some(plan => plan.id === snap.id)) {
+                        staticMap.set(snap.id, toStaticAutoExamFromAssignment(snap.id, snap.data() || {}));
+                    }
+                });
+            for (const plan of missingPlans) {
+                staticMap.set(plan.id, toStaticAutoExamFromAssignment(plan.id, {
+                    title: plan.title,
+                    teacherId: caller.uid,
+                    assignmentType: 'deneme',
+                    classId: plan.classId,
+                    className: plan.className,
+                    courseId: plan.courseId,
+                    courseName: plan.courseName,
+                    unitId: plan.unitId,
+                    unitName: plan.unitName,
+                    topicIds: [plan.topicId],
+                    topicNames: [plan.topicName],
+                    topicName: plan.topicName,
+                    questionIds: plan.questionIds,
+                    assignedTo: [],
+                    duration: plan.duration,
+                    scoringMode: 'difficulty',
+                    rewardThresholds: [],
+                    isAutoExam: true,
+                    autoExamTopicId: plan.topicId,
+                    autoExamSetNumber: plan.setNumber,
+                    autoExamSortOrder: plan.sortOrder,
+                    targetGrade: plan.targetGrade,
+                    createdAt: nowIso,
+                }));
+            }
+            await writeStaticAutoExams(Array.from(staticMap.values()));
+        } catch (staticError) {
+            console.warn('Static auto exams refresh skipped:', staticError);
+        }
+
+        await recordCurriculumUpdate({
+            autoExams: true,
+            ...(writtenQuestionTopics.length > 0 ? { examQuestions: writtenQuestionTopics } : {}),
+        }).catch(() => {});
 
         return {
             success: true,

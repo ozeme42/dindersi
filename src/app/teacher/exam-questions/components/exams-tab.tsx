@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import type { Assignment } from '@/lib/types';
 import { deleteExam } from '@/app/teacher/exams/actions';
+import { invalidateCachedAction } from '@/hooks/use-cached-action';
 import { generateAutoExamsAction } from '../actions';
 import { useToast } from '@/hooks/use-toast';
 import { Button } from '@/components/ui/button';
@@ -110,6 +111,7 @@ export function ExamsTab({ exams, onEdit, onGoCreate, onChanged }: ExamsTabProps
         try {
             const result = await generateAutoExamsAction();
             if (result.success) {
+                invalidateCachedAction('teacher-exam-overview');
                 const created = result.created || 0;
                 const skipped = result.skipped || 0;
                 toast({
@@ -134,6 +136,8 @@ export function ExamsTab({ exams, onEdit, onGoCreate, onChanged }: ExamsTabProps
         try {
             const result = await deleteExam(id);
             if (result.success) {
+                invalidateCachedAction('teacher-exam-overview');
+                invalidateCachedAction(`teacher-exam-detail:${id}`);
                 toast({ title: 'Silindi', description: 'Deneme sınavı kaldırıldı.' });
                 await onChanged();
             } else {

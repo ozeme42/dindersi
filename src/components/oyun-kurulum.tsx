@@ -14,10 +14,7 @@ import type { Course, Unit, Topic } from "@/lib/types";
 import { StudentOyunKurulum } from "@/components/student-oyun-kurulum";
 import { getCourseDisplayInfo, sortCoursesByPriority } from "@/lib/course-order";
 import { getTeacherActivitiesUrl } from "@/lib/game-navigation";
-
-// Firebase Bağlantıları
-import { db } from '@/lib/firebase';
-import { doc, getDoc } from 'firebase/firestore';
+import { getCachedData, setCachedData } from '@/lib/lesson-cache';
 
 // --- TİP TANIMLARI ---
 type EnrichedCourse = Course & {
@@ -203,31 +200,13 @@ function GeneralOyunKurulum({
       classId: "", className: "", courseId: "", courseName: "", courseColor: "from-slate-700 to-slate-800", unitId: "", unitName: "", topicName: ""
     });
 
-    // 1. ÖĞRENCİNİN SINIF BİLGİSİNİ FİRESTORE'DAN OTOMATİK ÇEK
+    // 1. ÖĞRENCİNİN SINIF BİLGİSİ: AuthContext kullanıcı belgesini zaten canlı
+    // dinlediği için ek Firestore okuması yapılmaz.
     useEffect(() => {
-        const fetchStudentClass = async () => {
-            if (!user || !user.uid) {
-                setIsClassFetching(false);
-                return;
-            }
-            try {
-                const userDocRef = doc(db, 'users', user.uid);
-                const docSnap = await getDoc(userDocRef);
-                
-                if (docSnap.exists()) {
-                    const data = docSnap.data();
-                    const className = data.class?.split(' - ')[0];
-                    setDbUserClass(className || null);
-                }
-            } catch (error) {
-                console.error("Sınıf bilgisi çekilirken hata:", error);
-            } finally {
-                setIsClassFetching(false);
-            }
-        };
-
-        fetchStudentClass();
-    }, [user]);
+        const className = user?.uid ? (user.class?.split(' - ')[0] || null) : null;
+        setDbUserClass(className);
+        setIsClassFetching(false);
+    }, [user?.uid, user?.class]);
 
     // 2. GÖREV MODUNDAYSA DİREKT YÖNLENDİR
     useEffect(() => {
@@ -277,8 +256,19 @@ function GeneralOyunKurulum({
       setIsLoading(true);
       try {
           const userId = isStatic ? undefined : user?.uid;
-          const { classGroups: fetchedClassGroups, error } = await getCurriculumForSelection(dataType, isStatic, userId);
-          
+          const cacheKey = `curriculum_selection_v1_${dataType}_${String(isStatic)}_${userId || 'guest'}`;
+          let fetchedClassGroups = getCachedData<ClassGroup[]>(cacheKey);
+          let error: string | undefined;
+
+          if (!fetchedClassGroups) {
+              const response = await getCurriculumForSelection(dataType, isStatic, userId);
+              fetchedClassGroups = response.classGroups;
+              error = response.error;
+              if (!error && fetchedClassGroups) {
+                  setCachedData(cacheKey, fetchedClassGroups, 2 * 60 * 1000);
+              }
+          }
+
           if (error) { setClassGroups([]); return; }
           
           const classGroupsWithData = (fetchedClassGroups || []).map((group, groupIndex) => ({

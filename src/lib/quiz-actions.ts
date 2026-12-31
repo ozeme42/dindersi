@@ -6,12 +6,10 @@ import type { Question, GetQuizInput, GetQuizOutput, ActivityItem } from "@/lib/
 export type { GetQuizOutput };
 import path from 'path';
 import fs from 'fs/promises';
-import { db } from "@/lib/firebase"; 
 import { getAdminDb } from "@/lib/firebase-admin";
-import { collection, doc, getDoc, query, where, getDocs, limit as firestoreLimit, Query, and, collectionGroup } from "firebase/firestore";
 import { normalizeTr, isDefinitionValidAndClean } from "./quiz-validation";
 import { normalizeConcept } from "./concept-utils";
-import { ensureContainerCurriculumFresh } from "./live-curriculum-sync";
+import { ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy } from "./live-curriculum-sync";
 
 // This is a type guard to check if an object is a valid Question.
 function isQuestion(obj: any): obj is Question {
@@ -144,35 +142,31 @@ export async function getQuestionsFromBank(params: GetQuizInput): Promise<GetQui
         const isActivity = questionTypes && (questionTypes.includes('definition') || questionTypes.includes('concept') || questionTypes.includes('sentence'));
         const collectionName = isActivity ? "activityItems" : "questions";
 
-        let q: Query = collection(db, collectionName);
-        let conditions: any[] = [];
+        const adminDb = getAdminDb();
+        let q: FirebaseFirestore.Query = adminDb.collection(collectionName);
 
         if (topicId && topicId !== 'all') {
-            conditions.push(where("topicId", "==", topicId));
+            q = q.where("topicId", "==", topicId);
         } else if (unitId && unitId !== 'all') {
-            conditions.push(where("unitId", "==", unitId));
+            q = q.where("unitId", "==", unitId);
         } else if (courseId && courseId !== 'all') {
-            conditions.push(where("courseId", "==", courseId));
+            q = q.where("courseId", "==", courseId);
         }
         
         if (difficulty && difficulty.length > 0) {
-            conditions.push(where("difficulty", "in", difficulty));
+            q = q.where("difficulty", "in", difficulty);
         }
         if (questionTypes && questionTypes.length > 0) {
             const typeMap: { [key: string]: string } = { 'mcq': 'Çoktan Seçmeli', 'tf': 'Doğru/Yanlış', 'fitb': 'Boşluk Doldurma' };
             const mappedTypes = questionTypes.map(qt => typeMap[qt] || qt);
-            conditions.push(where("type", "in", mappedTypes));
+            q = q.where("type", "in", mappedTypes);
         }
         
         // KOTA KORUMASI: Asla limitsiz sorgu atma! İhtiyaç olanın en fazla 2 katını veya max 40 belge çek.
         const safeLimit = Math.min(Math.max(questionCount * 2, 20), 40);
-        conditions.push(firestoreLimit(safeLimit));
-
-        if (conditions.length > 0) {
-            q = query(q, and(...conditions));
-        }
+        q = q.limit(safeLimit);
         
-        const querySnapshot = await getDocs(q);
+        const querySnapshot = await q.get();
         const allQuestions = querySnapshot.docs.map(doc => {
             const data = doc.data();
             return { id: doc.id, ...data } as Question | ActivityItem;
@@ -209,7 +203,7 @@ const STATIC_FILE_CACHE = new Map<string, StaticFileCacheEntry>();
 const STATIC_TOPIC_CACHE = new Map<string, (ActivityItem | Question)[]>();
 const STATIC_TOPIC_TIMESTAMPS = new Map<string, number>();
 const STATIC_TOPIC_MTIMES = new Map<string, number>();
-const STATIC_TOPIC_TTL_MS = 20_000;
+const STATIC_TOPIC_TTL_MS = 5 * 60_000;
 let CACHED_MANIFEST: { mtimeMs: number; data: any } | null = null;
 
 export async function clearStaticGameCache() {
@@ -296,26 +290,22 @@ async function fetchLiveTopicDoc(
 ): Promise<any | null> {
     try {
         const adminDb = getAdminDb();
+        const pickFields = (data: any) => ({
+            writingContent: data?.writingContent,
+            updatedAt: data?.updatedAt,
+        });
         if (resolvedCourseId && resolvedUnitId) {
             const snap = await adminDb
                 .collection('courses').doc(resolvedCourseId)
                 .collection('units').doc(resolvedUnitId)
                 .collection('topics').doc(topicIdToFetch)
                 .get();
-            if (snap.exists) return snap.data();
+            if (snap.exists) return pickFields(snap.data());
         }
-        const rootSnap = await adminDb.collection('topics').doc(topicIdToFetch).get();
-        if (rootSnap.exists) return rootSnap.data();
-    } catch {
-        // Fallback to client SDK below
-    }
-    try {
-        if (resolvedCourseId && resolvedUnitId) {
-            const cSnap = await getDoc(doc(db, 'courses', resolvedCourseId, 'units', resolvedUnitId, 'topics', topicIdToFetch));
-            if (cSnap.exists()) return cSnap.data();
-        }
-        const rSnap = await getDoc(doc(db, 'topics', topicIdToFetch));
-        if (rSnap.exists()) return rSnap.data();
+        const rootSnap = await adminDb
+            .collection('topics').doc(topicIdToFetch)
+            .get();
+        if (rootSnap.exists) return pickFields(rootSnap.data());
     } catch {
         // Ignore read error
     }
@@ -344,14 +334,24 @@ async function readStudioItemsForTopic(
         }
     }
 
-    const [actRaw, actItemsRaw, yazRaw, actMtime, yazMtime, liveTopicData] = await Promise.all([
+    const [actRaw, actItemsRaw, yazRaw, actMtime, yazMtime] = await Promise.all([
         readJsonFile(activityPath),
         readJsonFile(activityItemsPath),
         readJsonFile(yazilacaklarPath),
         getFileMtimeMs(activityPath),
         getFileMtimeMs(yazilacaklarPath),
-        fetchLiveTopicDoc(topicIdToFetch, resolvedCourseId, resolvedUnitId),
     ]);
+
+    // Statik-first: senkronizasyon sağlıklıysa ve yerel dosyalarda veri varsa
+    // Firestore'a hiç gitme (0 okuma). Aksi halde canlı writingContent ile karşılaştır.
+    const staticHasAnyData =
+        (Array.isArray(actRaw) && actRaw.length > 0) ||
+        (Array.isArray(actItemsRaw) && actItemsRaw.length > 0) ||
+        (yazRaw && typeof yazRaw === 'object' && Object.keys(yazRaw).length > 0);
+    const shouldFetchLive = !isStaticCurriculumSyncHealthy() || !staticHasAnyData;
+    const liveTopicData = shouldFetchLive
+        ? await fetchLiveTopicDoc(topicIdToFetch, resolvedCourseId, resolvedUnitId)
+        : null;
 
     const activityData: any[] = (Array.isArray(actRaw) && actRaw.length > 0)
         ? actRaw
@@ -440,16 +440,13 @@ async function readStudioItemsForTopic(
 
     const loadFirestoreActivityItems = async (includeConceptsAndDefs: boolean) => {
         try {
-            let docsData: any[] = [];
-            try {
-                const adminDb = getAdminDb();
-                const snapAdmin = await adminDb.collection('activityItems').where('topicId', '==', topicIdToFetch).get();
-                docsData = snapAdmin.docs.map(d => d.data());
-            } catch {
-                const qAct = query(collection(db, "activityItems"), where("topicId", "==", topicIdToFetch));
-                const snapAct = await getDocs(qAct);
-                docsData = snapAct.docs.map(d => d.data());
-            }
+            const adminDb = getAdminDb();
+            const snapAdmin = await adminDb
+                .collection('activityItems')
+                .where('topicId', '==', topicIdToFetch)
+                .select('type', 'content')
+                .get();
+            const docsData: any[] = snapAdmin.docs.map(d => d.data());
             docsData.forEach(item => {
                 if (item?.type === 'sentence') {
                     const txt = String(item.content?.text || '').trim();
@@ -593,9 +590,13 @@ const readDataForTopic = async (
     let dbQuestions: Question[] = [];
     if (questionData.length === 0) {
         try {
-            const q = query(collection(db, "questions"), where("topicId", "==", topicIdToFetch));
-            const snap = await getDocs(q);
-            dbQuestions = snap.docs.map(d => ({ id: d.id, ...d.data() } as Question));
+            const adminDb = getAdminDb();
+            const snap = await adminDb
+                .collection('questions')
+                .where('topicId', '==', topicIdToFetch)
+                .limit(200)
+                .get();
+            dbQuestions = snap.docs.map(d => ({ id: d.id, ...(d.data() as any) } as Question));
         } catch (err) {
             console.warn(`Firestore questions fallback warning for ${topicIdToFetch}:`, err);
         }
@@ -642,12 +643,15 @@ async function resolveCourseIdForUnit(unitId: string): Promise<string | null> {
         }
     }
     try {
-        const coursesSnap = await getDocs(collection(db, 'courses'));
-        for (const cDoc of coursesSnap.docs) {
-            const uDoc = await getDoc(doc(db, 'courses', cDoc.id, 'units', unitId));
-            if (uDoc.exists()) {
-                return cDoc.id;
-            }
+        const adminDb = getAdminDb();
+        const coursesSnap = await adminDb.collection('courses').select().get();
+        if (coursesSnap.docs.length > 0) {
+            const unitRefs = coursesSnap.docs.map(cDoc =>
+                adminDb.collection('courses').doc(cDoc.id).collection('units').doc(unitId)
+            );
+            const unitSnaps = await adminDb.getAll(...unitRefs);
+            const idx = unitSnaps.findIndex(s => s.exists);
+            if (idx >= 0) return coursesSnap.docs[idx].id;
         }
     } catch {}
     return null;
@@ -708,7 +712,11 @@ export async function getStaticGameData(params: {
         // Manifest'te yoksa (öğretmenin Firestore'a eklediği ünite/konuysa) Firestore topics ID'lerini ekle
         if (topicIds.size === 0 && courseId && courseId !== 'all' && courseId !== 'preview-course') {
             try {
-                const topicsSnap = await getDocs(collection(db, `courses/${courseId}/units/${unitId}/topics`));
+                const adminDb = getAdminDb();
+                const topicsSnap = await adminDb
+                    .collection(`courses/${courseId}/units/${unitId}/topics`)
+                    .select()
+                    .get();
                 topicsSnap.docs.forEach(d => topicIds.add(d.id));
             } catch (tErr) {
                 console.warn("Firestore unit topics subcollection fetch warning:", tErr);
@@ -766,13 +774,19 @@ export async function getStaticGameData(params: {
 
         if (topicRefs.length === 0) {
             try {
-                const unitsSnap = await getDocs(collection(db, `courses/${courseId}/units`));
-                for (const uDoc of unitsSnap.docs) {
-                    const topicsSnap = await getDocs(collection(db, `courses/${courseId}/units/${uDoc.id}/topics`));
-                    for (const tDoc of topicsSnap.docs) {
+                const adminDb = getAdminDb();
+                const unitsSnap = await adminDb.collection(`courses/${courseId}/units`).select().get();
+                const topicSnaps = await Promise.all(
+                    unitsSnap.docs.map(uDoc =>
+                        adminDb.collection(`courses/${courseId}/units/${uDoc.id}/topics`).select().get()
+                            .then(tSnap => ({ unitId: uDoc.id, tSnap }))
+                    )
+                );
+                for (const { unitId: uId, tSnap } of topicSnaps) {
+                    for (const tDoc of tSnap.docs) {
                         if (!seenTopicIds.has(tDoc.id)) {
                             seenTopicIds.add(tDoc.id);
-                            topicRefs.push({ topicId: tDoc.id, unitId: uDoc.id });
+                            topicRefs.push({ topicId: tDoc.id, unitId: uId });
                         }
                     }
                 }

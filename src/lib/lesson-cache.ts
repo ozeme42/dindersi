@@ -6,6 +6,7 @@ interface CacheEntry<T = any> {
   data: T;
   timestamp: number;
   expiresAt: number;
+  version?: number;
 }
 
 // In-memory cache for ultra-fast same-session navigation (0ms, no JSON.parse cost)
@@ -48,14 +49,15 @@ export const isGameStep = (step: any): boolean => {
 /**
  * Generic getter for cached data from in-memory or localStorage cache.
  */
-export function getCachedData<T = any>(key: string): T | null {
+export function getCachedData<T = any>(key: string, expectedVersion?: number): T | null {
   if (!key) return null;
   const now = Date.now();
 
   // 1. Check memory cache first
   const mem = memoryCache.get(key);
   if (mem) {
-    if (now < mem.expiresAt && mem.data !== undefined && mem.data !== null) {
+    const versionMismatch = expectedVersion !== undefined && mem.version !== expectedVersion;
+    if (!versionMismatch && now < mem.expiresAt && mem.data !== undefined && mem.data !== null) {
       return mem.data as T;
     }
     memoryCache.delete(key);
@@ -70,12 +72,13 @@ export function getCachedData<T = any>(key: string): T | null {
 
     const parsed: CacheEntry<T> = JSON.parse(raw);
     if (parsed && parsed.data !== undefined && parsed.data !== null) {
-      if (now < parsed.expiresAt) {
+      const versionMismatch = expectedVersion !== undefined && parsed.version !== expectedVersion;
+      if (!versionMismatch && now < parsed.expiresAt) {
         // Hydrate memory cache
         memoryCache.set(key, parsed);
         return parsed.data;
       } else {
-        // Expired
+        // Expired veya sürüm değişmiş
         localStorage.removeItem(`${CACHE_PREFIX}${key}`);
       }
     }
@@ -92,7 +95,8 @@ export function getCachedData<T = any>(key: string): T | null {
 export function setCachedData<T = any>(
   key: string,
   data: T,
-  ttlMs: number = DEFAULT_TTL_MS
+  ttlMs: number = DEFAULT_TTL_MS,
+  version?: number
 ): void {
   if (!key || data === undefined || data === null) return;
 
@@ -101,6 +105,7 @@ export function setCachedData<T = any>(
     data,
     timestamp: now,
     expiresAt: now + ttlMs,
+    ...(version !== undefined ? { version } : {}),
   };
 
   // 1. Save to in-memory cache
@@ -138,8 +143,8 @@ export function invalidateCachedData(key: string): void {
 
 // ═════════ STEP / FLOW SPECIFIC HELPERS ═════════
 
-export function getCachedSteps(topicId: string): LessonStep[] | null {
-  const steps = getCachedData<LessonStep[]>(`flow_${topicId}`);
+export function getCachedSteps(topicId: string, expectedVersion?: number): LessonStep[] | null {
+  const steps = getCachedData<LessonStep[]>(`flow_${topicId}`, expectedVersion);
   if (!steps || !Array.isArray(steps)) return null;
   // Yalnızca yayında olmayan adımları filtrele; oyun adımları akışta kalır
   return steps.filter(s => s.isPublished ?? true);
@@ -148,11 +153,12 @@ export function getCachedSteps(topicId: string): LessonStep[] | null {
 export function setCachedSteps(
   topicId: string,
   steps: LessonStep[],
-  ttlMs: number = DEFAULT_TTL_MS
+  ttlMs: number = DEFAULT_TTL_MS,
+  version?: number
 ): void {
   if (!steps || !Array.isArray(steps)) return;
   const cleanSteps = steps.filter(s => s.isPublished ?? true);
-  setCachedData<LessonStep[]>(`flow_${topicId}`, cleanSteps, ttlMs);
+  setCachedData<LessonStep[]>(`flow_${topicId}`, cleanSteps, ttlMs, version);
 }
 
 export function getCachedTeacherSteps(topicId: string): LessonStep[] | null {

@@ -12,11 +12,14 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
 import { FullscreenToggle } from "@/components/fullscreen-toggle";
-import { doc, getDoc, getDocFromServer, getDocs, collection, onSnapshot, writeBatch, serverTimestamp, increment, query, orderBy, arrayUnion } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import { CourseSidebar } from "@/components/course-sidebar";
 import { getCachedSteps, setCachedSteps } from "@/lib/lesson-cache";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
+import { fetchCurriculumFresh, getClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import {
+    getStudentLessonCourseAction,
+    getTopicStepsFallbackAction,
+    saveLessonTopicProgressAction,
+} from "@/app/student/ders/actions";
 import { enterDocumentFullscreen } from "@/lib/fullscreen";
 
 type LocalProgress = {
@@ -30,26 +33,7 @@ const EMPTY_TEST_COUNTS = {};
 const MemoizedSidebar = React.memo(CourseSidebar);
 const POINTS_PER_QUESTION = 100;
 
-/**
- * Manifest'teki hasFlowContent bayrağı, yalnızca alt konularda akış olduğunda da true gelebiliyor.
- * Öğrenci tarafında "Ünite Akışını Başlat" butonunu yalnızca gerçekten akış içeriği olan ünitelerde
- * göstermek için statik akış dosyasının varlığını (veya önbelleği) kontrol ederiz.
- */
-async function detectUnitFlowAvailability(units: Unit[]): Promise<Record<string, boolean>> {
-    const candidates = (units || []).filter(u => Boolean((u as any).hasFlowContent));
-    const entries = await Promise.all(candidates.map(async (unit) => {
-        try {
-            if ((getCachedSteps(unit.id)?.length || 0) > 0) {
-                return [unit.id, true] as const;
-            }
-            const res = await fetch(`/curriculum/flows/${unit.id}.json`, { method: 'HEAD', cache: 'no-store' });
-            return [unit.id, res.ok] as const;
-        } catch {
-            return [unit.id, false] as const;
-        }
-    }));
-    return Object.fromEntries(entries);
-}
+
 
 function PageContent() {
     const params = useParams();
@@ -58,7 +42,6 @@ function PageContent() {
     const { user } = useAuth();
     const courseId = params['ders-adi'] as string;
     const unitIdFromUrl = params.unitId as string;
-    const userId = user?.uid ?? null;
     const { toast } = useToast();
 
     const [course, setCourse] = useState<Course | null>(null);
@@ -82,6 +65,9 @@ function PageContent() {
     const contentRequestRef = useRef(0);
     const savingRef = useRef(false);
     const isTeacher = user?.role === 'teacher' || user?.role === 'superadmin';
+    // AuthContext kullanıcı belgesini canlı dinlediği için ek Firestore okumasına gerek yok.
+    const userDataRef = useRef(user);
+    userDataRef.current = user;
 
     // Persist student lesson theme (isolated from teacher smartboard dark default)
     useEffect(() => {
@@ -125,28 +111,22 @@ function PageContent() {
     const fetchStepsForContent = useCallback(async (contentId: string, unitId?: string): Promise<LessonStep[]> => {
         const targetUnitId = unitId || unitIdFromUrl;
 
-        // 1. CANLI FIRESTORE ÖNCELİĞİ (Sunucudan güncel adımları al; her açılışta son sürüm gelir)
-        try {
-            if (courseId && targetUnitId) {
-                const topicRef = doc(db, 'courses', courseId, 'units', targetUnitId, 'topics', contentId);
-                const topicSnap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
-                if (topicSnap.exists() && Array.isArray(topicSnap.data()?.steps) && topicSnap.data().steps.length > 0) {
-                    const liveSteps = topicSnap.data().steps;
-                    setCachedSteps(contentId, liveSteps);
-                    return filterPublishedSteps(liveSteps);
-                }
-            }
-        } catch (e) {
-            console.warn(`Firestore check for steps ${contentId} failed:`, e);
+        // 0. Güncel müfredat sürümü (2 sn'lik minik istek; canlı değişiklikte önbelleği geçersiz kılar)
+        const version = await getClientCurriculumVersion();
+
+        // 1. YEREL ÖNBELLEK (0 içerik trafiği): sürüm aynıysa aynı konuya tekrar girişte anında açılır.
+        const cached = getCachedSteps(contentId, version);
+        if (cached && cached.length > 0) {
+            return filterPublishedSteps(cached);
         }
 
-        // 2. STATİK JSON YEDEĞİ (Firestore'da kayıt yoksa taze sürüm kontrolüyle çek)
+        // 2. SÜRÜMLÜ STATİK JSON (tarayıcı önbelleğiyle uyumlu; değişmeyen içerik yeniden indirilmez)
         try {
-            const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`, undefined, true);
+            const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`);
             if (res.ok) {
                 const steps = await res.json();
                 if (Array.isArray(steps) && steps.length > 0) {
-                    setCachedSteps(contentId, steps);
+                    setCachedSteps(contentId, steps, 30 * 60 * 1000, version);
                     return filterPublishedSteps(steps);
                 }
             }
@@ -154,10 +134,21 @@ function PageContent() {
             console.warn(`Could not fetch static flow for ${contentId}:`, e);
         }
 
-        // 3. ÇEVRİMDIŞI ÖNBELLEK YEDEĞİ
-        const cached = getCachedSteps(contentId);
-        if (cached && cached.length > 0) {
-            return filterPublishedSteps(cached);
+        // 3. STATİK DOSYA YOKSA SUNUCU TARAFI ADMIN SDK YEDEĞİ (select: sadece steps)
+        try {
+            if (courseId && targetUnitId) {
+                const { steps } = await getTopicStepsFallbackAction({
+                    courseId,
+                    unitId: targetUnitId,
+                    topicId: contentId,
+                });
+                if (Array.isArray(steps) && steps.length > 0) {
+                    setCachedSteps(contentId, steps, 30 * 60 * 1000, version);
+                    return filterPublishedSteps(steps);
+                }
+            }
+        } catch (e) {
+            console.warn(`Firestore check for steps ${contentId} failed:`, e);
         }
 
         return [];
@@ -168,83 +159,33 @@ function PageContent() {
         const requestId = ++courseRequestRef.current;
         setIsLoading(true);
         try {
-            const [progressSnap, userSnap, manifestRes] = await Promise.all([
-                userId ? getDoc(doc(db, 'users', userId, 'progress', courseId)) : Promise.resolve(null),
-                userId ? getDoc(doc(db, 'users', userId)) : Promise.resolve(null),
-                fetchCurriculumFresh('/curriculum/manifest.json')
-            ]);
+            // Tek sunucu çağrısı: ders ağacı + ünite akış uygunluğu (0 istemci Firestore/manifest indirmesi)
+            const state = await getStudentLessonCourseAction(courseId);
             if (requestId !== courseRequestRef.current) return;
 
             const mergedProgress: UserProgress = {};
-            if (progressSnap?.exists()) {
-                Object.assign(mergedProgress, progressSnap.data());
-            }
-            if (userSnap?.exists()) {
-                const userData = userSnap.data();
-                const completedTopicsList = userData?.completedTopics || [];
-                const topicCompletionCounts = userData?.topicCompletionCounts || {};
-                completedTopicsList.forEach((tId: string) => {
-                    if (!mergedProgress[tId]) {
-                        mergedProgress[tId] = {
-                            completionCount: topicCompletionCounts[tId] || 1,
-                            lastCompleted: new Date().toISOString()
-                        };
-                    }
-                });
-                Object.entries(topicCompletionCounts).forEach(([tId, count]) => {
-                    if (!mergedProgress[tId]) {
-                        mergedProgress[tId] = {
-                            completionCount: Number(count) || 1,
-                            lastCompleted: new Date().toISOString()
-                        };
-                    }
-                });
-            }
+            const currentUserData = (userDataRef.current as any) || {};
+            const completedTopicsList = currentUserData?.completedTopics || [];
+            const topicCompletionCounts = currentUserData?.topicCompletionCounts || {};
+            completedTopicsList.forEach((tId: string) => {
+                mergedProgress[tId] = {
+                    completionCount: Number(topicCompletionCounts[tId] || 1) || 1,
+                    lastCompleted: new Date().toISOString()
+                };
+            });
+            Object.entries(topicCompletionCounts).forEach(([tId, count]) => {
+                if (!mergedProgress[tId]) {
+                    mergedProgress[tId] = {
+                        completionCount: Number(count) || 1,
+                        lastCompleted: new Date().toISOString()
+                    };
+                }
+            });
             setCompletedTopics(mergedProgress);
 
-            let courseData: Course | undefined;
-            if (manifestRes.ok) {
-                const manifest = await manifestRes.json();
-                for (const group of manifest.classGroups || []) {
-                    const foundCourse = group.courses?.find((c: Course) => c.id === courseId);
-                    if (foundCourse) { courseData = foundCourse; break; }
-                }
-            }
-
-            // Fallback: If not in manifest, try fetching from Firestore
-            if (!courseData) {
-                const courseDoc = await getDoc(doc(db, 'courses', courseId));
-                if (requestId !== courseRequestRef.current) return;
-                if (courseDoc.exists()) {
-                    const cData = { id: courseDoc.id, ...courseDoc.data() } as Course;
-                    const unitsSnap = await getDocs(query(collection(db, `courses/${courseId}/units`), orderBy("title", "asc")));
-                    const units = [];
-                    for (const uDoc of unitsSnap.docs) {
-                        const uData = { id: uDoc.id, ...uDoc.data() } as Unit;
-                        const topicsSnap = await getDocs(query(collection(db, `courses/${courseId}/units/${uDoc.id}/topics`), orderBy("title", "asc")));
-                        const topics = topicsSnap.docs.map(t => ({ id: t.id, ...t.data() } as Topic));
-                        units.push({ ...uData, topics });
-                    }
-                    courseData = { ...cData, units };
-                }
-            }
-            if (requestId !== courseRequestRef.current) return;
-
-            if (!courseData) { return; }
-            const sortedCourse: Course = {
-                ...courseData,
-                units: [...(courseData.units || [])]
-                    .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }))
-                    .map(unit => ({
-                        ...unit,
-                        topics: [...(unit.topics || [])]
-                            .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }))
-                    }))
-            };
-            const availability = await detectUnitFlowAvailability(sortedCourse.units || []);
-            if (requestId !== courseRequestRef.current) return;
-            setUnitFlowAvailability(availability);
-            setCourse(sortedCourse);
+            if (!state.course) { return; }
+            setUnitFlowAvailability(state.unitFlowAvailability || {});
+            setCourse(state.course as Course);
         } catch (error: any) {
             console.error("Ders verisi alınırken hata:", error);
             if (requestId === courseRequestRef.current) {
@@ -255,7 +196,7 @@ function PageContent() {
                 setIsLoading(false);
             }
         }
-    }, [courseId, userId, toast]);
+    }, [courseId, toast]);
 
     // Ders değişince tüm ders durumunu sıfırla (kullanıcı belgesi güncellendiğinde tetiklenmez).
     useEffect(() => {
@@ -319,7 +260,8 @@ function PageContent() {
         const firstUncompletedTopic = searchPool.find(t => !isTopicCompleted(t.id) && isTopicUnlocked(t.id));
         const targetTopic = firstUncompletedTopic || searchPool[0] || allTopicsInOrder[0];
         if (targetTopic) {
-            void preloadTarget(targetTopic, false);
+            // Sadece harita için hedef konu bilgisini tut; akış adımlarını kullanıcı açmadan indirme.
+            setActiveContent(targetTopic);
         }
         return () => { cancelled = true; };
     }, [isLoading, isContentLoading, allTopicsInOrder, activeContent, isTopicCompleted, isTopicUnlocked, fetchStepsForContent, unitIdFromUrl, initialTopicIdFromUrl, toast, router, courseId]);
@@ -452,38 +394,26 @@ function PageContent() {
         savingRef.current = true;
         const currentCompletionData = completedTopics[contentId];
         const currentCompletionCount = currentCompletionData ? (currentCompletionData.completionCount || 0) : 0;
-        const newCompletionCount = currentCompletionCount + 1;
-        const willEarnPoints = currentCompletionCount < 2;
-        const totalScore = willEarnPoints ? score : 0;
-        const toastTitle = currentCompletionCount === 0 ? "Harika! Bölüm Bitti!" : "Bölüm Tekrarı!";
-        const toastDescription = willEarnPoints
-            ? `Tebrikler! Bu dersten toplam ${score} Puan kazandın!`
-            : "Bu bölümü daha önce tamamladığın için tekrar puan kazanmadın.";
 
         try {
-            const batch = writeBatch(db);
-            const progressRef = doc(db, 'users', user.uid, 'progress', course.id);
-            const userRef = doc(db, 'users', user.uid);
-            batch.set(progressRef, { [contentId]: { completionCount: newCompletionCount, lastCompleted: serverTimestamp() } }, { merge: true });
-
-            const userUpdates: Record<string, any> = {
-                completedTopics: arrayUnion(contentId),
-                [`topicCompletionCounts.${contentId}`]: newCompletionCount
-            };
-            if (totalScore > 0) {
-                userUpdates.score = increment(totalScore);
+            const result = await saveLessonTopicProgressAction({
+                userId: user.uid,
+                courseId: course.id,
+                contentId,
+                courseTitle: course.title,
+                contentTitle: activeContentData.data.title,
+                isUnitFlow,
+                score,
+            });
+            if (!result.success) {
+                throw new Error(result.error || 'İlerleme kaydedilemedi.');
             }
-            batch.set(userRef, userUpdates, { merge: true });
-
-            if (totalScore > 0) {
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid, points: totalScore, timestamp: serverTimestamp(),
-                    gameType: isUnitFlow ? 'Ünite Tamamlama' : 'Ders Tamamlama',
-                    context: `${course.title} - ${activeContentData.data.title} (${newCompletionCount}. kez)`,
-                });
-            }
-            await batch.commit();
+            const newCompletionCount = result.newCompletionCount ?? (currentCompletionCount + 1);
+            const earnedPoints = result.earnedPoints ?? (currentCompletionCount < 2);
+            const toastTitle = currentCompletionCount === 0 ? "Harika! Bölüm Bitti!" : "Bölüm Tekrarı!";
+            const toastDescription = earnedPoints
+                ? `Tebrikler! Bu dersten toplam ${result.totalScore ?? score} Puan kazandın!`
+                : "Bu bölümü daha önce tamamladığın için tekrar puan kazanmadın.";
             setCompletedTopics(prev => ({ ...prev, [contentId]: { completionCount: newCompletionCount, lastCompleted: new Date().toISOString() } }));
             setLocalProgressMap(prev => { const n = { ...prev }; delete n[contentId]; return n; });
             toast({ title: toastTitle, description: toastDescription, duration: 5000 });
@@ -502,8 +432,8 @@ function PageContent() {
         if (!activeContentData) return;
         void enterDocumentFullscreen();
         const content = activeContentData.data;
-        if (isTopicCompleted(content.id)) {
-            void handleSelectContent(content, { updateUrl: true });
+        if (isTopicCompleted(content.id) || !(content as any).steps?.length) {
+            void handleSelectContent(content, { updateUrl: true, ignoreLock: true });
             return;
         }
         setView('content');

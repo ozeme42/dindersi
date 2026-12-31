@@ -2,7 +2,8 @@
 
 import { useState, useEffect, useCallback, Suspense, useRef } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
-import { getDenemeQuestionsAction, submitDenemeScoreAction } from '../actions';
+import { getDenemeAttemptAction, submitDenemeScoreAction } from '../actions';
+import { invalidateCachedAction } from '@/hooks/use-cached-action';
 import type { Question } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import {
@@ -31,13 +32,10 @@ import { useToast } from '@/hooks/use-toast';
 import { useAuth } from '@/context/auth-context';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { SkillQuestionStimulus } from '@/components/skill-question-stimulus';
-import { collection, doc, getDoc, getDocs, query, where } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import {
     FULL_CORRECT_BONUS,
     SKILL_POINTS_BY_DIFFICULTY,
     buildDenemeContext,
-    buildDenemeMainEventId,
     getQuestionPointValue,
 } from '@/lib/deneme-scoring';
 
@@ -190,44 +188,22 @@ function DenemeGame() {
         }
 
         try {
-            const assignmentRef = doc(db, 'assignments', assignmentId);
-            const assignmentSnap = await getDoc(assignmentRef);
-            if (!assignmentSnap.exists()) {
-                setError("Atama bulunamadı.");
-                setIsLoading(false);
-                return;
-            }
-
-            // Tek seferlik çözüm: daha önce sonuç kaydı varsa tekrar çözmeye izin verme.
-            const context = buildDenemeContext(assignmentId);
-            const mainEventSnap = await getDoc(doc(db, 'scoreEvents', buildDenemeMainEventId(assignmentId, user.uid)));
-            let solvedBefore = mainEventSnap.exists();
-            if (!solvedBefore) {
-                const solvedSnap = await getDocs(
-                    query(
-                        collection(db, 'scoreEvents'),
-                        where('gameType', '==', 'Deneme'),
-                        where('context', '==', context)
-                    )
-                );
-                solvedBefore = solvedSnap.docs.some(d => (d.data() as any)?.userId === user.uid);
-            }
-            if (solvedBefore) {
+            const result = await getDenemeAttemptAction({ assignmentId, userId: user.uid });
+            if (!result.success) {
+                setError(result.error || "Veri alınırken bir hata oluştu.");
+            } else if (result.alreadySolved) {
+                // Tek seferlik çözüm: daha önce sonuç kaydı varsa tekrar çözmeye izin verme.
                 setAlreadySolved(true);
-                setIsLoading(false);
-                return;
-            }
-
-            const result = await getDenemeQuestionsAction({ questionIds });
-            if (result.error) {
-                setError(result.error);
-            } else if (result.questions.length === 0) {
-                setError("Deneme soruları bulunamadı.");
             } else {
-                setQuestions(result.questions);
-                setAnswers(new Array(result.questions.length).fill(null));
-                setFlagged(new Set());
-                setCurrentQuestionIndex(0);
+                const loadedQuestions = result.questions || [];
+                if (loadedQuestions.length === 0) {
+                    setError("Deneme soruları bulunamadı.");
+                } else {
+                    setQuestions(loadedQuestions);
+                    setAnswers(new Array(loadedQuestions.length).fill(null));
+                    setFlagged(new Set());
+                    setCurrentQuestionIndex(0);
+                }
             }
         } catch (e) {
             setError("Veri alınırken bir hata oluştu.");
@@ -327,6 +303,8 @@ function DenemeGame() {
                     title: "Sınav Başarıyla Kaydedildi!",
                     description: `Kazandığın puan: +${result.totalPoints ?? result.points ?? 0} XP${bonusText}`,
                 });
+                invalidateCachedAction(`student-exams:${user.uid}`);
+                invalidateCachedAction(`student-exam-result:${user.uid}:${assignmentId}`);
                 router.replace(`/student/deneme/sonuc/${assignmentId}`);
             } else if (result.alreadySolved) {
                 toast({
@@ -334,6 +312,8 @@ function DenemeGame() {
                     description: "Her deneme yalnızca bir kez çözülebilir.",
                     variant: "destructive",
                 });
+                invalidateCachedAction(`student-exams:${user.uid}`);
+                invalidateCachedAction(`student-exam-result:${user.uid}:${assignmentId}`);
                 router.replace(`/student/deneme/sonuc/${assignmentId}`);
             } else {
                 toast({ title: "Hata", description: result.error || "Sınav kaydedilemedi.", variant: "destructive" });

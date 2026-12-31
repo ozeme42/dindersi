@@ -48,8 +48,8 @@ import { LibraryImportDialog } from './library-import-dialog';
 import { PdfSlidePlayer, formatPdfEmbedUrl } from '@/components/pdf-slide-player';
 import { useToast } from "@/hooks/use-toast";
 import { Checkbox } from "./ui/checkbox";
-import { db } from "@/lib/firebase";
-import { collection, query, getDocs, orderBy, doc, getDoc } from 'firebase/firestore';
+import { getContentTreeAction } from '@/app/teacher/smartboard/setup-actions';
+import { getRegisteredAssetsAction } from '@/app/teacher/smartboard/registered-assets-actions';
 import { getDefaultStepMinutes } from '@/lib/lesson-step-validation';
 
 const getInitialFormData = (item: Partial<LessonStep> | null): LessonStep | null => {
@@ -416,89 +416,21 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
             let notesList: string[] = [];
             let definitionsList: { concept: string; definition: string }[] = [];
 
-            // 1. Statik yazılacaklar dosyası: /curriculum/yazilacaklar/${topicId}.json
             try {
-                const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json?v=${Date.now()}`);
-                if (res.ok) {
-                    const data = await res.json();
-                    if (Array.isArray(data?.notes) && data.notes.length > 0) {
-                        notesList = data.notes.filter(Boolean);
-                    }
-                    if (Array.isArray(data?.conceptDefinitions) && data.conceptDefinitions.length > 0) {
-                        definitionsList = data.conceptDefinitions
-                            .filter((item: any) => item && (item.concept || item.term) && (item.definition || item.meaning))
-                            .map((item: any) => ({
-                                concept: String(item.concept || item.term).trim(),
-                                definition: String(item.definition || item.meaning).trim()
-                            }));
-                    }
-                }
+                const result = await getRegisteredAssetsAction({
+                    courseId: context?.courseId,
+                    unitId: context?.unitId,
+                    topicId,
+                });
+                definitionsList = (result.concepts || [])
+                    .filter((c) => c.concept && c.definition)
+                    .map((c) => ({ concept: String(c.concept).trim(), definition: String(c.definition).trim() }));
+                notesList = (result.sentences || [])
+                    .map((s) => String(s.correctSentence || '').trim())
+                    .filter(Boolean)
+                    .map((note, idx) => (/^\d+[\.\)]\s*/.test(note) ? note : `${idx + 1}. ${note}`));
             } catch (err) {
-                console.warn("Statik yazilacaklar okunamadı:", err);
-            }
-
-            // 2. Firestore writingContent
-            if ((notesList.length === 0 || definitionsList.length === 0) && context?.courseId && context?.unitId) {
-                try {
-                    const topicRef = doc(db, 'courses', context.courseId, 'units', context.unitId, 'topics', topicId);
-                    const topicSnap = await getDoc(topicRef);
-                    if (topicSnap.exists()) {
-                        const tData = topicSnap.data();
-                        if (notesList.length === 0 && Array.isArray(tData?.writingContent?.notes) && tData.writingContent.notes.length > 0) {
-                            notesList = tData.writingContent.notes.filter(Boolean);
-                        }
-                        if (definitionsList.length === 0 && Array.isArray(tData?.writingContent?.conceptDefinitions) && tData.writingContent.conceptDefinitions.length > 0) {
-                            definitionsList = tData.writingContent.conceptDefinitions
-                                .filter((item: any) => item && item.concept && item.definition)
-                                .map((item: any) => ({
-                                    concept: String(item.concept).trim(),
-                                    definition: String(item.definition).trim()
-                                }));
-                        }
-                    }
-                } catch (e) {
-                    console.warn("Firestore writingContent okunamadı:", e);
-                }
-            }
-
-            // 3. Statik activities dosyaları
-            if (notesList.length === 0 || definitionsList.length === 0) {
-                const staticUrls = [
-                    `/curriculum/activities/${topicId}.json?v=${Date.now()}`,
-                    `/curriculum/activityItems/${topicId}.json?v=${Date.now()}`,
-                    `/curriculum/activity-items/${topicId}.json?v=${Date.now()}`
-                ];
-                for (const url of staticUrls) {
-                    try {
-                        const aRes = await fetch(url);
-                        if (aRes.ok) {
-                            const aData = await aRes.json();
-                            if (Array.isArray(aData)) {
-                                const loadedDefs: { concept: string; definition: string }[] = [];
-                                const loadedSentences: string[] = [];
-                                aData.forEach((item: any) => {
-                                    if (item.type === 'definition') {
-                                        const concept = item.content?.term || item.concept || item.term || item.title;
-                                        const definition = item.content?.definition || item.definition;
-                                        if (concept && definition) {
-                                            loadedDefs.push({ concept: String(concept).trim(), definition: String(definition).trim() });
-                                        }
-                                    } else if (item.type === 'sentence') {
-                                        const s = item.content?.text || item.text;
-                                        if (s) loadedSentences.push(String(s).trim());
-                                    }
-                                });
-                                if (definitionsList.length === 0 && loadedDefs.length > 0) {
-                                    definitionsList = loadedDefs;
-                                }
-                                if (notesList.length === 0 && loadedSentences.length > 0) {
-                                    notesList = loadedSentences.map((s, idx) => `${idx + 1}. ${s}`);
-                                }
-                            }
-                        }
-                    } catch (e) {}
-                    if (notesList.length > 0 && definitionsList.length > 0) break;
-                }
+                console.warn("Kayıtlı konu notları alınamadı:", err);
             }
 
             // 4. Fallback: kavramlar var ama defter notları boşsa
@@ -594,18 +526,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
         if (isOpen && editedStep?.type === 'activityLink' && allCourses.length === 0) {
             const fetchCourses = async () => {
                 try {
-                    const coursesSnapshot = await getDocs(query(collection(db, "courses")));
-                    const coursesData = await Promise.all(coursesSnapshot.docs.map(async (courseDoc) => {
-                        const course = { id: courseDoc.id, ...courseDoc.data() } as Course & { units: (Unit & { topics: Topic[]})[] };
-                        const unitsSnapshot = await getDocs(query(collection(db, `courses/${course.id}/units`)));
-                        course.units = await Promise.all(unitsSnapshot.docs.map(async (unitDoc) => {
-                            const unit = { id: unitDoc.id, ...unitDoc.data() } as Unit & { topics: Topic[] };
-                            const topicsSnapshot = await getDocs(query(collection(db, `courses/${course.id}/units/${unit.id}/topics`)));
-                            unit.topics = topicsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }) as Topic);
-                            return unit;
-                        }));
-                        return course;
-                    }));
+                    const { courses: coursesData } = await getContentTreeAction('activity-counts.json');
                     setAllCourses(coursesData);
                 } catch (e) {
                     console.error("Courses fetch error in StepEditorDialog:", e);

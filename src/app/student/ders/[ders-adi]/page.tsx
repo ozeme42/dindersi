@@ -1,13 +1,9 @@
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
 import { Loader2 } from 'lucide-react';
 import { useRouter, useParams } from 'next/navigation';
-
-import { db } from '@/lib/firebase';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
-import { collection, getDocs, orderBy, query } from 'firebase/firestore';
+import { getFirstUnitForCourseAction } from '@/app/student/ders/actions';
 
 export default function CourseRedirectPage() {
     const router = useRouter();
@@ -19,33 +15,7 @@ export default function CourseRedirectPage() {
         if (courseId) {
             const findFirstUnitAndRedirect = async () => {
                 try {
-                    let firstUnitId: string | null = null;
-                    const res = await fetchCurriculumFresh('/curriculum/manifest.json');
-                    if (res.ok) {
-                        const manifest = await res.json();
-                        let targetCourse = null;
-                        for (const group of manifest.classGroups || []) {
-                            const found = group.courses?.find((c: any) => c.id === courseId);
-                            if (found) {
-                                targetCourse = found;
-                                break;
-                            }
-                        }
-
-                        if (targetCourse && targetCourse.units && targetCourse.units.length > 0) {
-                            const sortedUnits = targetCourse.units.sort((a: any, b: any) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
-                            firstUnitId = sortedUnits[0].id;
-                        }
-                    }
-
-                    // Fallback to Firestore if not found in manifest
-                    if (!firstUnitId) {
-                        const unitsSnap = await getDocs(query(collection(db, `courses/${courseId}/units`), orderBy("title", "asc")));
-                        if (!unitsSnap.empty) {
-                            firstUnitId = unitsSnap.docs[0].id;
-                        }
-                    }
-
+                    const { firstUnitId } = await getFirstUnitForCourseAction(courseId);
                     if (firstUnitId) {
                         router.replace(`/student/ders/${courseId}/${firstUnitId}`);
                     } else {

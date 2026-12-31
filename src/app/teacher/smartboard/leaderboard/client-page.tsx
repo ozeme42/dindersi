@@ -29,8 +29,7 @@ import {
     AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import Link from 'next/link';
-import { collection, getDocs } from "firebase/firestore";
-import { db } from "@/lib/firebase";
+import { getGameSetupClassesAction } from "@/app/teacher/smartboard/setup-actions";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { TeacherShell } from "@/components/teacher-shell";
 
@@ -49,8 +48,8 @@ export function SmartboardLeaderboardClientPage() {
     const [isResetting, setIsResetting] = useState(false);
 
     useEffect(() => {
-        getDocs(collection(db, "classes"))
-            .then(snap => setAllClasses(snap.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass))))
+        getGameSetupClassesAction()
+            .then(list => setAllClasses(list as SchoolClass[]))
             .catch(err => console.error("Error fetching classes:", err));
     }, []);
     

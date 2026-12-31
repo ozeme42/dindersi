@@ -3,7 +3,6 @@
 
 import { useState, useEffect, Suspense, useMemo, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -17,11 +16,10 @@ import {
 import Link from "next/link";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { getQuestionsFromBank, type GetQuizOutput } from "@/lib/quiz-actions";
+import { getGamePlaySetupAction } from "@/app/teacher/smartboard/setup-actions";
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import { cn, deduplicateStudents } from "@/lib/utils";
 import type { SchoolClass, UserProfile, GetQuizInput } from "@/lib/types";
-import { collection, getDocs, query, where, doc, getDoc } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import { useToast } from "@/hooks/use-toast";
 import { playSound } from "@/lib/audio-service";
 import { FullscreenToggle } from "@/components/fullscreen-toggle";
@@ -220,88 +218,13 @@ function IndividualCompetitionComponent() {
                 }
                 
                 // 2. Sınıf ve Havuzu Getir (Gelişmiş Fallback'li)
-                const classId = searchParams.get('classId');
-                const classNameParam = searchParams.get('className') || '';
-                let cData: SchoolClass | null = null;
-
-                if (classId) {
-                    try {
-                        const classDoc = await getDoc(doc(db, "classes", classId));
-                        if (classDoc.exists()) {
-                            cData = { id: classDoc.id, ...classDoc.data() } as SchoolClass;
-                        } else if (classNameParam) {
-                            const classQuery = query(collection(db, "classes"), where("name", "==", classNameParam));
-                            const classSnap = await getDocs(classQuery);
-                            if (!classSnap.empty) {
-                                cData = { id: classSnap.docs[0].id, ...classSnap.docs[0].data() } as SchoolClass;
-                            }
-                        }
-                    } catch (e) {
-                        console.warn("Sınıf Firestore'dan okunamadı, URL parametresi kullanılacak:", e);
-                    }
-
-                    const gradeVal = (classNameParam || classId).replace(/[^0-9]/g, '') || '5';
-                    if (!cData) {
-                        cData = {
-                            id: classId,
-                            name: classNameParam || `${gradeVal}. Sınıf`,
-                            branches: ['A', 'B', 'C', 'D'],
-                            createdAt: new Date().toISOString()
-                        };
-                    }
-                    setCurrentClass(cData);
-
-                    if (cData) {
-                        try {
-                            const targetClassName = (cData.name || '').trim().toLowerCase();
-                            const gradeVal = targetClassName.match(/\d+/)?.[0] || '';
-
-                            let allGuests: UserProfile[] = [];
-
-                            // 1. Önce yerel JSON dosyasını dene (0ms, 0 Firestore reads)
-                            try {
-                                const fileRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
-                                if (fileRes.ok) {
-                                    allGuests = await fileRes.json();
-                                }
-                            } catch (fErr) {
-                                console.warn("Yerel sanal öğrenciler dosyası okunamadı, Firestore'a geçiliyor:", fErr);
-                            }
-
-                            // 2. Yerel dosya yoksa veya boşsa Firestore fallback
-                            if (!allGuests || allGuests.length === 0) {
-                                const sQuery = query(collection(db, "users"), where("role", "==", "guest"));
-                                const sSnap = await getDocs(sQuery);
-                                allGuests = sSnap.docs.map(d => ({ uid: d.id, ...d.data() } as UserProfile));
-                            }
-
-                            let students = allGuests.filter(u => {
-                                const sc = (u.class || '').trim().toLowerCase();
-                                const sGrade = sc.match(/\d+/)?.[0] || '';
-                                return gradeVal ? sGrade === gradeVal : sc.includes(targetClassName);
-                            });
-
-                            setStudentPool(deduplicateStudents(students));
-                        } catch (e) {
-                            console.warn("Öğrenciler çekilirken hata:", e);
-                            setStudentPool([]);
-                        }
-                    }
-                } else {
-                    let allGuests: UserProfile[] = [];
-                    try {
-                        const fileRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
-                        if (fileRes.ok) allGuests = await fileRes.json();
-                    } catch {}
-                    if (allGuests.length > 0) {
-                        const filtered = allGuests.filter(u => u.class === SUMMER_SCHOOL_CLASS_NAME);
-                        setStudentPool(deduplicateStudents(filtered.length > 0 ? filtered : allGuests));
-                    } else {
-                        const sQuery = query(collection(db, "users"), where("class", "==", SUMMER_SCHOOL_CLASS_NAME));
-                        const sSnap = await getDocs(sQuery);
-                        setStudentPool(deduplicateStudents(sSnap.docs.map(d => ({ uid: d.id, ...d.data() } as UserProfile))));
-                    }
-                }
+                const { classData, students } = await getGamePlaySetupAction({
+                    classId: searchParams.get('classId'),
+                    className: searchParams.get('className'),
+                    summerSchoolClassName: SUMMER_SCHOOL_CLASS_NAME,
+                });
+                if (classData) setCurrentClass(classData as SchoolClass);
+                setStudentPool(deduplicateStudents((students || []) as UserProfile[]));
             } catch (err: any) {
                 console.error("Veri yükleme hatası:", err);
                 setError("Veriler yüklenirken hata oluştu.");

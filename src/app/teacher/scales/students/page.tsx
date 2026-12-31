@@ -17,8 +17,7 @@ import { Progress } from '@/components/ui/progress';
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 // Firebase
-import { collection, getDocs, query, orderBy } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { getGameSetupClassesAction } from '@/app/teacher/smartboard/setup-actions';
 import { cn } from '@/lib/utils';
 import { getStudentAnalysis } from './actions';
 import { TeacherShell } from '@/components/teacher-shell';
@@ -62,9 +61,8 @@ export default function StudentAnalysisPage() {
     useEffect(() => {
         const fetchClasses = async () => {
             try {
-                const classesSnap = await getDocs(query(collection(db, 'classes'), orderBy('name')));
-                const classes = classesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass));
-                setAllClasses(classes);
+                const classes = await getGameSetupClassesAction();
+                setAllClasses(classes as SchoolClass[]);
             } catch (error) {
                 console.error("Sınıflar çekilemedi:", error);
             } finally {

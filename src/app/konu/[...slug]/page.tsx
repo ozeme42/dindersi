@@ -2,7 +2,8 @@
 
 import React, { useCallback, useEffect, useState, useRef, useMemo } from 'react';
 import { useParams, usePathname, useSearchParams, useRouter } from 'next/navigation';
-import { fetchCurriculumFresh, CURRICULUM_INVALIDATED_EVENT } from '@/lib/curriculum-fetch';
+import { fetchCurriculumFresh, getClientCurriculumVersion, CURRICULUM_INVALIDATED_EVENT } from '@/lib/curriculum-fetch';
+import { getCachedSteps } from '@/lib/lesson-cache';
 import {
     fetchTopicGameDataCounts,
     evaluateGameAvailability,
@@ -68,8 +69,8 @@ import Link from 'next/link';
 import type { YazilacaklarContent } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
 import { isGameVisibleForUser } from '@/lib/game-visibility';
-import { db } from '@/lib/firebase';
-import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
+import { getTopicHtmlFallbackAction } from '@/app/konu/actions';
+import { getTopicStepsFallbackAction } from '@/app/student/ders/actions';
 import { loadTopicNotesAndDefinitions } from '@/lib/topic-notes-loader';
 import { WordwallTab } from '@/components/wordwall';
 import { SketchnoteNotesViewer } from '@/components/sketchnote-notes-viewer';
@@ -177,19 +178,12 @@ const SummaryTab = ({
                     console.warn('Static ozet fetch failed, falling back to Firestore:', staticErr);
                 }
 
-                const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const topicSnap = await getDoc(topicRef);
+                const fallback = await getTopicHtmlFallbackAction({ courseId, unitId, topicId });
                 if (!isMounted) return;
-                if (topicSnap.exists()) {
-                    setHtmlContent(
-                        topicSnap.data().htmlContent ||
-                            '<p class="text-center p-8 text-slate-500 font-medium">Özet içeriği henüz eklenmemiş.</p>'
-                    );
-                } else {
-                    setHtmlContent(
+                setHtmlContent(
+                    fallback.htmlContent ||
                         '<p class="text-center p-8 text-slate-500 font-medium">Özet içeriği henüz eklenmemiş.</p>'
-                    );
-                }
+                );
             } catch (e) {
                 console.error(e);
                 if (isMounted) {
@@ -1203,27 +1197,42 @@ function TopicPageContent() {
         setFlowLoaded(false);
         const loadFlowCount = async () => {
             try {
+                // 1. Yerel önbellek: sürüm aynıysa daha önce açılan konu için 0 içerik isteği
+                const version = await getClientCurriculumVersion();
+                const cachedSteps = getCachedSteps(topicId, version);
+                if (cachedSteps && cachedSteps.length > 0) {
+                    if (isMounted) {
+                        setHasFlow(true);
+                        setFlowStepsCount(cachedSteps.length);
+                    }
+                    return;
+                }
+
+                // 2. Sürümlü statik akış dosyası (tarayıcı önbelleğiyle uyumlu)
+                try {
+                    const res = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`);
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (!isMounted) return;
+                        if (Array.isArray(data) && data.length > 0) {
+                            setHasFlow(true);
+                            setFlowStepsCount(data.length);
+                            return;
+                        }
+                    }
+                } catch {}
+
+                // 3. Statik dosya yoksa sunucu tarafı Admin SDK yedeği (select: sadece steps)
                 if (courseId && unitId) {
                     try {
-                        const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                        const snap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
+                        const { steps } = await getTopicStepsFallbackAction({ courseId, unitId, topicId });
                         if (!isMounted) return;
-                        if (snap.exists() && Array.isArray(snap.data()?.steps) && snap.data().steps.length > 0) {
+                        if (Array.isArray(steps) && steps.length > 0) {
                             setHasFlow(true);
-                            setFlowStepsCount(snap.data().steps.length);
-                            return;
+                            setFlowStepsCount(steps.length);
                         }
                     } catch {}
                 }
-                try {
-                    const res = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`, undefined, true);
-                    const data = res.ok ? await res.json() : null;
-                    if (!isMounted) return;
-                    if (Array.isArray(data) && data.length > 0) {
-                        setHasFlow(true);
-                        setFlowStepsCount(data.length);
-                    }
-                } catch {}
             } finally {
                 if (isMounted) setFlowLoaded(true);
             }

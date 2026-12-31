@@ -1,11 +1,10 @@
 'use server';
 
-import { db } from '@/lib/firebase';
-import { doc, collection, serverTimestamp, runTransaction } from 'firebase/firestore'; // collection eklendi
+import { getAdminDb } from '@/lib/firebase-admin';
+import { FieldValue } from 'firebase-admin/firestore';
 import type { UserProfile } from '@/lib/types';
 
 // Türkiye saatine göre tarih stringi (YYYY-MM-DD)
-// Bu fonksiyonu utils'den de alabilirsin ama burada garanti olsun diye inline tanımladım.
 function getTurkeyDateString(date: Date = new Date()): string {
     return date.toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' });
 }
@@ -15,28 +14,33 @@ export async function claimWheelPrize(userId: string, prizeAmount: number): Prom
         return { success: false, error: 'Eksik veri.' };
     }
 
-    const userRef = doc(db, 'users', userId);
+    const adminDb = getAdminDb();
+    const userRef = adminDb.collection('users').doc(userId);
     const todayStr = getTurkeyDateString();
 
     try {
-        await runTransaction(db, async (transaction) => {
+        await adminDb.runTransaction(async (transaction) => {
             const userDoc = await transaction.get(userRef);
-            if (!userDoc.exists()) {
+            if (!userDoc.exists) {
                 throw new Error("Kullanıcı bulunamadı.");
             }
-            
-            const userData = userDoc.data() as UserProfile;
+
+            const userData: any = userDoc.data() as UserProfile;
 
             // --- GÜVENLİK KONTROLLERİ ---
             // 1. Seri Kontrolü
             if ((userData.currentStreak || 0) < 7) {
-                // Not: Test aşamasında burayı yorum satırı yapabilirsin.
                 throw new Error("Çarkı çevirmek için 7 günlük seriye ulaşmalısın.");
             }
 
             // 2. Tarih Kontrolü (Bugün çevirdi mi?)
-            const lastSpinStr = userData.lastWheelSpin 
-                ? getTurkeyDateString(userData.lastWheelSpin.toDate()) // Timestamp -> Date -> String
+            const lastSpinDate = userData.lastWheelSpin?.toDate
+                ? userData.lastWheelSpin.toDate()
+                : userData.lastWheelSpin
+                    ? new Date(userData.lastWheelSpin)
+                    : null;
+            const lastSpinStr = lastSpinDate && !Number.isNaN(lastSpinDate.getTime())
+                ? getTurkeyDateString(lastSpinDate)
                 : "";
 
             if (lastSpinStr === todayStr) {
@@ -44,20 +48,18 @@ export async function claimWheelPrize(userId: string, prizeAmount: number): Prom
             }
 
             // --- GÜNCELLEME ---
-            // 1. Kullanıcı Puanını ve Çark Tarihini Güncelle
-            transaction.update(userRef, { 
+            transaction.update(userRef, {
                 score: (userData.score || 0) + prizeAmount,
-                lastWheelSpin: serverTimestamp() // Firestore sunucu zamanı
+                lastWheelSpin: FieldValue.serverTimestamp(),
             });
 
-            // 2. Skor Geçmişine Kayıt At
-            const scoreEventRef = doc(collection(db, 'scoreEvents'));
+            const scoreEventRef = adminDb.collection('scoreEvents').doc();
             transaction.set(scoreEventRef, {
                 userId: userId,
                 points: prizeAmount,
                 gameType: 'Hediye Puan',
                 context: 'Şans Çarkı Ödülü',
-                timestamp: serverTimestamp(),
+                timestamp: FieldValue.serverTimestamp(),
             });
         });
 

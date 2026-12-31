@@ -1,7 +1,7 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, runTransaction, arrayUnion, updateDoc, collection, query, where, getDocs, addDoc, serverTimestamp, getCountFromServer, getDoc } from 'firebase/firestore';
+import { FieldValue } from 'firebase-admin/firestore';
+import { getAdminDb } from '@/lib/firebase-admin';
 import { unstable_noStore as noStore } from 'next/cache';
 import { getQuestionsFromBank } from '@/lib/quiz-actions';
 import type { Question } from '@/lib/types';
@@ -14,16 +14,15 @@ const POINT_EARN_LIMIT = 2; // Puan kazanma limiti
 export async function checkGamePlayLimitAction(userId: string, context: string): Promise<boolean> {
   noStore();
   try {
-    const scoreEventsRef = collection(db, 'scoreEvents');
-    // Bu kullanıcı bu dersten/konudan bu oyunu kaç kere oynamış?
-    const q = query(
-      scoreEventsRef,
-      where('userId', '==', userId),
-      where('gameType', '==', 'milyoner-yarismasi'), // Standart ID kullanıyoruz
-      where('context', '==', context)
-    );
-    
-    const snapshot = await getCountFromServer(q);
+    const adminDb = getAdminDb();
+    // Bu kullanıcı bu dersten/konudan bu oyunu kaç kere oynamış? (aggregation: belge okumaz)
+    const snapshot = await adminDb
+      .collection('scoreEvents')
+      .where('userId', '==', userId)
+      .where('gameType', '==', 'milyoner-yarismasi')
+      .where('context', '==', context)
+      .count()
+      .get();
     const count = snapshot.data().count;
     
     // Eğer oynama sayısı 2'den azsa (0 veya 1), puan kazanabilir (true).
@@ -59,23 +58,15 @@ export async function checkAndAwardMillionaireBadge(userId: string): Promise<{ s
     return { success: false, error: "Kullanıcı ID'si eksik." };
   }
 
-  const userRef = doc(db, 'users', userId);
   const millionaireBadgeId = 'badge_millionaire';
 
   try {
-    const userDoc = await getDoc(userRef);
-    if (!userDoc.exists()) {
-        throw new Error("Kullanıcı bulunamadı.");
-    }
-    const userData = userDoc.data();
-    
-    // Eğer ownedItems dizisi yoksa veya rozeti içermiyorsa ekle
-    const ownedItems = userData.ownedItems || [];
-    if (!ownedItems.includes(millionaireBadgeId)) {
-        await updateDoc(userRef, {
-            ownedItems: arrayUnion(millionaireBadgeId)
-        });
-    }
+    const adminDb = getAdminDb();
+    const userRef = adminDb.collection('users').doc(userId);
+    // arrayUnion idempotent: belgeyi okumadan (0 ek okuma) güvenle ekler.
+    await userRef.update({
+      ownedItems: FieldValue.arrayUnion(millionaireBadgeId)
+    });
 
     return { success: true };
   } catch (error: any) {

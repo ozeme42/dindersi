@@ -2,11 +2,17 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, getDocs, doc, getDoc, Timestamp } from 'firebase/firestore';
-import type { Assignment, ScoreEvent, Question, UserProfile } from '@/lib/types';
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldPath as AdminFieldPath } from 'firebase-admin/firestore';
+import type { Assignment, ScoreEvent, Question } from '@/lib/types';
 import { buildDenemeBonusEventId } from '@/lib/deneme-scoring';
 import { unstable_noStore as noStore } from 'next/cache';
+import { ensureContainerCurriculumFresh } from '@/lib/live-curriculum-sync';
+import {
+    resolveDenemeAssignment,
+    resolveDenemeQuestions,
+    toIsoString,
+} from '@/lib/deneme-server';
 
 export type ExamRankingEntry = {
     userId: string;
@@ -40,64 +46,49 @@ export async function getExamResultDetails(assignmentId: string, userId: string)
     }
 
     try {
-        const assignmentRef = doc(db, 'assignments', assignmentId);
-        const assignmentSnap = await getDoc(assignmentRef);
-
-        if (!assignmentSnap.exists()) {
+        await ensureContainerCurriculumFresh().catch(() => false);
+        const adminDb = getAdminDb();
+        const resolved = await resolveDenemeAssignment(adminDb, assignmentId);
+        if (!resolved) {
             return { success: false, error: 'Deneme sınavı bulunamadı.' };
         }
-        
-        const assignmentData = assignmentSnap.data();
-        const assignment: Assignment = { 
-            id: assignmentSnap.id, 
-            ...assignmentData,
-            createdAt: (assignmentData.createdAt as Timestamp)?.toDate().toISOString(),
-            dueDate: assignmentData.dueDate ? (assignmentData.dueDate as Timestamp).toDate().toISOString() : undefined,
-        } as Assignment;
+        const assignment = resolved.assignment;
 
+        const [scoreEventSnapshot, bonusSnap] = await Promise.all([
+            adminDb.collection('scoreEvents')
+                .where('userId', '==', userId)
+                .where('gameType', '==', 'Deneme')
+                .where('context', '==', `Deneme ID: ${assignmentId}`)
+                .select('userId', 'points', 'totalPoints', 'gameType', 'context', 'answers', 'correctCount', 'totalCount', 'fullBonus', 'timestamp', 'isLateSubmission')
+                .limit(1)
+                .get(),
+            adminDb.collection('scoreEvents').doc(buildDenemeBonusEventId(assignmentId, userId)).get(),
+        ]);
 
-        const scoreEventQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Deneme'),
-            where('context', '==', `Deneme ID: ${assignmentId}`)
-        );
-        const scoreEventSnapshot = await getDocs(scoreEventQuery);
-        
         if (scoreEventSnapshot.empty) {
             return { success: false, error: 'Bu deneme için bir sonuç kaydı bulunamadı.' };
         }
 
         const scoreEventDoc = scoreEventSnapshot.docs[0];
-        const scoreEventData = scoreEventDoc.data();
+        const scoreEventData = scoreEventDoc.data() as any;
         const scoreEvent: ScoreEvent = {
             id: scoreEventDoc.id,
             ...scoreEventData,
-            timestamp: (scoreEventData.timestamp as Timestamp)?.toDate().toISOString(),
+            timestamp: toIsoString(scoreEventData.timestamp),
         } as ScoreEvent;
 
-        let bonusPoints = 0;
-        try {
-            const bonusSnap = await getDoc(doc(db, 'scoreEvents', buildDenemeBonusEventId(assignmentId, userId)));
-            if (bonusSnap.exists()) {
-                bonusPoints = Number((bonusSnap.data() as any)?.points) || 0;
-            }
-        } catch {
-            bonusPoints = 0;
-        }
+        const bonusPoints = bonusSnap.exists ? (Number((bonusSnap.data() as any)?.points) || 0) : 0;
 
         // Denemeyi çözen tüm öğrencilerin sıralamasını (toplam puan = soru puanı + tam çözüm bonusu)
         // tek seferde hesapla; sonuç sayfasında çözümlerle birlikte gösterilir.
         const ranking: ExamRankingEntry[] = [];
         let currentRank: number | undefined;
         try {
-            const rankingSnapshot = await getDocs(
-                query(
-                    collection(db, 'scoreEvents'),
-                    where('gameType', '==', 'Deneme'),
-                    where('context', '==', `Deneme ID: ${assignmentId}`)
-                )
-            );
+            const rankingSnapshot = await adminDb.collection('scoreEvents')
+                .where('gameType', '==', 'Deneme')
+                .where('context', '==', `Deneme ID: ${assignmentId}`)
+                .select('userId', 'totalPoints', 'points', 'correctCount', 'totalCount', 'timestamp')
+                .get();
             const bestByUser = new Map<string, any>();
             rankingSnapshot.docs.forEach((docSnap) => {
                 const data = docSnap.data() as any;
@@ -120,12 +111,22 @@ export async function getExamResultDetails(assignmentId: string, userId: string)
                 }))
                 .sort((a, b) => (b.totalPoints - a.totalPoints) || (a.timestampMs - b.timestampMs));
 
-            const userDocs = await Promise.all(
-                rankedRaw.map((entry) => getDoc(doc(db, 'users', entry.userId)))
-            );
+            const userMap = new Map<string, any>();
+            const chunkSize = 10;
+            for (let i = 0; i < rankedRaw.length; i += chunkSize) {
+                const chunk = rankedRaw.slice(i, i + chunkSize);
+                const userDocs = await adminDb
+                    .collection('users')
+                    .where(AdminFieldPath.documentId(), 'in', chunk.map((entry) => entry.userId))
+                    .select('displayName', 'username', 'avatar', 'photoURL', 'equippedFrameUrl', 'equippedBadgeId')
+                    .get();
+                userDocs.docs.forEach((docSnap) => {
+                    userMap.set(docSnap.id, docSnap.data() as any);
+                });
+            }
 
             rankedRaw.forEach((entry, index) => {
-                const userData = userDocs[index].exists() ? (userDocs[index].data() as any) : null;
+                const userData = userMap.get(entry.userId) || null;
                 const rank = index + 1;
                 if (entry.userId === userId) currentRank = rank;
                 ranking.push({
@@ -150,46 +151,13 @@ export async function getExamResultDetails(assignmentId: string, userId: string)
             return { success: false, error: 'Denemede soru bulunamadı.' };
         }
 
-        const questionsMap = new Map<string, Question>();
-
-        const fetchFromCollection = async (collectionName: 'examQuestions' | 'questions', ids: string[]) => {
-            const uniqueIds = Array.from(new Set(ids.filter(id => !questionsMap.has(id))));
-            if (uniqueIds.length === 0) return;
-            const docs = await Promise.all(uniqueIds.map(id => getDoc(doc(db, collectionName, id))));
-            docs.forEach(docSnap => {
-                if (!docSnap.exists()) return;
-                const data = docSnap.data();
-                questionsMap.set(docSnap.id, {
-                    id: docSnap.id,
-                    text: data.text || data.statement || '',
-                    type: data.type,
-                    options: data.options,
-                    difficulty: data.difficulty,
-                    courseId: data.courseId,
-                    courseName: data.courseName,
-                    unitId: data.unitId,
-                    topicId: data.topicId,
-                    topic: data.topic,
-                    correctAnswer: data.correctAnswer,
-                    explanation: data.explanation,
-                    isTrue: data.isTrue,
-                    classId: data.classId,
-                    className: data.className,
-                    isSkillBased: data.isSkillBased,
-                    skillArea: data.skillArea,
-                    stimulusType: data.stimulusType,
-                    stimulusTitle: data.stimulusTitle,
-                    stimulusText: data.stimulusText,
-                    stimulusImageUrl: data.stimulusImageUrl,
-                } as Question);
-            });
-        };
-
-        await fetchFromCollection('examQuestions', assignment.questionIds);
-        await fetchFromCollection('questions', assignment.questionIds);
-
-        // Ensure the order of questions matches the order of answers
-        const orderedQuestions = assignment.questionIds.map(id => questionsMap.get(id)).filter(Boolean) as Question[];
+        const staticTopicId = assignment.isAutoExam
+            ? assignment.autoExamTopicId || assignment.topicIds?.[0]
+            : undefined;
+        // Ensure the order of questions matches the order of answers (statik öncelikli)
+        const orderedQuestions = await resolveDenemeQuestions(adminDb, assignment.questionIds, {
+            staticTopicId,
+        });
 
         const finalData: ExamResultDetails = {
             assignment,

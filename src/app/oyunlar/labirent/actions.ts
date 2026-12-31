@@ -1,23 +1,11 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { 
-  doc, 
-  updateDoc, 
-  increment, 
-  collection, 
-  addDoc, 
-  serverTimestamp, 
-  writeBatch, 
-  query, 
-  where, 
-  getCountFromServer,
-} from 'firebase/firestore';
 import { getQuestionsFromBank } from "@/lib/quiz-actions";
 import { isDefinitionValidAndClean } from '@/lib/quiz-validation';
 import type { Question } from '@/lib/types';
 import { unstable_noStore as noStore } from 'next/cache';
+import { submitStandardGameScore } from '@/lib/game-score-server';
 
 
 export async function getMazeQuestionsAction(
@@ -80,42 +68,12 @@ export async function getMazeQuestionsAction(
 }
 
 export async function submitMazeScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-    if (!userId || score <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Labirent'),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        if (attemptsSnapshot.data().count >= 10) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Labirent',
-            context: context,
-            attemptNumber: attemptsSnapshot.data().count + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Error submitting Labirent score:", error);
-        return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-    }
+    const result = await submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Labirent',
+        maxScore: Math.max(0, Number(score) || 0),
+    });
+    return { success: result.success, error: result.error };
 }

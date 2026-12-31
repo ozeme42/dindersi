@@ -1,8 +1,13 @@
 'use server';
 
 import { unstable_noStore as noStore } from 'next/cache';
-import { doc, getDoc } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { FieldPath } from 'firebase-admin/firestore';
+import { getAdminDb } from '@/lib/firebase-admin';
+import {
+    ensureContainerCurriculumFresh,
+    isStaticCurriculumSyncHealthy,
+    readCurriculumManifestCached,
+} from '@/lib/live-curriculum-sync';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { pickStudioDistractors, prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
 import type { MiniGameQuestion } from '@/lib/types';
@@ -27,10 +32,37 @@ async function resolveTopicTitle(topicId?: string): Promise<string> {
     if (!topicId || topicId === 'all' || topicId === 'unit-flow' || topicId === 'preview-topic') {
         return '';
     }
+    // 1. Statik manifest (sunucu RAM/mtime önbelleği, 0 Firestore okuması)
     try {
-        const topicSnap = await getDoc(doc(db, 'topics', topicId));
-        if (topicSnap.exists()) {
-            const title = topicSnap.data()?.title;
+        await ensureContainerCurriculumFresh().catch(() => false);
+        const manifest = await readCurriculumManifestCached();
+        for (const group of manifest?.classGroups || []) {
+            for (const course of group.courses || []) {
+                for (const unit of course.units || []) {
+                    const topic = (unit.topics || []).find((t: any) => t.id === topicId);
+                    if (topic && typeof topic.title === 'string' && topic.title.trim()) {
+                        return topic.title.trim();
+                    }
+                }
+            }
+        }
+        if (isStaticCurriculumSyncHealthy()) {
+            return '';
+        }
+    } catch {
+        // devam: Admin fallback
+    }
+    // 2. Admin SDK fallback: yalnızca `title` alanını seç (select) — belgeyi tamamen okumaz.
+    try {
+        const adminDb = getAdminDb();
+        const snap = await adminDb
+            .collection('topics')
+            .select('title')
+            .where(FieldPath.documentId(), '==', topicId)
+            .limit(1)
+            .get();
+        if (!snap.empty) {
+            const title = snap.docs[0].get('title');
             if (typeof title === 'string' && title.trim()) {
                 return title.trim();
             }

@@ -6,31 +6,10 @@ import { Loader2, Wand2, ArrowLeft, Download, Plus, Minus } from 'lucide-react';
 import type { Topic, YazilacaklarContent, ActivityItem } from '@/lib/types';
 import Link from 'next/link';
 import { useSearchParams, useRouter } from 'next/navigation';
-import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import { cn } from '@/lib/utils';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
-import { getLiveTopicYazilacaklarAction } from '../actions';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
-
-async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
-    if (!topicId) return [];
-    try {
-        const q = query(collection(db, "activityItems"), where("topicId", "==", topicId), where("type", "==", "definition"));
-        const querySnapshot = await getDocs(q);
-        return querySnapshot.docs.map(doc => {
-            const item = doc.data() as ActivityItem;
-            return {
-                concept: item.content.term || '',
-                definition: item.content.definition || ''
-            };
-        }).filter(item => item.concept && item.definition);
-    } catch (error) {
-        console.warn("Error fetching definitions from Firestore:", error);
-        return [];
-    }
-}
+import { getYazilacaklarContent } from '@/app/student/yazilacaklar/actions';
 
 function YazilacaklarDisplayPage() {
     const searchParams = useSearchParams();
@@ -75,92 +54,15 @@ function YazilacaklarDisplayPage() {
         setIsLoading(true);
         setError(null);
         try {
-            let topicData: Topic | null = null;
-            let definitions: { concept: string; definition: string }[] = [];
-            let notes: string[] = [];
-
-            // 1. Canlı Firestore & Statik Zaman Damgalı Stüdyo Verisi
-            try {
-                const liveStudio = await getLiveTopicYazilacaklarAction({ courseId, unitId, topicId });
-                if (liveStudio.success && (liveStudio.conceptDefinitions.length > 0 || liveStudio.notes.length > 0)) {
-                    definitions = liveStudio.conceptDefinitions
-                        .filter((cd) => cd.concept && cd.definition)
-                        .map((cd) => ({ concept: cd.concept, definition: cd.definition }));
-                    notes = liveStudio.notes;
-                    if (liveStudio.title) {
-                        topicData = { id: topicId, title: liveStudio.title } as Topic;
-                    }
-                }
-            } catch (liveErr) {
-                console.warn("Live studio fetch warning:", liveErr);
-            }
-
-            // 2. Try Firestore topic doc / legacy activityItems fallback
-            if ((definitions.length === 0 && notes.length === 0) || !topicData) {
-                try {
-                    const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                    const topicSnap = await getDoc(topicRef);
-                    if (topicSnap.exists()) {
-                        topicData = topicSnap.data() as Topic;
-                        if (definitions.length === 0 && notes.length === 0) {
-                            definitions = await getDefinitionsForTopic(topicId);
-                            notes = topicData.writingContent?.notes || [];
-                            if (definitions.length === 0 && topicData.writingContent?.conceptDefinitions) {
-                                definitions = topicData.writingContent.conceptDefinitions;
-                            }
-                        }
-                    }
-                } catch (fsErr) {
-                    console.warn("Firestore fetch error, falling back to static:", fsErr);
-                }
-            }
-
-            // 2. Static JSON fallback (/curriculum/yazilacaklar/${topicId}.json)
-            if (definitions.length === 0 && notes.length === 0) {
-                try {
-                    const staticRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
-                    if (staticRes.ok) {
-                        const staticJson = await staticRes.json();
-                        if (Array.isArray(staticJson.conceptDefinitions)) {
-                            definitions = staticJson.conceptDefinitions;
-                        }
-                        if (Array.isArray(staticJson.notes)) {
-                            notes = staticJson.notes;
-                        }
-                    }
-                } catch (staticErr) {
-                    console.warn("Static json fetch error:", staticErr);
-                }
-            }
-
-            // 3. Fallback for Topic Title if topicData wasn't found in Firestore
-            if (!topicData) {
-                let foundTitle = '';
-                try {
-                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-                    if (mRes.ok) {
-                        const mData = await mRes.json();
-                        for (const cg of mData.classGroups || []) {
-                            for (const c of cg.courses || []) {
-                                for (const u of c.units || []) {
-                                    for (const t of u.topics || []) {
-                                        if (t.id === topicId) {
-                                            foundTitle = t.title;
-                                            break;
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                } catch (mErr) {}
-                topicData = {
-                    id: topicId,
-                    title: foundTitle || 'Konu Kavram Panosu',
-                    courseId,
-                    unitId,
-                } as Topic;
-            }
+            const result = await getYazilacaklarContent(courseId, unitId, topicId);
+            const definitions = (result.data?.conceptDefinitions || []).filter((cd) => cd.concept && cd.definition);
+            const notes = result.data?.notes || [];
+            const topicData = {
+                id: topicId,
+                title: result.title || 'Konu Kavram Panosu',
+                courseId,
+                unitId,
+            } as Topic;
 
             setTopic(topicData);
             setContent({ conceptDefinitions: definitions, notes: notes });

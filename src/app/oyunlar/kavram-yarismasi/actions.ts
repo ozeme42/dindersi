@@ -1,18 +1,8 @@
 'use server';
 
 import { unstable_noStore as noStore } from 'next/cache';
+import { getAdminDb } from '@/lib/firebase-admin';
 import type { ActivityItem } from '@/lib/types';
-import { db } from "@/lib/firebase";
-import { 
-  collection, 
-  query, 
-  where, 
-  getCountFromServer, 
-  writeBatch, 
-  doc, 
-  serverTimestamp, 
-  increment,
-} from 'firebase/firestore';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { pickStudioDistractors, prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
 import { submitStandardGameScore, type SubmitGameScoreResult } from '@/lib/game-score-server';
@@ -66,6 +56,37 @@ export async function getConceptQuizAction(
     } catch (error: any) {
         console.error("Error getting Kavram Yarışması questions:", error);
         return { error: "Oyun için sorular alınırken bir hata oluştu.", questions: null };
+    }
+}
+
+/**
+ * Bu kullanıcının ilgili konudaki Kavram Yarışması deneme sayısını Admin SDK ile
+ * yalnızca `context` alanını seçerek (select) hesaplar; limit kontrolünde kullanılır.
+ */
+export async function checkConceptQuizAttemptLimitAction(params: {
+    userId: string;
+    topicId?: string | null;
+    topicName?: string | null;
+    maxAttempts: number;
+}): Promise<{ limitReached: boolean; attempts: number }> {
+    const { userId, topicId, topicName, maxAttempts } = params;
+    if (!userId) return { limitReached: false, attempts: 0 };
+    try {
+        const adminDb = getAdminDb();
+        const snap = await adminDb
+            .collection('scoreEvents')
+            .select('context')
+            .where('userId', '==', userId)
+            .where('gameType', 'in', ['Kavram Yarışması', 'kavram-yarismasi'])
+            .get();
+        const attempts = snap.docs.filter((d: any) => {
+            const context = d.get('context');
+            return context === topicId || (typeof context === 'string' && Boolean(topicName) && context.includes(topicName as string));
+        }).length;
+        return { limitReached: attempts >= maxAttempts, attempts };
+    } catch (error) {
+        console.warn('checkConceptQuizAttemptLimitAction warning:', error);
+        return { limitReached: false, attempts: 0 };
     }
 }
 

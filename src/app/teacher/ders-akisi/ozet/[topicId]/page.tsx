@@ -7,8 +7,6 @@ import { Loader2, Wand2, Download, Columns, Save, PlusCircle, Trash2 } from 'luc
 import type { Topic, ActivityItem } from '@/lib/types';
 import Link from 'next/link';
 import { useParams, useSearchParams, useRouter } from 'next/navigation';
-import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import { useToast } from '@/hooks/use-toast';
 import { Textarea } from '@/components/ui/textarea';
 import { Input } from '@/components/ui/input';
@@ -16,25 +14,8 @@ import { generateTopicSummary } from '@/ai/flows/generate-topic-summary-flow';
 import { deleteBulkActivityItems, saveActivityItem } from '@/app/teacher/activity-data/actions';
 import { updateTopicContent } from '@/app/teacher/content-creation/edit/actions';
 import { TeacherShell } from '@/components/teacher-shell';
-import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
-
-async function getDefinitionsForTopic(topicId: string): Promise<ActivityItem[]> {
-    if (!topicId) return [];
-    try {
-        const q = query(collection(db, 'activityItems'), where('topicId', '==', topicId), where('type', '==', 'definition'));
-        const querySnapshot = await getDocs(q);
-        return querySnapshot.docs.map(
-            (docSnap) =>
-                ({
-                    id: docSnap.id,
-                    ...docSnap.data(),
-                }) as ActivityItem
-        );
-    } catch (error) {
-        console.error('Error fetching definitions for topic:', error);
-        return [];
-    }
-}
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { getDersAkisiOzetDataAction } from './actions';
 
 function OzetPageContent() {
     const searchParams = useSearchParams();
@@ -64,86 +45,15 @@ function OzetPageContent() {
         setIsLoading(true);
         setError(null);
         try {
-            const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-            const topicSnap = await getDoc(topicRef);
-
-            if (topicSnap.exists()) {
-                const topicData = topicSnap.data() as Topic;
-                setTopic(topicData);
-
-                const fetchedDefinitions = await getDefinitionsForTopic(topicId);
-                setDefinitions(fetchedDefinitions);
-                setOriginalDefinitionIds(new Set(fetchedDefinitions.map((d) => d.id)));
-                setNotes(topicData.writingContent?.notes || []);
-            } else {
-                let title = 'Ders Özeti';
-                try {
-                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-                    if (mRes.ok) {
-                        const manifest = await mRes.json();
-                        for (const g of manifest.classGroups || []) {
-                            for (const c of g.courses || []) {
-                                for (const u of c.units || []) {
-                                    for (const t of u.topics || []) {
-                                        if (t.id === topicId) {
-                                            title = t.title;
-                                            break;
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                } catch {}
-
-                let staticNotes: string[] = [];
-                let staticDefs: ActivityItem[] = [];
-
-                try {
-                    const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
-                    if (yRes.ok) {
-                        const yData = await yRes.json();
-                        staticNotes = yData.notes || [];
-                        if (Array.isArray(yData.conceptDefinitions)) {
-                            staticDefs = yData.conceptDefinitions.map((cd: any, idx: number) => ({
-                                id: `static-def-${idx}`,
-                                type: 'definition' as const,
-                                content: { term: cd.concept, definition: cd.definition },
-                                topicId,
-                                courseId,
-                                unitId,
-                            }));
-                        }
-                    }
-                } catch {}
-
-                if (staticDefs.length === 0) {
-                    try {
-                        const aRes = await fetchCurriculumFresh(`/curriculum/activities/${topicId}.json`);
-                        if (aRes.ok) {
-                            const aData = await aRes.json();
-                            staticDefs = aData
-                                .filter((it: any) => it.type === 'definition')
-                                .map((it: any, idx: number) => ({ ...it, id: it.id || `static-def-${idx}` }));
-                        }
-                    } catch {}
-                }
-
-                if (staticNotes.length > 0 || staticDefs.length > 0 || title !== 'Ders Özeti') {
-                    setTopic({
-                        id: topicId,
-                        title,
-                        courseId,
-                        unitId,
-                        writingContent: { notes: staticNotes, conceptDefinitions: [] },
-                    } as Topic);
-                    setDefinitions(staticDefs);
-                    setOriginalDefinitionIds(new Set(staticDefs.map((d) => d.id)));
-                    setNotes(staticNotes);
-                } else {
-                    setError('Konu bulunamadı.');
-                }
+            const result = await getDersAkisiOzetDataAction({ courseId, unitId, topicId });
+            if (!result.topic) {
+                setError(result.error || 'Konu bulunamadı.');
+                return;
             }
+            setTopic(result.topic);
+            setDefinitions(result.definitions);
+            setOriginalDefinitionIds(new Set(result.definitions.map((d) => d.id)));
+            setNotes(result.notes || []);
         } catch {
             setError('İçerik alınırken bir hata oluştu.');
         } finally {

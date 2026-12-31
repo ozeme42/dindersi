@@ -4,12 +4,10 @@
 
 import { Suspense, useState, useEffect, useCallback } from 'react';
 import { useSearchParams, useRouter, useParams } from 'next/navigation';
-import { db } from '@/lib/firebase';
-import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
 import type { Unit, LessonStep } from '@/lib/types';
 import { Loader2, FileText, RefreshCw } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
-import { updateUnitContent, getUnitSourceText } from './actions';
+import { updateUnitContent, getUnitSourceText, getUnitEditorContextAction } from './actions';
 import { setCachedSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { TopicEditor } from '@/app/teacher/content-creation/edit/topic-editor'; 
@@ -91,21 +89,21 @@ function UnitFlowEditor() {
 
         setIsLoading(true);
         try {
-            const unitRef = doc(db, 'courses', courseId, 'units', unitId);
-            const [unitSnap, courseSnap] = await Promise.all([
-                getDocFromServer(unitRef).catch(() => getDoc(unitRef)),
-                getDoc(doc(db, 'courses', courseId)).catch(() => null),
-            ]);
-            if (courseSnap?.exists()) {
-                setCourseName(String((courseSnap.data() as any)?.title || ''));
+            const ctxResult = await getUnitEditorContextAction({ courseId, unitId });
+            if (!ctxResult.success || !ctxResult.context) {
+                toast({ title: "Hata", description: ctxResult.error || "Ünite bulunamadı.", variant: "destructive" });
+                router.back();
+                return;
             }
+            const ctx = ctxResult.context;
+            if (ctx.courseName) setCourseName(ctx.courseName);
 
-            if (unitSnap.exists()) {
-                const unitData = { id: unitSnap.id, ...unitSnap.data() } as Unit;
-                const loadedSteps = addStableIdsToSteps(unitData.steps || []);
-                const loadedHtml = unitData.htmlContent || '';
+            {
+                const unitData = { id: unitId, title: ctx.title, steps: ctx.steps, sourceText: ctx.sourceText, htmlContent: ctx.htmlContent } as unknown as Unit;
+                const loadedSteps = addStableIdsToSteps(ctx.steps || []);
+                const loadedHtml = ctx.htmlContent || '';
                 
-                let loadedSourceText = (unitData.sourceText || '').trim();
+                let loadedSourceText = (ctx.sourceText || '').trim();
                 if (!loadedSourceText) {
                     try {
                         const srcRes = await getUnitSourceText(courseId, unitId);
@@ -165,9 +163,6 @@ function UnitFlowEditor() {
                     });
                 }
 
-            } else {
-                toast({ title: "Hata", description: "Ünite bulunamadı.", variant: "destructive" });
-                router.back();
             }
         } catch (error) {
             console.error("Ünite getirme hatası:", error);

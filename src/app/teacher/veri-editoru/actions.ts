@@ -22,6 +22,8 @@ function buildDirtyInputForStaticType(dataType: string, id: string) {
             return { ozetler: [safeId] };
         case 'yazilacaklar':
             return { yazilacaklar: [safeId] };
+        case 'examQuestions':
+            return { examQuestions: [safeId] };
         default:
             return {};
     }
@@ -95,14 +97,38 @@ export async function saveStaticData(dataType: string, id: string, data: any): P
         }
 
         // Sayaç dosyalarını güncelle (soru / etkinlik sayıları bayat kalmasın)
-        if (safeType === 'questions' || safeType === 'activities' || safeType === 'activityItems' || safeType === 'activity-items') {
-            const countFile = safeType === 'questions' ? 'question-counts.json' : 'activity-counts.json';
+        if (safeType === 'questions' || safeType === 'activities' || safeType === 'activityItems' || safeType === 'activity-items' || safeType === 'examQuestions') {
+            const countFile =
+                safeType === 'questions'
+                    ? 'question-counts.json'
+                    : safeType === 'examQuestions'
+                        ? 'exam-question-counts.json'
+                        : 'activity-counts.json';
             const countsPath = path.join(process.cwd(), 'public', 'curriculum', countFile);
             try {
                 let counts: Record<string, number> = {};
                 try { counts = JSON.parse(await fs.readFile(countsPath, 'utf-8')); } catch {}
                 counts[safeId] = Array.isArray(data) ? data.length : 0;
                 await fs.writeFile(countsPath, JSON.stringify(counts, null, 2), 'utf-8');
+            } catch {}
+        }
+
+        // Deneme soruları düzenlendiğinde soru->konu indeksini tutarlı tut.
+        if (safeType === 'examQuestions' && Array.isArray(data)) {
+            const indexPath = path.join(process.cwd(), 'public', 'curriculum', 'examQuestions', 'index.json');
+            try {
+                let index: Record<string, string> = {};
+                try { index = JSON.parse(await fs.readFile(indexPath, 'utf-8')); } catch {}
+                for (const [questionId, topicKey] of Object.entries(index)) {
+                    if (topicKey === safeId) delete index[questionId];
+                }
+                for (const item of data) {
+                    const questionId = String(item?.id || '').trim();
+                    if (questionId) index[questionId] = safeId;
+                }
+                const sorted = Object.fromEntries(Object.entries(index).sort(([a], [b]) => a.localeCompare(b)));
+                await ensureDirExists(indexPath);
+                await fs.writeFile(indexPath, JSON.stringify(sorted, null, 2), 'utf-8');
             } catch {}
         }
 

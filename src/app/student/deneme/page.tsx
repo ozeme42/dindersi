@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useState, useEffect, useCallback, useMemo } from 'react';
+import { Suspense, useState, useEffect, useMemo } from 'react';
 import {
     Dialog,
     DialogClose,
@@ -28,18 +28,18 @@ import {
     BookOpen,
     Layers,
     ChevronDown,
+    RotateCcw,
     X,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import Link from 'next/link';
-import { getStudentExams } from './actions';
-import { collection, doc, getDoc, getDocs, query, where } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { getStudentExams, getExamLeaderboardAction, type ExamLeaderboardEntry } from './actions';
 import { FULL_CORRECT_BONUS, SKILL_POINTS_BY_DIFFICULTY } from '@/lib/deneme-scoring';
 import { format, formatDistanceToNow, isFuture, isPast } from 'date-fns';
 import { tr } from 'date-fns/locale';
 import { cn } from '@/lib/utils';
 import { UserAvatar } from '@/components/user-avatar';
+import { useCachedAction } from '@/hooks/use-cached-action';
 
 type StatusFilter = 'all' | 'unsolved' | 'solved';
 
@@ -82,35 +82,15 @@ type SelectedTopic = {
 
 // --- DENEME SIRALAMASI (KART İÇİNDE AÇILIR) ---
 function ExamRanking({ assignment }: { assignment: any }) {
-    const [entries, setEntries] = useState<any[] | null>(null);
+    const { user } = useAuth();
+    const [entries, setEntries] = useState<ExamLeaderboardEntry[] | null>(null);
 
     useEffect(() => {
         let cancelled = false;
         const fetchLeaderboard = async () => {
             try {
-                const context = `Deneme ID: ${assignment.id}`;
-                const scoreSnap = await getDocs(
-                    query(
-                        collection(db, 'scoreEvents'),
-                        where('gameType', '==', 'Deneme'),
-                        where('context', '==', context)
-                    )
-                );
-                const events = scoreSnap.docs.map(d => d.data() as any);
-                const userIds = Array.from(new Set(events.map(e => e.userId).filter(Boolean)));
-                const userDocs = await Promise.all(userIds.map(uid => getDoc(doc(db, 'users', uid))));
-                const userMap = new Map<string, any>();
-                userDocs.forEach(u => {
-                    if (u.exists()) userMap.set(u.id, { uid: u.id, ...u.data() });
-                });
-                const getTotal = (event: any) => Number(event?.totalPoints ?? event?.points ?? 0);
-                const sorted = events
-                    .map(scoreEvent => ({
-                        student: userMap.get(scoreEvent.userId) || { uid: scoreEvent.userId, displayName: 'Öğrenci' },
-                        scoreEvent,
-                    }))
-                    .sort((a, b) => getTotal(b.scoreEvent) - getTotal(a.scoreEvent));
-                if (!cancelled) setEntries(sorted);
+                const result = await getExamLeaderboardAction(assignment.id, user?.uid || '');
+                if (!cancelled) setEntries(result.success && result.entries ? result.entries : []);
             } catch (err) {
                 console.error('Error fetching leaderboard:', err);
                 if (!cancelled) setEntries([]);
@@ -118,7 +98,7 @@ function ExamRanking({ assignment }: { assignment: any }) {
         };
         fetchLeaderboard();
         return () => { cancelled = true; };
-    }, [assignment.id]);
+    }, [assignment.id, user?.uid]);
 
     if (entries === null) {
         return (
@@ -132,24 +112,50 @@ function ExamRanking({ assignment }: { assignment: any }) {
         return <p className="py-2 text-center text-xs font-semibold text-slate-400">Henüz katılım yok.</p>;
     }
 
+    const currentEntry = entries.find(entry => entry.isCurrentUser);
+
     return (
         <div className="space-y-1.5 border-t border-slate-100 pt-3">
-            {entries.map((entry, index) => {
-                const points = Number(entry.scoreEvent?.totalPoints ?? entry.scoreEvent?.points ?? 0);
-                return (
-                    <div key={`${entry.student.uid}-${index}`} className="flex items-center gap-2 rounded-xl bg-slate-50 px-2.5 py-1.5">
-                        <span className="flex h-6 w-6 shrink-0 items-center justify-center text-xs font-black text-slate-500">
-                            {index === 0 ? <Medal className="h-4 w-4 text-amber-500" /> :
-                                index === 1 ? <Medal className="h-4 w-4 text-slate-400" /> :
-                                    index === 2 ? <Medal className="h-4 w-4 text-orange-500" /> :
-                                        index + 1}
-                        </span>
-                        <UserAvatar user={entry.student} className="h-6 w-6 border border-slate-200 shrink-0" />
-                        <span className="min-w-0 flex-1 truncate text-xs font-bold text-slate-800">{entry.student.displayName}</span>
-                        <span className="text-xs font-black text-violet-600 tabular-nums">{points} XP</span>
-                    </div>
-                );
-            })}
+            {currentEntry && (
+                <div className="flex items-center justify-between rounded-xl border border-violet-200 bg-violet-50 px-2.5 py-2">
+                    <span className="text-[11px] font-black text-violet-800">Senin sıralaman</span>
+                    <span className="text-xs font-black tabular-nums text-violet-700">
+                        #{currentEntry.rank} / {entries.length}
+                    </span>
+                </div>
+            )}
+            {entries.map((entry) => (
+                <div
+                    key={entry.userId}
+                    className={cn(
+                        "flex items-center gap-2 rounded-xl px-2.5 py-1.5",
+                        entry.isCurrentUser ? "bg-violet-50 ring-1 ring-violet-200" : "bg-slate-50"
+                    )}
+                >
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center text-xs font-black text-slate-500">
+                        {entry.rank === 1 ? <Medal className="h-4 w-4 text-amber-500" /> :
+                            entry.rank === 2 ? <Medal className="h-4 w-4 text-slate-400" /> :
+                                entry.rank === 3 ? <Medal className="h-4 w-4 text-orange-500" /> :
+                                    entry.rank}
+                    </span>
+                    <UserAvatar
+                        user={{
+                            uid: entry.userId,
+                            displayName: entry.displayName,
+                            photoURL: entry.photoURL ?? undefined,
+                            avatar: entry.avatar ?? undefined,
+                            equippedFrameUrl: entry.equippedFrameUrl ?? undefined,
+                            equippedBadgeId: entry.equippedBadgeId ?? undefined,
+                        }}
+                        className="h-6 w-6 border border-slate-200 shrink-0"
+                    />
+                    <span className="min-w-0 flex-1 truncate text-xs font-bold text-slate-800">
+                        {entry.displayName}
+                        {entry.isCurrentUser ? ' (Sen)' : ''}
+                    </span>
+                    <span className="text-xs font-black text-violet-600 tabular-nums">{entry.totalPoints} XP</span>
+                </div>
+            ))}
         </div>
     );
 }
@@ -264,6 +270,7 @@ function TopicExamCard({ assignment, fallbackSetNumber }: { assignment: any; fal
     const sortedThresholds = [...(assignment.rewardThresholds || [])].sort((a, b) => a.rate - b.rate);
     const setNumber = Number(assignment.autoExamSetNumber) || fallbackSetNumber;
     const totalPoints = Number((assignment.solvedEvent as any)?.totalPoints ?? assignment.solvedEvent?.points ?? 0);
+    const hasRank = typeof assignment.rank === 'number' && Number.isFinite(assignment.rank) && assignment.rank > 0;
     const startHref = `/student/deneme/coz?assignmentId=${assignment.id}&assignmentTitle=${encodeURIComponent(assignment.title)}&questionIds=${assignment.questionIds?.join(',')}&duration=${assignment.duration || assignment.questionIds?.length || 0}`;
 
     return (
@@ -343,10 +350,18 @@ function TopicExamCard({ assignment, fallbackSetNumber }: { assignment: any; fal
                         <div className="flex items-center gap-2.5">
                             <div className="rounded-xl bg-amber-400 p-1.5 text-white shadow-sm"><Trophy className="h-4 w-4" /></div>
                             <div>
-                                <div className="text-[10px] font-extrabold uppercase text-amber-700">Sıralaman</div>
+                                <div className="text-[10px] font-extrabold uppercase text-amber-700">
+                                    {hasRank ? 'Sıralaman' : 'Toplam Puanın'}
+                                </div>
                                 <div className="text-sm font-black tabular-nums text-slate-900">
-                                    #{assignment.rank || '-'} <span className="text-xs font-bold text-slate-500">/ {assignment.totalParticipants || 1}</span>
-                                    {totalPoints > 0 && <span className="ml-2 text-violet-600">{totalPoints} XP</span>}
+                                    {hasRank ? (
+                                        <>
+                                            #{assignment.rank} <span className="text-xs font-bold text-slate-500">/ {assignment.totalParticipants || 1}</span>
+                                            {totalPoints > 0 && <span className="ml-2 text-violet-600">{totalPoints} XP</span>}
+                                        </>
+                                    ) : (
+                                        <span className="text-violet-600">{totalPoints} XP</span>
+                                    )}
                                 </div>
                             </div>
                         </div>
@@ -505,37 +520,25 @@ function compareExams(a: any, b: any): number {
 
 function DenemeSinaviPage() {
     const { user, loading: authLoading } = useAuth();
-    const [assignments, setAssignments] = useState<any[]>([]);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null);
     const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
     const [courseFilter, setCourseFilter] = useState<string>('all');
     // Üniteler varsayılan olarak kapalı gelir; açılan üniteler burada tutulur.
     const [expandedUnits, setExpandedUnits] = useState<Set<string>>(new Set());
     const [selectedTopic, setSelectedTopic] = useState<SelectedTopic | null>(null);
 
+    const { data: examData, error, isLoading, isRefreshing, refresh } = useCachedAction<any[]>({
+        cacheKey: user?.uid ? `student-exams:${user.uid}` : null,
+        enabled: Boolean(user?.uid) && !authLoading,
+        // Statik otomatik denemeler önbellekten anında gelir; öğretmenin atadığı
+        // özel denemeler her açılışta canlı taranarak anında yansır.
+        revalidateOnMount: true,
+        fetcher: () => getStudentExams(user!.uid, user?.class),
+    });
+    const assignments = useMemo(() => examData || [], [examData]);
+
     useEffect(() => {
         setSelectedTopic(null);
     }, [statusFilter, courseFilter]);
-
-    const fetchAssignments = useCallback(async () => {
-        if (!user) return;
-        setIsLoading(true);
-        const result = await getStudentExams(user.uid);
-        if (result.success && result.data) {
-            setAssignments(result.data);
-            setError(null);
-        } else {
-            setError(result.error || "Denemeler yüklenemedi.");
-        }
-        setIsLoading(false);
-    }, [user]);
-
-    useEffect(() => {
-        if (!authLoading) {
-            fetchAssignments();
-        }
-    }, [authLoading, fetchAssignments]);
 
     const stats = useMemo(() => {
         const solved = assignments.filter(a => !!a.solvedEvent).length;
@@ -784,26 +787,37 @@ function DenemeSinaviPage() {
                             })}
                         </div>
 
-                        {allUnitKeys.length > 0 && (
-                            <div className="flex items-center gap-2 shrink-0">
-                                <Button
-                                    type="button"
-                                    variant="outline"
-                                    onClick={expandAll}
-                                    className="h-10 flex-1 lg:flex-none rounded-xl border-2 border-slate-200 bg-white px-3 text-[11px] font-black text-slate-600 hover:bg-slate-50"
-                                >
-                                    Tümünü Aç
-                                </Button>
-                                <Button
-                                    type="button"
-                                    variant="outline"
-                                    onClick={collapseAll}
-                                    className="h-10 flex-1 lg:flex-none rounded-xl border-2 border-slate-200 bg-white px-3 text-[11px] font-black text-slate-600 hover:bg-slate-50"
-                                >
-                                    Tümünü Kapat
-                                </Button>
-                            </div>
-                        )}
+                        <div className="flex items-center gap-2 shrink-0">
+                            <Button
+                                type="button"
+                                variant="outline"
+                                onClick={() => void refresh()}
+                                disabled={isRefreshing}
+                                className="h-10 flex-1 lg:flex-none rounded-xl border-2 border-slate-200 bg-white px-3 text-[11px] font-black text-slate-600 hover:bg-slate-50"
+                            >
+                                <RotateCcw className={cn('mr-1.5 h-3.5 w-3.5', isRefreshing && 'animate-spin')} /> Yenile
+                            </Button>
+                            {allUnitKeys.length > 0 && (
+                                <>
+                                    <Button
+                                        type="button"
+                                        variant="outline"
+                                        onClick={expandAll}
+                                        className="h-10 flex-1 lg:flex-none rounded-xl border-2 border-slate-200 bg-white px-3 text-[11px] font-black text-slate-600 hover:bg-slate-50"
+                                    >
+                                        Tümünü Aç
+                                    </Button>
+                                    <Button
+                                        type="button"
+                                        variant="outline"
+                                        onClick={collapseAll}
+                                        className="h-10 flex-1 lg:flex-none rounded-xl border-2 border-slate-200 bg-white px-3 text-[11px] font-black text-slate-600 hover:bg-slate-50"
+                                    >
+                                        Tümünü Kapat
+                                    </Button>
+                                </>
+                            )}
+                        </div>
                     </div>
 
                     {courseOptions.length > 0 && (

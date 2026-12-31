@@ -34,13 +34,11 @@ import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import {
   getStudentCurriculum,
-  getUserTopicProgress,
+  getStudentMissionProgressAction,
   claimTopicRewardAction,
-  getTopicMissionAvailabilityAction,
+  getTopicMissionDataAction,
 } from './actions';
 import type { Course, Topic, UserProgress } from '@/lib/types';
-import { collection, getDocs, query, where, limit, doc, getDoc } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { useToast } from '@/hooks/use-toast';
 import Confetti from 'react-dom-confetti';
@@ -167,71 +165,23 @@ function StudentMissionsContent() {
   const [topicSearch, setTopicSearch] = useState('');
 
   const refreshData = useCallback(async () => {
-    if (!user) return;
+    if (!user?.uid) return;
     try {
       const className = user.class ? user.class.split(' - ')[0].trim() : '';
-      let classId = null;
 
-      let coursesDataRaw = await getStudentCurriculum('', className);
-
-      if (!coursesDataRaw || coursesDataRaw.length === 0) {
-        if (className) {
-          const q = query(collection(db, 'classes'), where('name', '==', className));
-          const snap = await getDocs(q);
-          if (!snap.empty) classId = snap.docs[0].id;
-        }
-        if (classId) {
-          coursesDataRaw = await getStudentCurriculum(classId, className);
-        }
-      }
+      const [coursesDataRaw, mergedProgress] = await Promise.all([
+        getStudentCurriculum('', className),
+        getStudentMissionProgressAction(user.uid),
+      ]);
 
       if (coursesDataRaw && coursesDataRaw.length > 0) {
-        const [progressData, userSnap, rewardsSnap] = await Promise.all([
-          getUserTopicProgress(user.uid),
-          getDoc(doc(db, 'users', user.uid)),
-          getDocs(
-            query(
-              collection(db, 'scoreEvents'),
-              where('userId', '==', user.uid),
-              where('gameType', '==', 'topic-completion-reward'),
-              limit(100)
-            )
-          ),
-        ]);
-
-        const mergedProgress = { ...(progressData || {}) };
-
-        if (userSnap.exists()) {
-          const completedTopics = userSnap.data()?.completedTopics || [];
-          completedTopics.forEach((tId: string) => {
-            if (!mergedProgress[tId]) {
-              mergedProgress[tId] = { completionCount: 1, completed: true };
-            } else {
-              mergedProgress[tId].completed = true;
-              mergedProgress[tId].completionCount = Math.max(mergedProgress[tId].completionCount || 0, 1);
-            }
-          });
-        }
-
-        rewardsSnap.forEach((d: any) => {
-          const data = d.data();
-          const tId = data.context;
-          if (tId) {
-            if (!mergedProgress[tId]) {
-              mergedProgress[tId] = { completionCount: 0, completed: false };
-            }
-            mergedProgress[tId].completed = true;
-            mergedProgress[tId].completionCount = Math.max(mergedProgress[tId].completionCount || 0, 1);
-          }
-        });
-
         setCourses(serializeFirebaseData(coursesDataRaw));
-        setGlobalProgress(mergedProgress);
+        setGlobalProgress(mergedProgress || {});
       }
     } catch (e) {
       console.error('Veri yenileme hatası:', e);
     }
-  }, [user]);
+  }, [user?.uid, user?.class]);
 
   useEffect(() => {
     let isMounted = true;
@@ -267,35 +217,20 @@ function StudentMissionsContent() {
       setShowConfetti(false);
 
       try {
-        const availabilityPromise = getTopicMissionAvailabilityAction({
+        const missionData = await getTopicMissionDataAction({
+          userId: user?.uid,
           courseId: ownerCourse?.id,
           unitId: resolvedUnitId || undefined,
           topicId: topic.id,
         });
 
-        if (user) {
-          const [scoresSnap, rewardSnap, availability] = await Promise.all([
-            getDocs(
-              query(
-                collection(db, 'scoreEvents'),
-                where('userId', '==', user.uid),
-                where('context', '==', topic.id)
-              )
-            ),
-            getDocs(
-              query(
-                collection(db, 'scoreEvents'),
-                where('userId', '==', user.uid),
-                where('context', '==', topic.id),
-                where('gameType', '==', 'topic-completion-reward')
-              )
-            ),
-            availabilityPromise,
-          ]);
+        setAvailableSteps(missionData.availableSteps);
 
+        if (user?.uid) {
           const newData: Record<string, { completed: boolean; score: number }> = {};
-          scoresSnap.docs.forEach((d) => {
-            const data = serializeFirebaseData(d.data());
+          let hasReward = false;
+          (missionData.events || []).forEach((data) => {
+            if (data.isReward) hasReward = true;
             const rawKey =
               data.gameId === 'ilim'
                 ? 'ilim-hazinesi'
@@ -304,7 +239,8 @@ function StudentMissionsContent() {
                   : data.gameId === 'cumle-ustasi'
                     ? 'cumle-olusturma'
                     : data.gameId || data.gameType;
-            const mappedType = GAME_TYPE_MAP[rawKey] || GAME_TYPE_MAP[data.gameType] || rawKey;
+            const mappedType = GAME_TYPE_MAP[rawKey || ''] || GAME_TYPE_MAP[data.gameType || ''] || rawKey;
+            if (!mappedType) return;
 
             const existing = newData[mappedType];
             const isCompleted = data.completed === true;
@@ -319,9 +255,8 @@ function StudentMissionsContent() {
           });
 
           setGameData(newData);
-          setAvailableSteps(availability.availableSteps);
 
-          if (!rewardSnap.empty) {
+          if (hasReward) {
             setRewardClaimed(true);
             setGlobalProgress((prev) => {
               const safeTopicId = String(topic.id);
@@ -335,9 +270,6 @@ function StudentMissionsContent() {
               };
             });
           }
-        } else {
-          const availability = await availabilityPromise;
-          setAvailableSteps(availability.availableSteps);
         }
       } catch (e) {
         console.error(e);
@@ -346,7 +278,7 @@ function StudentMissionsContent() {
         setIsTopicLoading(false);
       }
     },
-    [user, activeCourse]
+    [user?.uid, activeCourse]
   );
 
   useEffect(() => {

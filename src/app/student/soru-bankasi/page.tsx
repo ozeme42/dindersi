@@ -2,11 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import { useAuth } from "@/context/auth-context";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
-import { db } from "@/lib/firebase";
-import { collection, getDocs, doc, getDoc, query, orderBy } from "firebase/firestore";
-import type { Course, SchoolClass, UserProgress } from "@/lib/types";
-import { getCourseQuestionBankStats } from '@/app/student/soru-bankasi/actions';
+import type { Course } from "@/lib/types";
+import { getSoruBankasiOverviewAction } from '@/app/student/soru-bankasi/actions';
 
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
@@ -188,9 +185,9 @@ export default function SoruBankasiPage() {
 
     useEffect(() => {
         async function fetchCoursesAndProgress() {
-            if (!user) { setIsLoading(false); return; }
+            if (!user?.uid) { setIsLoading(false); return; }
 
-            const cacheKey = `sb_courses_${user.uid}`;
+            const cacheKey = `sb_courses_v2_${user.uid}`;
             try {
                 const cached = sessionStorage.getItem(cacheKey);
                 if (cached) {
@@ -205,116 +202,14 @@ export default function SoruBankasiPage() {
 
             setIsLoading(true);
             try {
-                let studentClassName = user.class?.split(' - ')[0]?.trim();
-                let studentGrade = studentClassName ? studentClassName.replace(/[^0-9]/g, '') : '';
-
-                let candidateCourses: { id: string; title: string; totalTopics: number; className?: string }[] = [];
-                try {
-                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-                    if (mRes.ok) {
-                        const mData = await mRes.json();
-                        const group = mData.classGroups?.find((g: any) =>
-                            (studentGrade && g.name === studentGrade) ||
-                            (studentClassName && g.name === studentClassName)
-                        );
-                        if (group && group.courses) {
-                            candidateCourses = group.courses.map((c: any) => ({
-                                id: c.id,
-                                title: c.title,
-                                totalTopics: (c.units || []).reduce((acc: number, u: any) => acc + (u.topics?.length || 0), 0),
-                                className: user.class || studentClassName || 'Genel'
-                            }));
-                        }
-                    }
-                } catch (mErr) {
-                    console.warn("Manifest fetch error in soru-bankasi, falling back to Firestore:", mErr);
-                }
-
-                if (candidateCourses.length === 0) {
-                    const classesQuery = query(collection(db, "classes"), orderBy("createdAt", "asc"));
-                    const [classesSnapshot, allCoursesSnapshot] = await Promise.all([
-                        getDocs(classesQuery),
-                        getDocs(collection(db, "courses"))
-                    ]);
-
-                    const allClasses = classesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass));
-                    const allCourses = allCoursesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course));
-                    const studentClass = allClasses.find(c => studentClassName && c.name === studentClassName);
-
-                    const filteredCourses = allCourses.filter(course =>
-                        !course.isTeacherOnly && ((studentClass && course.classId === studentClass.id) || !course.classId)
-                    );
-
-                    for (const course of filteredCourses) {
-                        const unitsRef = collection(db, 'courses', course.id, 'units');
-                        const unitsSnap = await getDocs(unitsRef);
-                        let totalTopics = 0;
-                        for (const unitDoc of unitsSnap.docs) {
-                            const topicsSnap = await getDocs(collection(db, `courses/${course.id}/units/${unitDoc.id}/topics`));
-                            totalTopics += topicsSnap.size;
-                        }
-                        candidateCourses.push({
-                            id: course.id,
-                            title: course.title,
-                            totalTopics,
-                            className: studentClass?.name || 'Genel'
-                        });
-                    }
-                }
-
-                const coursesData = await Promise.all(candidateCourses.map(async (course) => {
-                    const progressRef = doc(db, 'users', user.uid, 'progress', course.id);
-                    const qbStatsPromise = getCourseQuestionBankStats(course.id, user.uid);
-
-                    const [progressSnap, questionBankStats] = await Promise.all([
-                        getDoc(progressRef),
-                        qbStatsPromise
-                    ]);
-
-                    let completedTopicsCount = 0;
-                    if (progressSnap.exists()) {
-                        const progressData = progressSnap.data() as UserProgress;
-                        completedTopicsCount = Object.values(progressData).filter(topic => topic.completionCount > 0).length;
-                    }
-
-                    const lessonProgress = course.totalTopics > 0 ? Math.round((completedTopicsCount / course.totalTopics) * 100) : 0;
-
-                    let originalTitle = course.title || "";
-                    let finalTitle = originalTitle;
-                    const lower = originalTitle.toLocaleLowerCase('tr');
-
-                    if (lower.includes("dkab") || lower.includes("din kültürü")) {
-                        finalTitle = "Din Kültürü ve Ahlak Bilgisi";
-                    } else if (lower.includes("siyer") || lower.includes("peygamber")) {
-                        finalTitle = "Peygamberimizin Hayatı";
-                    }
-
-                    return {
-                        ...course,
-                        displayTitle: finalTitle,
-                        className: course.className || 'Genel',
-                        lessonProgress,
-                        completedTopicsCount,
-                        topicsCount: course.totalTopics,
-                        questionBankProgress: questionBankStats.completionPercentage,
-                        passedTests: questionBankStats.passedTests,
-                        totalQuestionBankTests: questionBankStats.totalTests,
-                    };
-                }));
-
-                coursesData.sort((a, b) => {
-                    const titleA = (a.displayTitle || a.title).toLocaleLowerCase('tr');
-                    const titleB = (b.displayTitle || b.title).toLocaleLowerCase('tr');
-
-                    if (titleA.includes('din kültürü')) return -1;
-                    if (titleB.includes('din kültürü')) return 1;
-                    return titleA.localeCompare(titleB, 'tr');
-                });
-
+                const result = await getSoruBankasiOverviewAction(user.uid, user.class);
+                const coursesData = (result.success && result.courses ? result.courses : []) as EnrichedCourse[];
                 setCourses(coursesData);
-                try {
-                    sessionStorage.setItem(cacheKey, JSON.stringify({ data: coursesData, timestamp: Date.now() }));
-                } catch (e) {}
+                if (result.success) {
+                    try {
+                        sessionStorage.setItem(cacheKey, JSON.stringify({ data: coursesData, timestamp: Date.now() }));
+                    } catch (e) {}
+                }
             } catch (error) {
                 console.error("Hata:", error);
             } finally {
@@ -322,7 +217,7 @@ export default function SoruBankasiPage() {
             }
         }
         fetchCoursesAndProgress();
-    }, [user]);
+    }, [user?.uid, user?.class]);
 
     const totalTests = courses.reduce((acc, c) => acc + (c.totalQuestionBankTests || 0), 0);
     const totalPassed = courses.reduce((acc, c) => acc + (c.passedTests || 0), 0);

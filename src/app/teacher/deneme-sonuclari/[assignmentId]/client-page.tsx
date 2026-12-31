@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useParams } from 'next/navigation';
 import Link from 'next/link';
 import { format, isValid } from 'date-fns';
@@ -51,6 +51,8 @@ import {
     type ExamResultStudentRow,
     type TeacherExamResultsDetail,
 } from '../actions';
+import { useCachedAction } from '@/hooks/use-cached-action';
+import { ProAnalysisPanel } from './pro-analysis-panel';
 
 type StudentFilter = 'all' | 'attended' | 'absent';
 type QuestionFilter = 'all' | 'low' | 'high';
@@ -269,42 +271,19 @@ export function ExamResultsDetailClientPage() {
     const params = useParams();
     const assignmentId = params.assignmentId as string;
 
-    const [details, setDetails] = useState<TeacherExamResultsDetail | null>(null);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null);
-    const [activeTab, setActiveTab] = useState<'students' | 'questions'>('students');
+    const { data: details, error, isLoading, isRefreshing, refresh } = useCachedAction<TeacherExamResultsDetail>({
+        cacheKey: assignmentId ? `teacher-exam-detail:${assignmentId}` : 'teacher-exam-detail:missing',
+        fetcher: () => assignmentId
+            ? getTeacherExamResultsDetail(assignmentId)
+            : Promise.resolve({ success: false, error: 'Deneme sınavı kimliği bulunamadı.' }),
+    });
+    const [activeTab, setActiveTab] = useState<'analysis' | 'students' | 'questions'>('analysis');
     const [studentSearch, setStudentSearch] = useState('');
     const [studentFilter, setStudentFilter] = useState<StudentFilter>('all');
     const [selectedStudent, setSelectedStudent] = useState<ExamResultStudentRow | null>(null);
     const [questionFilter, setQuestionFilter] = useState<QuestionFilter>('all');
     const [questionSort, setQuestionSort] = useState<QuestionSort>('index');
     const [expandedQuestions, setExpandedQuestions] = useState<Set<number>>(new Set());
-
-    const fetchDetails = useCallback(async () => {
-        if (!assignmentId) {
-            setError('Deneme sınavı kimliği bulunamadı.');
-            setIsLoading(false);
-            return;
-        }
-        setIsLoading(true);
-        setError(null);
-        try {
-            const result = await getTeacherExamResultsDetail(assignmentId);
-            if (result.success && result.data) {
-                setDetails(result.data);
-            } else {
-                setError(result.error || 'Deneme sonuçları yüklenemedi.');
-            }
-        } catch (err: any) {
-            setError(err?.message || 'Deneme sonuçları yüklenemedi.');
-        } finally {
-            setIsLoading(false);
-        }
-    }, [assignmentId]);
-
-    useEffect(() => {
-        fetchDetails();
-    }, [fetchDetails]);
 
     const students = details?.students || [];
     const questionStats = details?.questionStats || [];
@@ -444,7 +423,7 @@ export function ExamResultsDetailClientPage() {
                     <div className="flex flex-wrap items-center justify-center gap-2">
                         <Button
                             type="button"
-                            onClick={fetchDetails}
+                            onClick={() => void refresh()}
                             className="h-11 rounded-xl bg-gradient-to-r from-indigo-500 to-violet-600 px-5 text-xs font-bold text-white"
                         >
                             <RotateCcw className="mr-1.5 h-4 w-4" /> Tekrar Dene
@@ -481,6 +460,15 @@ export function ExamResultsDetailClientPage() {
             maxWidthClass="max-w-7xl"
             rightActions={
                 <div className="flex flex-wrap items-center gap-2">
+                    <Button
+                        type="button"
+                        variant="outline"
+                        onClick={() => void refresh()}
+                        disabled={isRefreshing}
+                        className="h-11 touch-manipulation rounded-xl border-slate-200 bg-white px-4 font-bold text-slate-700 hover:bg-slate-50 cursor-pointer"
+                    >
+                        <RotateCcw className={cn('mr-1.5 h-4 w-4', isRefreshing && 'animate-spin')} /> Yenile
+                    </Button>
                     <Button
                         type="button"
                         variant="outline"
@@ -606,7 +594,41 @@ export function ExamResultsDetailClientPage() {
                     </div>
                 </section>
 
-                <nav className="grid grid-cols-2 gap-2 rounded-3xl border border-slate-200/80 bg-white/90 p-2 shadow-sm backdrop-blur">
+                <nav className="grid grid-cols-1 gap-2 rounded-3xl border border-slate-200/80 bg-white/90 p-2 shadow-sm backdrop-blur sm:grid-cols-3">
+                    <button
+                        type="button"
+                        onClick={() => setActiveTab('analysis')}
+                        aria-current={activeTab === 'analysis' ? 'page' : undefined}
+                        className={cn(
+                            'flex min-h-[58px] touch-manipulation items-center gap-3 rounded-2xl border-2 px-3.5 py-2.5 text-left transition-all active:translate-y-[1px]',
+                            activeTab === 'analysis'
+                                ? 'border-amber-300 bg-gradient-to-r from-amber-400 via-orange-500 to-rose-500 text-white shadow-md shadow-orange-500/20'
+                                : 'border-transparent bg-slate-50/80 text-slate-700 hover:border-amber-200 hover:bg-amber-50/60'
+                        )}
+                    >
+                        <span className={cn(
+                            'flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border',
+                            activeTab === 'analysis'
+                                ? 'border-white/30 bg-white/15 text-white'
+                                : 'border-slate-200 bg-white text-amber-600'
+                        )}>
+                            <Sparkles className="h-4 w-4" />
+                        </span>
+                        <span className="min-w-0 flex-1">
+                            <span className="flex items-center gap-2">
+                                <span className="truncate text-sm font-black">Pro Analiz</span>
+                                <span className={cn(
+                                    'rounded-lg px-1.5 py-0.5 text-[10px] font-black',
+                                    activeTab === 'analysis' ? 'bg-white/20 text-white' : 'bg-white text-amber-700 ring-1 ring-amber-100'
+                                )}>
+                                    {questionStats.length}
+                                </span>
+                            </span>
+                            <span className={cn('mt-0.5 block truncate text-[11px] font-semibold', activeTab === 'analysis' ? 'text-white/85' : 'text-slate-500')}>
+                                Grafikler, dağılımlar ve çıkarımlar
+                            </span>
+                        </span>
+                    </button>
                     <button
                         type="button"
                         onClick={() => setActiveTab('students')}
@@ -677,7 +699,14 @@ export function ExamResultsDetailClientPage() {
                     </button>
                 </nav>
 
-                {activeTab === 'students' ? (
+                {activeTab === 'analysis' ? (
+                    <ProAnalysisPanel
+                        details={details}
+                        onShowStudents={() => setActiveTab('students')}
+                        onShowQuestions={() => setActiveTab('questions')}
+                        onOpenStudent={student => setSelectedStudent(student)}
+                    />
+                ) : activeTab === 'students' ? (
                     <section className="space-y-3">
                         <Card className="rounded-3xl border-slate-200/80 bg-white shadow-sm">
                             <CardContent className="space-y-3 p-4 sm:p-5">

@@ -8,13 +8,15 @@ import { Label } from "@/components/ui/label";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, Book, Library, ListTodo, Swords, Loader2, Users } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { collection, getDocs, query, orderBy } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
 import { SelectionGrid } from "@/components/selection-grid";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { useToast } from "@/hooks/use-toast";
+import {
+    getGameSetupInitialDataAction,
+    getCourseUnitsForSetupAction,
+    getUnitTopicsForSetupAction,
+} from "@/app/teacher/smartboard/setup-actions";
 
 const steps = [
   { id: 1, name: "Sınıf", icon: <Users className="h-5 w-5" /> },
@@ -52,41 +54,10 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
     const fetchInitialData = async () => {
       setIsLoading(true);
       try {
-        // 1. STATİK MANIFEST ÖNCELİĞİ (0 FIRESTORE READS):
-        try {
-          const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-          if (mRes.ok) {
-            const mData = await mRes.json();
-            if (mData.classGroups && mData.classGroups.length > 0) {
-              const classes: SchoolClass[] = mData.classGroups.map((g: any, i: number) => ({
-                id: `class-${g.name}`,
-                name: g.name,
-                createdAt: i as any
-              }));
-              const loadedCourses: Course[] = mData.classGroups.flatMap((g: any) => 
-                (g.courses || []).map((c: any) => ({
-                  ...c,
-                  classId: `class-${g.name}`,
-                  className: g.name
-                }))
-              );
-              setAllClasses(classes);
-              setAllCourses(loadedCourses);
-              setIsLoading(false);
-              return;
-            }
-          }
-        } catch (mErr) {
-          console.warn("Manifest fetch error in tirmanma-yarisi, fallback to Firestore:", mErr);
-        }
-
-        // 2. FIRESTORE FALLBACK (Sadece statik dosya bulunamazsa)
-        const [coursesSnapshot, classesSnapshot] = await Promise.all([
-          getDocs(query(collection(db, "courses"), orderBy("title"))),
-          getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc")))
-        ]);
-        setAllCourses(coursesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course)));
-        setAllClasses(classesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass)));
+        // Tek sunucu çağrısı: statik manifestten sınıflar + dersler (0 istemci Firestore/manifest indirmesi)
+        const { classes, courses } = await getGameSetupInitialDataAction();
+        setAllClasses(classes as SchoolClass[]);
+        setAllCourses(courses as Course[]);
       } catch (error) {
         console.error("Error fetching initial data: ", error);
         toast({ title: "Hata", description: "Veriler getirilirken bir sorun oluştu.", variant: "destructive" });
@@ -141,10 +112,8 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
     }
 
     setIsDataLoading(true);
-    const unitsRef = collection(db, `courses/${courseId}/units`);
-    const q = query(unitsRef, orderBy("title"));
-    const unitsSnapshot = await getDocs(q);
-    setUnits(unitsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Unit)));
+    const loadedUnits = await getCourseUnitsForSetupAction(courseId);
+    setUnits(loadedUnits as Unit[]);
     setTopics([]);
     setIsDataLoading(false);
     handleNext();
@@ -168,10 +137,8 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
     }
 
     setIsDataLoading(true);
-    const topicsRef = collection(db, `courses/${selection.courseId}/units/${unitId}/topics`);
-    const q = query(topicsRef, orderBy("title"));
-    const topicsSnapshot = await getDocs(q);
-    setTopics(topicsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Topic)));
+    const loadedTopics = await getUnitTopicsForSetupAction({ courseId: selection.courseId, unitId });
+    setTopics(loadedTopics as Topic[]);
     setIsDataLoading(false);
     handleNext();
   };

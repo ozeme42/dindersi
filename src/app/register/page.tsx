@@ -29,17 +29,8 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { createUserWithEmailAndPassword, signOut } from 'firebase/auth';
 import { auth, db } from '@/lib/firebase';
-import {
-  collection,
-  query,
-  where,
-  getDocs,
-  doc,
-  setDoc,
-  addDoc,
-  serverTimestamp,
-  orderBy,
-} from 'firebase/firestore';
+import { doc, setDoc, serverTimestamp } from 'firebase/firestore';
+import { getRegisterFormOptionsAction, checkUsernameAvailableAction, ensureSchoolAction } from './actions';
 import type { UserProfile, SchoolClass, School } from '@/lib/types';
 import { normalizeUsernameInput } from '@/lib/utils';
 import {
@@ -91,20 +82,9 @@ export default function RegisterPage() {
   const fetchData = useCallback(async () => {
     setIsLoading(true);
     try {
-      const [classesSnapshot, schoolsSnapshot] = await Promise.all([
-        getDocs(query(collection(db, 'classes'), orderBy('name', 'asc'))),
-        getDocs(query(collection(db, 'schools'), orderBy('name', 'asc'))),
-      ]);
-
-      const classesData = classesSnapshot.docs.map(
-        (d) => ({ id: d.id, ...d.data() } as SchoolClass)
-      );
-      setClasses(classesData);
-
-      const schoolsData = schoolsSnapshot.docs
-        .map((d) => ({ id: d.id, ...d.data() } as School))
-        .filter((school) => school && school.id && school.name && school.name.trim());
-      setSchools(schoolsData);
+      const options = await getRegisterFormOptionsAction();
+      setClasses(options.classes || []);
+      setSchools((options.schools || []).filter((school) => school && school.id && school.name && school.name.trim()));
     } catch (error) {
       console.error('Error fetching data: ', error);
       toast({
@@ -211,13 +191,9 @@ export default function RegisterPage() {
     }
 
     try {
-      // Kullanıcı adı benzersizlik kontrolü
-      const usernameCheckQuery = query(
-        collection(db, 'users'),
-        where('username', '==', rawUsername)
-      );
-      const usernameCheckSnap = await getDocs(usernameCheckQuery);
-      if (!usernameCheckSnap.empty) {
+      // Kullanıcı adı benzersizlik kontrolü (sunucu taraflı)
+      const usernameCheck = await checkUsernameAvailableAction(rawUsername);
+      if (!usernameCheck.available) {
         toast({
           title: 'Kullanıcı Adı Kullanımda',
           description: `"${rawUsername}" kullanıcı adı zaten alınmış. Lütfen başka bir kullanıcı adı seçin.`,
@@ -239,7 +215,7 @@ export default function RegisterPage() {
           !schools.some((s) => s.name.toLowerCase() === finalSchoolName.toLowerCase())
         ) {
           try {
-            await addDoc(collection(db, 'schools'), { name: finalSchoolName });
+            await ensureSchoolAction(finalSchoolName);
           } catch {
             // Öğrenci rolünde doğrudan schools yazma yetkisi yoksa okul adı kullanıcı profilinden okunur
           }

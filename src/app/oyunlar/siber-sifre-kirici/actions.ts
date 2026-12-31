@@ -1,7 +1,5 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, doc, writeBatch, serverTimestamp, increment, getCountFromServer } from "firebase/firestore";
 import type { Question, GetQuizInput } from "@/lib/types";
 import { getQuestionsFromBank, getRegisteredStudioItemsForGame } from "@/lib/quiz-actions";
 import { filterStudioWordList, prepareStudioDefinitionPairs } from '@/lib/studio-game-helpers';

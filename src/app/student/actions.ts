@@ -1,7 +1,7 @@
 'use server';
 
-import { db } from '@/lib/firebase';
-import { collection, addDoc, serverTimestamp, doc, updateDoc, getDoc, query, where, Timestamp, getDocs } from 'firebase/firestore';
+import { getAdminDb } from '@/lib/firebase-admin';
+import { FieldValue } from 'firebase-admin/firestore';
 import type { UserProfile } from '@/lib/types';
 
 // --- YARDIMCI: Türkiye Saat Dilimine Göre Tarih Stringi Al ---
@@ -25,9 +25,9 @@ export async function forceStreakCheck(userId: string): Promise<{ streakUpdated:
     if (!userId) return { streakUpdated: false, newStreak: 0, canSpinWheel: false, currentStreak: 0 };
 
     try {
-        const userRef = doc(db, 'users', userId);
-        const userSnap = await getDoc(userRef);
-        if (!userSnap.exists()) {
+        const adminDb = getAdminDb();
+        const userSnap = await adminDb.collection('users').doc(userId).get();
+        if (!userSnap.exists) {
              return { streakUpdated: false, newStreak: 0, canSpinWheel: false, currentStreak: 0 };
         }
         const userData = userSnap.data() as UserProfile;
@@ -47,12 +47,13 @@ export async function updateScore(userId: string, score: number, gameType: strin
     if (!userId || !gameType) return;
 
     try {
-        await addDoc(collection(db, 'scoreEvents'), {
+        const adminDb = getAdminDb();
+        await adminDb.collection('scoreEvents').add({
             userId,
             points: score,
             gameType,
             context,
-            timestamp: serverTimestamp()
+            timestamp: FieldValue.serverTimestamp()
         });
         
         if (score > 0) {
@@ -72,7 +73,8 @@ async function checkAndUpdateStreak(userId: string, userData: UserProfile): Prom
     let currentStreak = userData.currentStreak || 0;
     const lastStreakDateStr = userData.lastStreakDate; // Örn: "2024-01-03"
 
-    const userRef = doc(db, 'users', userId);
+    const adminDb = getAdminDb();
+    const userRef = adminDb.collection('users').doc(userId);
     let hasChanges = false; // Veritabanı güncellemesi gerekiyor mu?
 
     // --- ADIM 1: SERİ BOZULMA KONTROLÜ (RESET CHECK) ---
@@ -94,11 +96,14 @@ async function checkAndUpdateStreak(userId: string, userData: UserProfile): Prom
 
     // Eğer seri bozulduysa veritabanını güncelle
     if (hasChanges) {
-        await updateDoc(userRef, { currentStreak: 0 });
+        await userRef.update({ currentStreak: 0 });
     }
 
     // --- ADIM 2: ÇARK KONTROLÜ ---
-    const lastSpinDate = userData.lastWheelSpin ? (userData.lastWheelSpin as Timestamp).toDate() : null;
+    const rawLastSpin = userData.lastWheelSpin as any;
+    const lastSpinDate = rawLastSpin
+        ? (typeof rawLastSpin?.toDate === 'function' ? rawLastSpin.toDate() : new Date(rawLastSpin))
+        : null;
     const lastSpinStr = lastSpinDate ? getSafeTurkeyDateString(lastSpinDate) : null;
     
     // Çark Hakkı Kuralı:
@@ -121,16 +126,13 @@ async function checkAndUpdateStreak(userId: string, userData: UserProfile): Prom
     const startOfDay = new Date(`${todayStr}T00:00:00+03:00`);
     const endOfDay = new Date(`${todayStr}T23:59:59+03:00`);
 
-    const q = query(
-        collection(db, 'scoreEvents'),
-        where('userId', '==', userId),
-        where('timestamp', '>=', Timestamp.fromDate(startOfDay)),
-        where('timestamp', '<=', Timestamp.fromDate(endOfDay))
-    );
-    
-    const snapshot = await getDocs(q);
+    const snapshot = await adminDb.collection('scoreEvents')
+        .where('userId', '==', userId)
+        .where('timestamp', '>=', startOfDay)
+        .where('timestamp', '<=', endOfDay)
+        .get();
     const totalDailyScore = snapshot.docs.reduce((sum, d) => {
-        const data = d.data();
+        const data = d.data() as any;
         // Hariç tutulanlar
         if (!data.gameType?.startsWith('smartboard_') && data.gameType !== 'Derece Puanı' && data.gameType !== 'Manuel Puan' && data.gameType !== 'Hediye Puan') {
             return sum + (data.points || 0);
@@ -154,7 +156,7 @@ async function checkAndUpdateStreak(userId: string, userData: UserProfile): Prom
 
     const newLongestStreak = Math.max(userData.longestStreak || 0, newStreak);
     
-    await updateDoc(userRef, {
+    await userRef.update({
         currentStreak: newStreak,
         longestStreak: newLongestStreak,
         lastStreakDate: todayStr, // Bugünü "yapıldı" olarak işaretle
@@ -185,19 +187,13 @@ export async function getUserGamePlayCounts(userId: string, gameType: string, ga
             if (!typesToSearch.includes(alias)) typesToSearch.push(alias);
         });
         
-        let allDocs: any[] = [];
-        
-        // Firestore'da 'in' sorgusu en fazla 10 eleman alır, burada 2-3 tane var, sorun yok.
-        // Güvenli olması için her type için ayrı sorgu atıp birleştiriyoruz
-        for (const type of typesToSearch) {
-            const q = query(
-                collection(db, 'scoreEvents'),
-                where('userId', '==', userId),
-                where('gameType', '==', type)
-            );
-            const snap = await getDocs(q);
-            snap.docs.forEach(d => allDocs.push(d.data()));
-        }
+        const adminDb = getAdminDb();
+        // Tüm oyun türlerini tek 'in' sorgusunda (en fazla 10 değer) çek.
+        const snap = await adminDb.collection('scoreEvents')
+            .where('userId', '==', userId)
+            .where('gameType', 'in', typesToSearch.slice(0, 10))
+            .get();
+        const allDocs: any[] = snap.docs.map(d => d.data());
 
         const counts: Record<string, number> = {};
         

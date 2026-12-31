@@ -4,7 +4,8 @@ import { getAdminDb } from '@/lib/firebase-admin';
 import { requireTeacher } from '@/lib/server-auth';
 import { syncCurriculumManifest } from '@/app/teacher/content-creation/actions';
 import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
-import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+import { recordCurriculumUpdate, ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy, readCurriculumJsonCached } from '@/lib/live-curriculum-sync';
+import { FieldPath } from 'firebase-admin/firestore';
 
 import fs from 'fs/promises';
 import path from 'path';
@@ -27,6 +28,40 @@ async function updateLocalSourceText(topicId: string, text: string) {
         await fs.writeFile(SOURCE_TEXTS_PATH, JSON.stringify(data, null, 2), 'utf-8');
     } catch (e) {
         console.warn('Failed to update local source-texts.json:', e);
+    }
+}
+
+/**
+ * Konu kaynak metnini statik `source-texts.json` dosyasından (mtime önbellekli, 0 Firestore okuması)
+ * döner; dosya yoksa ve statik senkronizasyon sağlıksızsa Admin SDK minimal alanla okur.
+ */
+export async function getTopicSourceTextAction(params: {
+    courseId: string;
+    unitId: string;
+    topicId: string;
+}): Promise<string> {
+    const { courseId, unitId, topicId } = params;
+    if (!courseId || !unitId || !topicId) return '';
+    try {
+        await ensureContainerCurriculumFresh().catch(() => false);
+        const data = await readCurriculumJsonCached<{ topics?: Record<string, string>; units?: Record<string, string> }>('source-texts.json');
+        if (data?.topics && Object.prototype.hasOwnProperty.call(data.topics, topicId)) {
+            return data.topics[topicId] || '';
+        }
+        if (isStaticCurriculumSyncHealthy()) {
+            return '';
+        }
+        const db = getAdminDb();
+        const snap = await db
+            .collection(`courses/${courseId}/units/${unitId}/topics`)
+            .select('sourceText')
+            .where(FieldPath.documentId(), '==', topicId)
+            .limit(1)
+            .get();
+        return (snap.docs[0]?.data() as any)?.sourceText || '';
+    } catch (error) {
+        console.warn('getTopicSourceTextAction warning:', error);
+        return '';
     }
 }
 

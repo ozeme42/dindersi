@@ -8,12 +8,14 @@ import { Label } from "@/components/ui/label";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, Book, Library, ListTodo, Swords, Loader2, Users } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { collection, getDocs, query, orderBy } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
 import { SelectionGrid } from "@/components/selection-grid";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
+import {
+  getGameSetupInitialDataAction,
+  getCourseUnitsForSetupAction,
+  getUnitTopicsForSetupAction,
+} from "@/app/teacher/smartboard/setup-actions";
 import { useToast } from "@/hooks/use-toast";
 import { SmartboardQuickLaunch } from "@/components/smartboard-quick-launch";
 import { saveLastSmartboardLaunch } from "@/lib/smartboard-launch-history";
@@ -56,66 +58,24 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
     const fetchInitialData = async () => {
       setIsLoading(true);
       try {
-        const [manifestRes, coursesSnapshot, classesSnapshot] = await Promise.all([
-          fetchCurriculumFresh('/curriculum/manifest.json').catch(() => null),
-          getDocs(query(collection(db, "courses"), orderBy("title"))).catch(() => null),
-          getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc"))).catch(() => null)
-        ]);
-
-        let mData: any = null;
-        if (manifestRes && manifestRes.ok) {
-          mData = await manifestRes.json();
-        }
-
-        const firestoreClasses = classesSnapshot 
-          ? classesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass))
-          : [];
-
-        let classesList: SchoolClass[] = [];
-        const gradeNameToClassIdMap = new Map<string, string>();
-        if (firestoreClasses.length > 0) {
-          classesList = firestoreClasses;
-          firestoreClasses.forEach(c => {
-            const grade = c.name.replace(/[^0-9]/g, '');
-            if (grade) gradeNameToClassIdMap.set(grade, c.id);
-            gradeNameToClassIdMap.set(c.id, c.id);
-            gradeNameToClassIdMap.set(c.name, c.id);
-          });
-        } else if (mData?.classGroups) {
-          classesList = mData.classGroups.map((cg: any) => ({
-            id: cg.name,
-            name: `${cg.name}. Sınıf`,
-            grade: cg.name,
-            branches: ['A', 'B', 'C', 'D'],
-            createdAt: new Date().toISOString()
-          }));
-        }
-
-        let coursesList: EnrichedCourse[] = [];
-        if (mData?.classGroups) {
-          for (const cg of mData.classGroups) {
-            const classId = gradeNameToClassIdMap.get(cg.name) || cg.name;
-            for (const c of cg.courses || []) {
-              coursesList.push({
-                ...c,
-                classId: classId,
-                units: (c.units || []).map((u: any) => ({
-                  ...u,
-                  courseId: c.id,
-                  topics: (u.topics || []).map((t: any) => ({
-                    ...t,
-                    unitId: u.id,
-                  }))
-                }))
-              });
-            }
-          }
-        } else if (coursesSnapshot) {
-          coursesList = coursesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course));
-        }
-
-        setAllCourses(coursesList);
-        setAllClasses(classesList);
+        const { classes, courses } = await getGameSetupInitialDataAction();
+        const classesList = (classes as any[]).map((c: any) => ({
+          ...c,
+          name: `${c.name}. Sınıf`,
+          grade: c.name,
+          branches: c.branches || ['A', 'B', 'C', 'D'],
+          createdAt: new Date().toISOString(),
+        }));
+        const coursesList = (courses as any[]).map((c: any) => ({
+          ...c,
+          units: (c.units || []).map((u: any) => ({
+            ...u,
+            courseId: c.id,
+            topics: (u.topics || []).map((t: any) => ({ ...t, unitId: u.id })),
+          })),
+        }));
+        setAllCourses(coursesList as any);
+        setAllClasses(classesList as SchoolClass[]);
       } catch (error) {
         console.error("Error fetching initial data: ", error);
         toast({ title: "Hata", description: "Veriler getirilirken bir sorun oluştu.", variant: "destructive" });
@@ -164,10 +124,8 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
 
     setIsDataLoading(true);
     try {
-      const unitsRef = collection(db, `courses/${courseId}/units`);
-      const q = query(unitsRef, orderBy("title"));
-      const unitsSnapshot = await getDocs(q);
-      setUnits(unitsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Unit)));
+      const loadedUnits = await getCourseUnitsForSetupAction(courseId);
+      setUnits(loadedUnits as Unit[]);
       setTopics([]);
       handleNext();
     } catch (err) {
@@ -191,10 +149,8 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
       } else {
         setIsDataLoading(true);
         try {
-          const topicsRef = collection(db, `courses/${selection.courseId}/units/${unitId}/topics`);
-          const q = query(topicsRef, orderBy("title"));
-          const topicsSnapshot = await getDocs(q);
-          setTopics(topicsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Topic)));
+          const loadedTopics = await getUnitTopicsForSetupAction({ courseId: selection.courseId, unitId });
+          setTopics(loadedTopics as Topic[]);
         } catch (err) {
           console.error("Failed to load topics:", err);
           toast({ title: "Hata", description: "Konular yüklenemedi.", variant: "destructive" });

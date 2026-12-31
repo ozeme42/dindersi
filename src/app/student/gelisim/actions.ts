@@ -1,16 +1,6 @@
 'use server';
 
-import { db } from '@/lib/firebase';
-import {
-    collection,
-    doc,
-    getDoc,
-    getDocs,
-    limit,
-    orderBy,
-    query,
-    where,
-} from 'firebase/firestore';
+import { getAdminDb } from '@/lib/firebase-admin';
 import fs from 'fs/promises';
 import path from 'path';
 import type { Course, Question, QuestionBankProgress, TestResult, Unit } from '@/lib/types';
@@ -222,7 +212,8 @@ function resolveTimestampString(raw: any): string | undefined {
 
 export async function getStudentLearningMatrix(
     userId: string,
-    userClass?: string
+    userClass?: string,
+    preloadedUser?: { completedTopics?: string[]; topicCompletionCounts?: Record<string, number> }
 ): Promise<StudentLearningMatrixResult> {
     if (!userId) {
         return { success: false, error: 'Kullanıcı bulunamadı.', gradeName: '', courses: [] };
@@ -231,6 +222,7 @@ export async function getStudentLearningMatrix(
     await ensureContainerCurriculumFresh();
 
     try {
+        const adminDb = getAdminDb();
         const gradeMatch = userClass?.match(/\d+/)?.[0] || '';
         const cleanClassPrefix = userClass ? userClass.split(' - ')[0].trim() : '';
         const targetGrade = gradeMatch || cleanClassPrefix;
@@ -265,29 +257,23 @@ export async function getStudentLearningMatrix(
         if (rawCourses.length === 0) {
             let classId = '';
             if (cleanClassPrefix) {
-                const classSnap = await getDocs(
-                    query(collection(db, 'classes'), where('name', '==', cleanClassPrefix))
-                );
+                const classSnap = await adminDb.collection('classes')
+                    .where('name', '==', cleanClassPrefix)
+                    .limit(1)
+                    .get();
                 if (!classSnap.empty) classId = classSnap.docs[0].id;
             }
             const courseQuery = classId
-                ? query(collection(db, 'courses'), where('classId', '==', classId), orderBy('title', 'asc'))
-                : query(collection(db, 'courses'), orderBy('title', 'asc'));
-            const courseDocs = await getDocs(courseQuery);
+                ? adminDb.collection('courses').where('classId', '==', classId).orderBy('title', 'asc')
+                : adminDb.collection('courses').orderBy('title', 'asc');
+            const courseDocs = await courseQuery.get();
             for (const cDoc of courseDocs.docs) {
                 const cData = { id: cDoc.id, ...cDoc.data() } as Course;
-                const uSnap = await getDocs(
-                    query(collection(db, `courses/${cDoc.id}/units`), orderBy('title', 'asc'))
-                );
+                const uSnap = await adminDb.collection(`courses/${cDoc.id}/units`).orderBy('title', 'asc').get();
                 const units = [];
                 for (const uDoc of uSnap.docs) {
                     const uData = { id: uDoc.id, ...uDoc.data() } as Unit;
-                    const tSnap = await getDocs(
-                        query(
-                            collection(db, `courses/${cDoc.id}/units/${uDoc.id}/topics`),
-                            orderBy('title', 'asc')
-                        )
-                    );
+                    const tSnap = await adminDb.collection(`courses/${cDoc.id}/units/${uDoc.id}/topics`).orderBy('title', 'asc').get();
                     const topics = tSnap.docs.map((t) => ({ id: t.id, ...t.data() } as any));
                     units.push({ ...uData, topics });
                 }
@@ -295,24 +281,36 @@ export async function getStudentLearningMatrix(
             }
         }
 
-        // Öğrenci verilerini paralel olarak çek
-        const [userSnap, missionProgressSnap, scoreEventsSnap, ...courseProgressSnaps] =
-            await Promise.all([
-                getDoc(doc(db, 'users', userId)),
-                getDoc(doc(db, 'userProgress', userId)),
-                getDocs(query(collection(db, 'scoreEvents'), where('userId', '==', userId), limit(500))),
-                ...rawCourses.flatMap((c) => [
-                    getDoc(doc(db, 'users', userId, 'progress', c.id)),
-                    getDoc(doc(db, 'users', userId, 'questionBankProgress', c.id)),
-                ]),
-            ]);
+        // Öğrenci verilerini toplu ve paralel olarak çek (Admin SDK).
+        const userRef = adminDb.collection('users').doc(userId);
+        const progressRefs = rawCourses.flatMap((c) => [
+            userRef.collection('progress').doc(c.id),
+            userRef.collection('questionBankProgress').doc(c.id),
+        ]);
 
-        const userData = userSnap.exists() ? userSnap.data() : {};
+        const [userDataRaw, missionProgressDataRaw, scoreEventsSnap, courseProgressSnaps] = await Promise.all([
+            preloadedUser
+                ? Promise.resolve(null)
+                : userRef.get().then((snap) => (snap.exists ? snap.data() : {})),
+            adminDb.collection('userProgress').doc(userId).get()
+                .then((snap) => (snap.exists ? snap.data() : {})),
+            adminDb.collection('scoreEvents')
+                .where('userId', '==', userId)
+                .select('topicId', 'context', 'gameType', 'gameId', 'points')
+                .limit(500)
+                .get(),
+            progressRefs.length > 0 ? adminDb.getAll(...progressRefs) : Promise.resolve([]),
+        ]);
+
+        const userData: any = preloadedUser
+            ? {
+                completedTopics: preloadedUser.completedTopics || [],
+                topicCompletionCounts: preloadedUser.topicCompletionCounts || {},
+            }
+            : (userDataRaw || {});
         const completedTopicsSet = new Set<string>(userData?.completedTopics || []);
         const userTopicCounts: Record<string, number> = userData?.topicCompletionCounts || {};
-        const missionProgressData: Record<string, any> = missionProgressSnap.exists()
-            ? missionProgressSnap.data()
-            : {};
+        const missionProgressData: Record<string, any> = (missionProgressDataRaw || {}) as Record<string, any>;
 
         // Konu listesi için eşleştirme haritası hazırla
         const allTopicsMeta: Array<{
@@ -419,8 +417,8 @@ export async function getStudentLearningMatrix(
             const course = rawCourses[cIdx];
             const lessonSnap = courseProgressSnaps[cIdx * 2];
             const qbSnap = courseProgressSnaps[cIdx * 2 + 1];
-            const courseProgressRaw: Record<string, any> = lessonSnap?.exists() ? lessonSnap.data() : {};
-            const qbProgressRaw: QuestionBankProgress = qbSnap?.exists()
+            const courseProgressRaw: Record<string, any> = lessonSnap?.exists ? (lessonSnap.data() || {}) : {};
+            const qbProgressRaw: QuestionBankProgress = qbSnap?.exists
                 ? (qbSnap.data() as QuestionBankProgress)
                 : {};
 

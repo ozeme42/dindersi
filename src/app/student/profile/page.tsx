@@ -2,9 +2,10 @@
 
 import { useState, useEffect, Suspense } from 'react';
 import { useAuth } from '@/context/auth-context';
-import { db, auth } from '@/lib/firebase';
-import { doc, updateDoc, collection, getDocs, query, orderBy, addDoc } from 'firebase/firestore';
+import { auth } from '@/lib/firebase';
 import type { UserProfile, SchoolClass, School } from '@/lib/types';
+import { getProfileFormOptionsAction, saveStudentProfileAction } from './actions';
+import { getCachedData, setCachedData } from '@/lib/lesson-cache';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -231,47 +232,50 @@ function ProfilePage() {
   const [isLoggingOut, setIsLoggingOut] = useState(false);
 
   useEffect(() => {
+    // Sınıf/okul listeleri yalnızca düzenleme moduna girildiğinde ve önbellekte
+    // yoksa yüklenir; sayfa açılışında gereksiz koleksiyon okuması yapılmaz.
+    if (!isEditMode || !user?.uid) return;
+    if (classes.length > 0 || schools.length > 0) return;
+
+    let cancelled = false;
     async function fetchData() {
-        if (!user) return;
+        const cacheKey = 'profile_form_options_v1';
         try {
-            const classesQuery = query(collection(db, "classes"), orderBy("createdAt", "asc"));
-            const schoolsQuery = query(collection(db, "schools"), orderBy("name", "asc"));
+            const cached = getCachedData<{ classes: SchoolClass[]; schools: School[] }>(cacheKey);
+            if (cached && Array.isArray(cached.classes) && Array.isArray(cached.schools)) {
+                if (!cancelled) {
+                    setClasses(cached.classes);
+                    setSchools(cached.schools);
+                }
+                return;
+            }
 
-            const [classesSnapshot, schoolsSnapshot] = await Promise.all([
-                getDocs(classesQuery),
-                getDocs(schoolsQuery)
-            ]);
-
-            const classesData = classesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass));
-            classesData.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
-            setClasses(classesData);
-
-            const schoolsData = schoolsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as School));
-            setSchools(schoolsData);
-
+            const options = await getProfileFormOptionsAction();
+            if (cancelled) return;
+            setClasses(options.classes || []);
+            setSchools(options.schools || []);
+            setCachedData(cacheKey, options, 24 * 60 * 60 * 1000);
         } catch (error) {
             console.error("Error fetching data: ", error);
         }
     }
 
-    if (user) {
-        fetchData();
-    }
-  }, [user]);
+    void fetchData();
+    return () => { cancelled = true; };
+  }, [isEditMode, user?.uid, classes.length, schools.length]);
 
   const handleSaveProfile = async (data: { displayName: string, class: string, schoolName: string }) => {
     if (!user) return;
     setIsSaving(true);
     try {
-        const userRef = doc(db, "users", user.uid);
-        await updateDoc(userRef, {
+        const result = await saveStudentProfileAction({
+            userId: user.uid,
             displayName: data.displayName,
-            class: data.class,
+            className: data.class,
             schoolName: data.schoolName,
         });
-
-        if (data.schoolName && !schools.some(s => s.name === data.schoolName)) {
-            await addDoc(collection(db, "schools"), { name: data.schoolName });
+        if (!result.success) {
+            throw new Error(result.error || 'Profil güncellenemedi.');
         }
 
         toast({ title: "Başarılı", description: "Profil bilgileriniz güncellendi." });

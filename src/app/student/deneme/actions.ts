@@ -1,12 +1,8 @@
 'use server';
 
-import { db } from "@/lib/firebase";
 import { getAdminDb } from "@/lib/firebase-admin";
-import { FieldValue as AdminFieldValue } from "firebase-admin/firestore";
-import { 
-    collection, query, where, getDocs, orderBy, Timestamp, doc, getDoc 
-} from "firebase/firestore";
-import type { Assignment, ScoreEvent, Question, UserProfile } from "@/lib/types";
+import { FieldPath as AdminFieldPath, FieldValue as AdminFieldValue } from "firebase-admin/firestore";
+import type { Assignment, ScoreEvent, Question } from "@/lib/types";
 import {
     buildDenemeBonusContext,
     buildDenemeBonusEventId,
@@ -14,6 +10,18 @@ import {
     calculateDenemeScore,
 } from "@/lib/deneme-scoring";
 import { unstable_noStore as noStore } from 'next/cache';
+import { ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy } from "@/lib/live-curriculum-sync";
+import {
+    getStaticAutoExamsByGrade,
+    toAssignmentFromStaticAutoExam,
+} from "@/lib/exam-questions-static";
+import {
+    hasSolvedDeneme,
+    mapDenemeQuestionData,
+    resolveDenemeAssignment,
+    resolveDenemeQuestions,
+    toIsoString,
+} from "@/lib/deneme-server";
 
 // --- TİP TANIMLAMALARI ---
 type EnrichedAssignment = Assignment & {
@@ -22,10 +30,66 @@ type EnrichedAssignment = Assignment & {
     totalParticipants?: number;
 }
 
+export type ExamLeaderboardEntry = {
+    userId: string;
+    rank: number;
+    displayName: string;
+    avatar?: string | null;
+    photoURL?: string | null;
+    equippedFrameUrl?: string | null;
+    equippedBadgeId?: string | null;
+    totalPoints: number;
+    isCurrentUser: boolean;
+};
+
+const STUDENT_EXAM_ASSIGNMENT_FIELDS = [
+    'title',
+    'assignmentType',
+    'classId',
+    'className',
+    'courseId',
+    'courseName',
+    'unitId',
+    'unitName',
+    'topicIds',
+    'topicNames',
+    'topicName',
+    'questionIds',
+    'duration',
+    'scoringMode',
+    'rewardThresholds',
+    'startDate',
+    'dueDate',
+    'createdAt',
+    'isAutoExam',
+    'autoExamTopicId',
+    'autoExamSetNumber',
+    'autoExamSortOrder',
+    'targetGrade',
+    'successThreshold',
+    'successReward',
+] as const;
+
+function extractExamIdFromContext(context: unknown): string | null {
+    if (typeof context !== 'string') return null;
+    const trimmed = context.trim();
+    const prefix = 'Deneme ID:';
+    if (!trimmed.startsWith(prefix)) return null;
+    const examId = trimmed.slice(prefix.length).trim();
+    return examId || null;
+}
+
 /**
  * Öğrencinin denemelerini listeler ve çözülme durumlarını zenginleştirir.
+ * Veri trafiğini düşük tutmak için deneme başına ayrı sorgu atmaz:
+ * - öğretmenin atadığı özel denemeler (canlı, 1 minimal sorgu)
+ * - öğrencinin kendi deneme sonuçları (1 minimal sorgu)
+ * - sınıfına uygun otomatik denemeler: statik dosyadan (0 Firestore okuması)
  */
-export async function getStudentExams(userId?: string): Promise<{ success: boolean; data?: EnrichedAssignment[]; error?: string }> {
+export async function getStudentExams(
+    userId?: string,
+    gradeHint?: string
+): Promise<{ success: boolean; data?: EnrichedAssignment[]; error?: string }> {
     noStore();
 
     if (!userId) {
@@ -33,101 +97,118 @@ export async function getStudentExams(userId?: string): Promise<{ success: boole
     }
 
     try {
-        const assignmentsQuery = query(
-            collection(db, 'assignments'),
-            where("assignedTo", "array-contains", userId),
-            where("assignmentType", "==", "deneme"),
-            orderBy("createdAt", "desc")
-        );
+        const adminDb = getAdminDb();
+        await ensureContainerCurriculumFresh().catch(() => false);
 
-        const assignmentsSnapshot = await getDocs(assignmentsQuery);
-        const examEntries: { id: string; data: any }[] = assignmentsSnapshot.docs.map(docSnap => ({
+        const hintGrade = String(gradeHint || '').match(/\d+/)?.[0] || '';
+
+        const [assignmentsSnapshot, studentSnap] = await Promise.all([
+            adminDb.collection('assignments')
+                .where('assignedTo', 'array-contains', userId)
+                .where('assignmentType', '==', 'deneme')
+                .orderBy('createdAt', 'desc')
+                .select(...STUDENT_EXAM_ASSIGNMENT_FIELDS)
+                .get(),
+            hintGrade
+                ? Promise.resolve(null)
+                : adminDb.collection('users')
+                    .where(AdminFieldPath.documentId(), '==', userId)
+                    .select('class')
+                    .limit(1)
+                    .get(),
+        ]);
+
+        const examEntries: { id: string; data: any }[] = assignmentsSnapshot.docs.map((docSnap: any) => ({
             id: docSnap.id,
             data: docSnap.data(),
         }));
         const seenExamIds = new Set(examEntries.map(entry => entry.id));
 
-        // Otomatik oluşturulan konu denemeleri öğrenciye doğrudan atanmaz;
-        // öğrencinin sınıf seviyesine (örn. "5 - A" → 5) göre otomatik görünür.
-        try {
-            const studentSnap = await getDoc(doc(db, 'users', userId));
-            const studentClass = String(studentSnap.exists() ? (studentSnap.data() as any)?.class || '' : '');
-            const gradeMatch = studentClass.match(/\d+/);
-            const studentGrade = gradeMatch ? gradeMatch[0] : '';
-            if (studentGrade) {
-                const autoAssignmentsQuery = query(
-                    collection(db, 'assignments'),
-                    where('isAutoExam', '==', true)
+        const studentClass = hintGrade
+            ? hintGrade
+            : String(studentSnap && !studentSnap.empty ? (studentSnap.docs[0].data() as any)?.class || '' : '');
+        const gradeMatch = studentClass.match(/\d+/);
+        const studentGrade = gradeMatch ? gradeMatch[0] : '';
+
+        // Öğrencinin çözdüğü denemeleri tek sorguda al (tüm katılımcıları çekmeden).
+        const userEventsPromise = adminDb.collection('scoreEvents')
+            .where('userId', '==', userId)
+            .where('gameType', '==', 'Deneme')
+            .select('context', 'points', 'totalPoints', 'timestamp')
+            .get();
+
+        // Otomatik denemeler statik dosyadan gelir; dosya yoksa/salt-okunur ortamda Firestore yedeği kullanılır.
+        const staticAutoExamsPromise = studentGrade && isStaticCurriculumSyncHealthy()
+            ? getStaticAutoExamsByGrade(studentGrade)
+            : Promise.resolve(null);
+
+        const [userEventsSnapshot, staticAutoExams] = await Promise.all([
+            userEventsPromise,
+            staticAutoExamsPromise,
+        ]);
+
+        if (staticAutoExams !== null) {
+            staticAutoExams.forEach(exam => {
+                if (seenExamIds.has(exam.id)) return;
+                seenExamIds.add(exam.id);
+                examEntries.push({ id: exam.id, data: toAssignmentFromStaticAutoExam(exam) });
+            });
+        } else if (studentGrade) {
+            const autoSnapshot = await adminDb.collection('assignments')
+                .where('isAutoExam', '==', true)
+                .where('targetGrade', '==', studentGrade)
+                .get();
+            autoSnapshot.docs.forEach(autoDoc => {
+                if (seenExamIds.has(autoDoc.id)) return;
+                const data = autoDoc.data() as any;
+                if (data.assignmentType !== 'deneme') return;
+                const targetGrade = String(
+                    data.targetGrade || (String(data.className || '').match(/\d+/) || [''])[0] || ''
                 );
-                const autoSnapshot = await getDocs(autoAssignmentsQuery);
-                autoSnapshot.docs.forEach(autoDoc => {
-                    if (seenExamIds.has(autoDoc.id)) return;
-                    const data = autoDoc.data() as any;
-                    if (data.assignmentType !== 'deneme') return;
-                    const targetGrade = String(
-                        data.targetGrade || (String(data.className || '').match(/\d+/) || [''])[0] || ''
-                    );
-                    if (targetGrade && targetGrade !== studentGrade) return;
-                    seenExamIds.add(autoDoc.id);
-                    examEntries.push({ id: autoDoc.id, data });
-                });
-            }
-        } catch (autoError) {
-            console.error('Error fetching auto exams:', autoError);
+                if (targetGrade && targetGrade !== studentGrade) return;
+                seenExamIds.add(autoDoc.id);
+                examEntries.push({ id: autoDoc.id, data });
+            });
         }
 
-        const enrichedExams: EnrichedAssignment[] = [];
+        const userScoreByExam = new Map<string, { docId: string; data: any }>();
+        userEventsSnapshot.docs.forEach(docSnap => {
+            const data = docSnap.data() as any;
+            const examId = extractExamIdFromContext(data?.context);
+            if (!examId) return;
+            const existing = userScoreByExam.get(examId);
+            const points = Number(data?.totalPoints ?? data?.points ?? 0);
+            const existingPoints = existing ? Number(existing.data?.totalPoints ?? existing.data?.points ?? 0) : -1;
+            if (!existing || points > existingPoints) {
+                userScoreByExam.set(examId, { docId: docSnap.id, data });
+            }
+        });
 
-        for (const examEntry of examEntries) {
+        const enrichedExams: EnrichedAssignment[] = examEntries.map(examEntry => {
             const assignmentData = examEntry.data;
             const assignment: Assignment = {
                 ...assignmentData,
                 id: examEntry.id,
-                createdAt: assignmentData.createdAt
-                    ? ((assignmentData.createdAt as Timestamp)?.toDate?.().toISOString?.() || new Date(assignmentData.createdAt).toISOString())
-                    : new Date().toISOString(),
-                startDate: assignmentData.startDate ? (assignmentData.startDate as Timestamp).toDate().toISOString() : undefined,
-                dueDate: assignmentData.dueDate ? (assignmentData.dueDate as Timestamp).toDate().toISOString() : undefined,
+                createdAt: toIsoString(assignmentData.createdAt) || new Date().toISOString(),
+                startDate: toIsoString(assignmentData.startDate),
+                dueDate: toIsoString(assignmentData.dueDate),
             } as Assignment;
 
-            const context = `Deneme ID: ${assignment.id}`;
-            const scoreEventsQuery = query(
-                collection(db, 'scoreEvents'),
-                where("gameType", "==", "Deneme"),
-                where("context", "==", context)
-            );
-
-            const scoreEventsSnapshot = await getDocs(scoreEventsQuery);
-            const allParticipantsEvents = scoreEventsSnapshot.docs.map(doc => doc.data() as ScoreEvent);
-            
-            const solvedEventData = allParticipantsEvents.find(e => e.userId === userId) || null;
-
-            let rank: number | undefined = undefined;
-            const totalParticipants = allParticipantsEvents.length;
-            
+            const solvedEntry = userScoreByExam.get(examEntry.id);
             let solvedEvent: EnrichedAssignment['solvedEvent'] = undefined;
-            if(solvedEventData) {
-                const getTotalPoints = (event: ScoreEvent) =>
-                    Number((event as any).totalPoints ?? event.points ?? 0);
-                allParticipantsEvents.sort((a, b) => getTotalPoints(b) - getTotalPoints(a));
-                rank = allParticipantsEvents.findIndex(e => e.userId === userId) + 1;
-                
-                const studentDocId = scoreEventsSnapshot.docs.find(d => d.data().userId === userId)?.id;
-                
+            if (solvedEntry) {
                 solvedEvent = {
-                    ...solvedEventData,
-                    id: studentDocId || '',
-                    timestamp: (solvedEventData.timestamp as any)?.toDate().toISOString()
-                }
+                    ...(solvedEntry.data as ScoreEvent),
+                    id: solvedEntry.docId,
+                    timestamp: toIsoString(solvedEntry.data?.timestamp),
+                };
             }
-            
-            enrichedExams.push({
+
+            return {
                 ...assignment,
-                solvedEvent: solvedEvent,
-                rank,
-                totalParticipants,
-            });
-        }
+                solvedEvent,
+            };
+        });
 
         // Öğretmenin atadığı denemeler üstte (en yeni önce), otomatik konu denemeleri
         // müfredat sırasına göre (1., 2., 3.) listelenir.
@@ -147,87 +228,182 @@ export async function getStudentExams(userId?: string): Promise<{ success: boole
         
     } catch (error: any) {
         console.error(`Error fetching exams for user ${userId}:`, error);
-        if (error.code === 'failed-precondition') {
+        if (error.code === 'failed-precondition' || error.code === 9) {
             return { success: false, error: `Veritabanı indeksi eksik.`};
         }
         return { success: false, error: 'Deneme sınavları alınırken bir hata oluştu.' };
     }
 }
 
-// Deneme sorularını istemciye güvenli biçimde taşımak için Timestamp gibi
-// sunucu nesnelerini ayıklar; beceri temelli alanları da korur.
-function mapQuestionData(id: string, data: any): Question {
-    const question: Question = {
-        id,
-        text: data.text || data.statement || '',
-        type: data.type,
-        options: data.options,
-        difficulty: data.difficulty,
-        courseId: data.courseId,
-        courseName: data.courseName,
-        unitId: data.unitId,
-        topicId: data.topicId,
-        topic: data.topic,
-        correctAnswer: data.correctAnswer,
-        explanation: data.explanation,
-        isTrue: data.isTrue,
-        classId: data.classId,
-        className: data.className,
-        isSkillBased: data.isSkillBased,
-        skillArea: data.skillArea,
-        stimulusType: data.stimulusType,
-        stimulusTitle: data.stimulusTitle,
-        stimulusText: data.stimulusText,
-        stimulusImageUrl: data.stimulusImageUrl,
-    };
-
-    if (question.type === 'Doğru/Yanlış') {
-        if (typeof question.isTrue === 'boolean') {
-            question.correctAnswer = question.isTrue ? 'Doğru' : 'Yanlış';
-        }
+/**
+ * Bir denemenin sıralamasını yalnızca kullanıcı istediğinde getirir.
+ * Tüm öğrenci profilleri yerine sadece gerekli alanlar istemciye döner.
+ */
+export async function getExamLeaderboardAction(
+    assignmentId: string,
+    userId: string
+): Promise<{ success: boolean; entries?: ExamLeaderboardEntry[]; error?: string }> {
+    noStore();
+    if (!assignmentId) {
+        return { success: false, error: 'Deneme bilgisi bulunamadı.' };
     }
-    return question;
+
+    try {
+        const adminDb = getAdminDb();
+        const snapshot = await adminDb.collection('scoreEvents')
+            .where('gameType', '==', 'Deneme')
+            .where('context', '==', `Deneme ID: ${assignmentId}`)
+            .select('userId', 'totalPoints', 'points', 'correctCount', 'totalCount', 'timestamp')
+            .get();
+
+        const bestByUser = new Map<string, any>();
+        snapshot.docs.forEach(docSnap => {
+            const data = docSnap.data() as any;
+            if (!data?.userId) return;
+            const totalPoints = Number(data.totalPoints ?? data.points ?? 0);
+            const existing = bestByUser.get(data.userId);
+            const existingPoints = existing ? Number(existing.totalPoints ?? existing.points ?? 0) : -1;
+            if (!existing || totalPoints > existingPoints) {
+                bestByUser.set(data.userId, data);
+            }
+        });
+
+        const rankedRaw = Array.from(bestByUser.entries())
+            .map(([uid, data]) => ({
+                userId: uid,
+                totalPoints: Number(data.totalPoints ?? data.points ?? 0),
+                timestampMs: data.timestamp?.toDate?.().getTime?.() ?? 0,
+            }))
+            .sort((a, b) => (b.totalPoints - a.totalPoints) || (a.timestampMs - b.timestampMs));
+
+        const userMap = new Map<string, any>();
+        const chunkSize = 10;
+        for (let i = 0; i < rankedRaw.length; i += chunkSize) {
+            const chunk = rankedRaw.slice(i, i + chunkSize);
+            const userDocs = await adminDb
+                .collection('users')
+                .where(AdminFieldPath.documentId(), 'in', chunk.map(entry => entry.userId))
+                .select('displayName', 'username', 'avatar', 'photoURL', 'equippedFrameUrl', 'equippedBadgeId')
+                .get();
+            userDocs.docs.forEach(docSnap => {
+                userMap.set(docSnap.id, docSnap.data() as any);
+            });
+        }
+
+        const entries: ExamLeaderboardEntry[] = rankedRaw.map((entry, index) => {
+            const userData = userMap.get(entry.userId) || null;
+            return {
+                userId: entry.userId,
+                rank: index + 1,
+                displayName: userData?.displayName || userData?.username || 'Öğrenci',
+                avatar: userData?.avatar ?? null,
+                photoURL: userData?.photoURL ?? null,
+                equippedFrameUrl: userData?.equippedFrameUrl ?? null,
+                equippedBadgeId: userData?.equippedBadgeId ?? null,
+                totalPoints: entry.totalPoints,
+                isCurrentUser: entry.userId === userId,
+            };
+        });
+
+        return { success: true, entries };
+    } catch (error: any) {
+        console.error(`Error fetching leaderboard for ${assignmentId}:`, error);
+        return { success: false, error: 'Sıralama alınamadı.' };
+    }
 }
 
 /**
  * Deneme sorularını getirir.
- * Beceri temelli deneme soruları `examQuestions` koleksiyonundadır; geriye dönük
- * uyumluluk için bulunamayanlar `questions` koleksiyonundan okunur.
+ * Beceri temelli deneme soruları önce statik `examQuestions` dosyalarından okunur;
+ * bulunamayanlar `examQuestions` ve ardından `questions` koleksiyonundan tamamlanır.
  */
-export async function getDenemeQuestionsAction({ questionIds }: { questionIds: string[] }): Promise<{ questions: Question[]; error?: string }> {
+export async function getDenemeQuestionsAction({
+    questionIds,
+    topicId,
+}: {
+    questionIds: string[];
+    topicId?: string;
+}): Promise<{ questions: Question[]; error?: string }> {
     noStore();
     if (!questionIds || questionIds.length === 0) {
         return { error: 'Bu deneme için soru bulunamadı.', questions: [] };
     }
 
     try {
-        const questionMap = new Map<string, Question>();
-
-        const fetchFrom = async (collectionName: 'examQuestions' | 'questions', ids: string[]) => {
-            const uniqueIds = Array.from(new Set(ids.filter(id => !questionMap.has(id))));
-            if (uniqueIds.length === 0) return;
-            const docs = await Promise.all(
-                uniqueIds.map(id => getDoc(doc(db, collectionName, id)))
-            );
-            docs.forEach(docSnap => {
-                if (docSnap.exists()) {
-                    questionMap.set(docSnap.id, mapQuestionData(docSnap.id, docSnap.data()));
-                }
-            });
-        };
-
-        await fetchFrom('examQuestions', questionIds);
-        await fetchFrom('questions', questionIds);
-
-        const orderedQuestions = questionIds
-            .map(id => questionMap.get(id))
-            .filter(Boolean) as Question[];
-
+        await ensureContainerCurriculumFresh().catch(() => false);
+        const adminDb = getAdminDb();
+        const orderedQuestions = await resolveDenemeQuestions(adminDb, questionIds, {
+            staticTopicId: topicId,
+        });
         return { questions: JSON.parse(JSON.stringify(orderedQuestions)) };
-
     } catch (e: any) {
         console.error("Error fetching exam questions:", e);
         return { error: 'Deneme soruları alınırken bir hata oluştu.', questions: [] };
+    }
+}
+
+/**
+ * Deneme çözme ekranı için tek çağrıda:
+ * - atamayı doğrular (otomatik denemeler statik dosyadan, özel denemeler canlı),
+ * - daha önce çözülüp çözülmediğini kontrol eder,
+ * - soruları statik öncelikli getirir.
+ * Böylece istemci tarafında art arda Firestore istekleri oluşmaz.
+ */
+export async function getDenemeAttemptAction({
+    assignmentId,
+    userId,
+}: {
+    assignmentId: string;
+    userId: string;
+}): Promise<{
+    success: boolean;
+    alreadySolved?: boolean;
+    questions?: Question[];
+    error?: string;
+}> {
+    noStore();
+    if (!assignmentId || !userId) {
+        return { success: false, error: 'Eksik bilgi.' };
+    }
+
+    try {
+        await ensureContainerCurriculumFresh().catch(() => false);
+        const adminDb = getAdminDb();
+        const resolved = await resolveDenemeAssignment(adminDb, assignmentId);
+        if (!resolved) {
+            return { success: false, error: 'Atama bulunamadı.' };
+        }
+
+        const { assignment } = resolved;
+        const questionIds: string[] = Array.isArray(assignment.questionIds)
+            ? assignment.questionIds
+            : [];
+
+        const solvedBefore = await hasSolvedDeneme(adminDb, assignmentId, userId);
+        if (solvedBefore) {
+            return { success: true, alreadySolved: true, questions: [] };
+        }
+
+        if (questionIds.length === 0) {
+            return { success: false, error: 'Soru bilgisi bulunamadı.' };
+        }
+
+        const staticTopicId = assignment.isAutoExam
+            ? assignment.autoExamTopicId || assignment.topicIds?.[0]
+            : undefined;
+        const orderedQuestions = await resolveDenemeQuestions(adminDb, questionIds, { staticTopicId });
+
+        if (orderedQuestions.length === 0) {
+            return { success: false, error: 'Deneme soruları bulunamadı.' };
+        }
+
+        return {
+            success: true,
+            questions: JSON.parse(JSON.stringify(orderedQuestions)),
+        };
+    } catch (e: any) {
+        console.error('Error loading deneme attempt:', e);
+        return { success: false, error: 'Veri alınırken bir hata oluştu.' };
     }
 }
 
@@ -263,58 +439,25 @@ export async function submitDenemeScoreAction(
     }
 
     try {
+        await ensureContainerCurriculumFresh().catch(() => false);
         const adminDb = getAdminDb();
-        const assignmentRef = adminDb.collection('assignments').doc(assignmentId);
-        const assignmentSnap = await assignmentRef.get();
-        if (!assignmentSnap.exists) {
+
+        // Otomatik denemeler statik dosyadan (0 Firestore okuması), özel denemeler canlı okunur.
+        const resolved = await resolveDenemeAssignment(adminDb, assignmentId);
+        if (!resolved) {
             return { success: false, error: "Deneme bulunamadı." };
         }
 
-        const assignmentData = assignmentSnap.data() as any;
-        const questionIds: string[] = Array.isArray(assignmentData.questionIds) ? assignmentData.questionIds : [];
+        const { assignment } = resolved;
+        const questionIds: string[] = Array.isArray(assignment.questionIds) ? assignment.questionIds : [];
         if (questionIds.length === 0) {
             return { success: false, error: "Bu denemede soru bulunamadı." };
         }
 
-        // Soruları sırasıyla getir (examQuestions öncelikli, yedek questions koleksiyonu)
-        const questionMap = new Map<string, Question>();
-        const fetchFrom = async (collectionName: 'examQuestions' | 'questions', ids: string[]) => {
-            const uniqueIds = Array.from(new Set(ids.filter(id => !questionMap.has(id))));
-            if (uniqueIds.length === 0) return;
-            const docs = await adminDb.getAll(...uniqueIds.map(id => adminDb.collection(collectionName).doc(id)));
-            docs.forEach(docSnap => {
-                if (!docSnap.exists) return;
-                const data = docSnap.data() as any;
-                questionMap.set(docSnap.id, {
-                    id: docSnap.id,
-                    text: data.text || data.statement || '',
-                    type: data.type,
-                    options: data.options,
-                    difficulty: data.difficulty,
-                    courseId: data.courseId,
-                    courseName: data.courseName,
-                    unitId: data.unitId,
-                    topicId: data.topicId,
-                    topic: data.topic,
-                    correctAnswer: data.correctAnswer,
-                    explanation: data.explanation,
-                    isTrue: data.isTrue,
-                    classId: data.classId,
-                    className: data.className,
-                    isSkillBased: data.isSkillBased,
-                    skillArea: data.skillArea,
-                    stimulusType: data.stimulusType,
-                    stimulusTitle: data.stimulusTitle,
-                    stimulusText: data.stimulusText,
-                    stimulusImageUrl: data.stimulusImageUrl,
-                } as Question);
-            });
-        };
-
-        await fetchFrom('examQuestions', questionIds);
-        await fetchFrom('questions', questionIds);
-
-        const orderedQuestions = questionIds.map(id => questionMap.get(id)).filter(Boolean) as Question[];
+        const staticTopicId = assignment.isAutoExam
+            ? assignment.autoExamTopicId || assignment.topicIds?.[0]
+            : undefined;
+        const orderedQuestions = await resolveDenemeQuestions(adminDb, questionIds, { staticTopicId });
         if (orderedQuestions.length === 0) {
             return { success: false, error: "Deneme soruları bulunamadı." };
         }
@@ -322,12 +465,9 @@ export async function submitDenemeScoreAction(
         const normalizedAnswers = orderedQuestions.map((_, index) => answers?.[index] ?? null);
         const calculated = calculateDenemeScore(orderedQuestions, normalizedAnswers);
 
-        // Eski (rastgele kimlikli) sonuç kayıtlarını da kontrol et: tek seferlik kural.
-        const existingEventsSnap = await adminDb.collection('scoreEvents')
-            .where('gameType', '==', 'Deneme')
-            .where('context', '==', context)
-            .get();
-        const hasLegacyAttempt = existingEventsSnap.docs.some(d => (d.data() as any)?.userId === userId);
+        // Eski (rastgele kimlikli) sonuç kayıtları da tek seferlik kurala dahildir.
+        // Yalnızca bu kullanıcıya ait kayıtlar sorgulanır (tüm katılımcılar okunmaz).
+        const hasLegacyAttempt = await hasSolvedDeneme(adminDb, assignmentId, userId);
         if (hasLegacyAttempt) {
             return {
                 success: false,
@@ -340,10 +480,8 @@ export async function submitDenemeScoreAction(
         const bonusEventRef = adminDb.collection('scoreEvents').doc(buildDenemeBonusEventId(assignmentId, userId));
         const userRef = adminDb.collection('users').doc(userId);
 
-        const dueDate = assignmentData.dueDate
-            ? (typeof assignmentData.dueDate?.toDate === 'function' ? assignmentData.dueDate.toDate() : new Date(assignmentData.dueDate))
-            : null;
-        const isLate = dueDate ? new Date() > dueDate : false;
+        const dueDate = assignment.dueDate ? new Date(assignment.dueDate) : null;
+        const isLate = dueDate && !Number.isNaN(dueDate.getTime()) ? new Date() > dueDate : false;
 
         const transactionResult = await adminDb.runTransaction(async (tx) => {
             const existingEvent = await tx.get(mainEventRef);

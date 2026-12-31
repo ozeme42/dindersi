@@ -1,8 +1,6 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, increment, writeBatch, collection, serverTimestamp, query, where, getCountFromServer } from 'firebase/firestore';
 import { unstable_noStore as noStore } from 'next/cache';
 import type { Question } from '@/lib/types';
 import fs from 'fs/promises';

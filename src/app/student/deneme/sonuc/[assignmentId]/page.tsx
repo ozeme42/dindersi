@@ -1,14 +1,14 @@
 'use client';
 
-import { useState, useEffect, Suspense, useCallback } from 'react';
+import { useState, Suspense } from 'react';
 import { useParams } from 'next/navigation';
 import { getExamResultDetails, type ExamResultDetails } from './actions';
 import type { Question } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle, Award, Trophy, Medal, ChevronDown } from 'lucide-react';
-import { useToast } from '@/hooks/use-toast';
+import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle, Award, Trophy, Medal, ChevronDown, RotateCcw } from 'lucide-react';
+import { useCachedAction } from '@/hooks/use-cached-action';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { SkillQuestionStimulus } from '@/components/skill-question-stimulus';
@@ -123,35 +123,18 @@ function ResultCard({
 }
 
 function ExamResultsPage() {
-    const { user } = useAuth();
+    const { user, loading: authLoading } = useAuth();
     const params = useParams();
-    const { toast } = useToast();
 
     const assignmentId = params.assignmentId as string;
 
-    const [details, setDetails] = useState<ExamResultDetails | null>(null);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null);
+    const { data: details, error, isLoading: isFetching, isRefreshing, refresh } = useCachedAction<ExamResultDetails>({
+        cacheKey: user?.uid && assignmentId ? `student-exam-result:${user.uid}:${assignmentId}` : null,
+        enabled: Boolean(user?.uid && assignmentId) && !authLoading,
+        fetcher: () => getExamResultDetails(assignmentId, user!.uid),
+    });
+    const isLoading = authLoading || isFetching;
     const [expandedQuestions, setExpandedQuestions] = useState<Set<number>>(new Set());
-
-    const fetchResults = useCallback(async () => {
-        if (!user || !assignmentId) return;
-
-        setIsLoading(true);
-        const result = await getExamResultDetails(assignmentId, user.uid);
-        if (result.success && result.data) {
-            setDetails(result.data);
-            setExpandedQuestions(new Set());
-        } else {
-            setError(result.error || "Sonuçlar getirilemedi.");
-            toast({ title: "Hata", description: result.error, variant: "destructive" });
-        }
-        setIsLoading(false);
-    }, [assignmentId, user, toast]);
-
-    useEffect(() => {
-        fetchResults();
-    }, [fetchResults]);
 
     const toggleQuestion = (index: number) => {
         setExpandedQuestions(prev => {
@@ -300,15 +283,27 @@ function ExamResultsPage() {
                             {questions.length}
                         </span>
                     </h2>
-                    <Button
-                        type="button"
-                        variant="outline"
-                        size="sm"
-                        onClick={allExpanded ? collapseAll : expandAll}
-                        className="h-9 rounded-xl border-2 border-slate-200 bg-white text-[11px] font-black text-slate-700 hover:bg-slate-50"
-                    >
-                        {allExpanded ? 'Tümünü Kapat' : 'Tümünü Aç'}
-                    </Button>
+                    <div className="flex items-center gap-2">
+                        <Button
+                            type="button"
+                            variant="outline"
+                            size="sm"
+                            onClick={() => void refresh()}
+                            disabled={isRefreshing}
+                            className="h-9 rounded-xl border-2 border-slate-200 bg-white text-[11px] font-black text-slate-700 hover:bg-slate-50"
+                        >
+                            <RotateCcw className={cn('mr-1.5 h-3.5 w-3.5', isRefreshing && 'animate-spin')} /> Yenile
+                        </Button>
+                        <Button
+                            type="button"
+                            variant="outline"
+                            size="sm"
+                            onClick={allExpanded ? collapseAll : expandAll}
+                            className="h-9 rounded-xl border-2 border-slate-200 bg-white text-[11px] font-black text-slate-700 hover:bg-slate-50"
+                        >
+                            {allExpanded ? 'Tümünü Kapat' : 'Tümünü Aç'}
+                        </Button>
+                    </div>
                 </div>
 
                 <div className="space-y-3">

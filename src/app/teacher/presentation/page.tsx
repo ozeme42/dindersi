@@ -10,10 +10,9 @@ import {
     Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
     Crosshair, Flashlight, Clapperboard, Monitor, ShieldCheck, AlertTriangle, ClipboardList, Rows3, Focus
 } from 'lucide-react';
-import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import { getCachedSteps, setCachedSteps, getCachedTeacherSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
-import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { getPresentationContentAction } from './actions';
 import type { Topic, Unit, LessonStep } from '@/lib/types';
 import { LessonContentViewer, getStepTypeBadge } from '@/components/lesson-content-viewer';
 import {
@@ -848,84 +847,21 @@ function PresentationPageContent() {
             isTeacherUser ? rawSteps : rawSteps.filter((s: any) => s.isPublished ?? true);
 
         try {
-            const targetId = topicId || unitId;
-            const contentRef = topicId
-                ? doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId)
-                : doc(db, 'courses', courseId, 'units', unitId);
-
-            let steps: LessonStep[] = [];
-            let loadedTitle = topicName || (topicId ? 'Konu Sunumu' : 'Ünite Sunumu');
-            let loadedSourceText = '';
-
-            // 1. CANLI FIRESTORE ÖNCELİĞİ (Sunucudan güncel veri çek; yalnızca ağ yoksa yerel cache'e düşer)
-            try {
-                const contentSnap = await getDocFromServer(contentRef).catch(() => getDoc(contentRef));
-                if (contentSnap.exists()) {
-                    const data = contentSnap.data();
-                    loadedSourceText = data.sourceText || '';
-                    setSourceText(loadedSourceText);
-                    setEditableSourceText(loadedSourceText);
-                    if (data.title) loadedTitle = data.title;
-                    if (Array.isArray(data.steps) && data.steps.length > 0) {
-                        steps = data.steps;
-                    }
-                    if (!topicId && steps.length === 0) {
-                        const topicsSnapshot = await getDocs(query(collection(db, `courses/${courseId}/units/${unitId}/topics`), orderBy("title")));
-                        steps = topicsSnapshot.docs.flatMap(d => (d.data().steps || []));
-                    }
-                }
-            } catch (firestoreErr) {
-                console.warn('Firestore live presentation load failed, falling back:', firestoreErr);
-            }
-
-            if (steps.length > 0) {
+            const loaded = await getPresentationContentAction({
+                courseId,
+                unitId,
+                topicId: topicId || null,
+                fallbackTitle: topicName || null,
+            });
+            if (loaded && loaded.steps.length > 0) {
                 if (topicId) {
-                    setCachedSteps(topicId, steps);
-                    setCachedTeacherSteps(topicId, steps);
+                    setCachedSteps(topicId, loaded.steps);
+                    setCachedTeacherSteps(topicId, loaded.steps);
                 }
-                const finalSteps = filterStepsForRole(steps);
-                setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
-                setTotalStepsCount(finalSteps.length);
-                return;
-            }
-
-            // 2. STATİK JSON YEDEĞİ (Firestore'da henüz akış yoksa veya çevrimdışı ise taze sürüm kontrolüyle çek)
-            try {
-                const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${targetId}.json`, undefined, true);
-                if (flowRes.ok) {
-                    const staticSteps = await flowRes.json();
-                    if (Array.isArray(staticSteps) && staticSteps.length > 0) {
-                        steps = staticSteps;
-                    }
-                }
-            } catch (e) {}
-
-            // 3. BAŞLIK VE ÇEVRİMDIŞI ÖNBELLEK YEDEĞİ
-            if (steps.length > 0) {
-                if (loadedTitle === 'Konu Sunumu' || loadedTitle === 'Ünite Sunumu') {
-                    try {
-                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json', undefined, true);
-                        if (mRes.ok) {
-                            const manifest = await mRes.json();
-                            for (const g of manifest.classGroups || []) {
-                                for (const c of g.courses || []) {
-                                    for (const u of c.units || []) {
-                                        if (u.id === targetId) loadedTitle = u.title;
-                                        for (const t of u.topics || []) {
-                                            if (t.id === targetId) { loadedTitle = t.title; break; }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    } catch (mErr) {}
-                }
-                if (topicId) {
-                    setCachedSteps(topicId, steps);
-                    setCachedTeacherSteps(topicId, steps);
-                }
-                const finalSteps = filterStepsForRole(steps);
-                setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
+                setSourceText(loaded.sourceText || '');
+                setEditableSourceText(loaded.sourceText || '');
+                const finalSteps = filterStepsForRole(loaded.steps);
+                setContent({ id: loaded.id, title: loaded.title, steps: finalSteps });
                 setTotalStepsCount(finalSteps.length);
                 return;
             }
@@ -934,7 +870,7 @@ function PresentationPageContent() {
                 const offlineCached = isTeacherUser ? getCachedTeacherSteps(topicId) : getCachedSteps(topicId);
                 if (offlineCached && offlineCached.length > 0) {
                     const finalSteps = filterStepsForRole(offlineCached);
-                    setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
+                    setContent({ id: topicId, title: topicName || 'Konu Sunumu', steps: finalSteps });
                     setTotalStepsCount(finalSteps.length);
                 }
             }

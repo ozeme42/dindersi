@@ -10,9 +10,7 @@ import { useParams } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
-import { getCurriculumForSelection } from '@/components/actions/get-curriculum-for-selection';
-import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { getYazilacaklarContent } from '@/app/student/yazilacaklar/actions';
 
 function YazilacaklarDisplayPage() {
     const params = useParams();
@@ -48,86 +46,16 @@ function YazilacaklarDisplayPage() {
         setIsLoading(true);
         setError(null);
         try {
-            // Hiyerarşik başlık bilgisini statik dosyadan çek (isStatic: true)
-            const { classGroups, error: fetchError } = await getCurriculumForSelection('yazilacaklar', true);
-            if (fetchError) throw new Error(fetchError);
-            
-            let foundTopic = null;
-            let foundCourseId = '';
-            let foundUnitId = '';
-            for (const group of classGroups) {
-                for (const course of group.courses) {
-                    for (const unit of course.units) {
-                        const topic = unit.topics.find((t: any) => t.id === topicId);
-                        if(topic) {
-                            foundTopic = topic;
-                            foundCourseId = course.id;
-                            foundUnitId = unit.id;
-                            break;
-                        }
-                    }
-                    if(foundTopic) break;
-                }
-                if(foundTopic) break;
+            const courseId = slug && slug.length >= 3 ? slug[0] : '';
+            const unitId = slug && slug.length >= 3 ? slug[1] : '';
+            const res = await getYazilacaklarContent(courseId, unitId, topicId);
+            const data = res.data;
+            if (data && ((data.notes?.length || 0) > 0 || (data.conceptDefinitions?.length || 0) > 0)) {
+                if (res.title) setTopicTitle(res.title);
+                setContent(data);
+            } else {
+                throw new Error(res.error || 'Bu konu için yazılacak notlar bulunamadı.');
             }
-            if (!foundCourseId && slug && slug.length >= 3) {
-                foundCourseId = slug[0];
-                foundUnitId = slug[1];
-            }
-
-            if (foundTopic) {
-                setTopicTitle((foundTopic as any).title);
-            }
-
-            // İçerik verisini Canlı Firestore + Statik zaman damgalı önceliğiyle çek
-            let data: YazilacaklarContent = { notes: [], conceptDefinitions: [] };
-            try {
-                const liveRes = await getLiveTopicYazilacaklarAction({
-                    courseId: foundCourseId || undefined,
-                    unitId: foundUnitId || undefined,
-                    topicId
-                });
-                if (liveRes.success && (liveRes.notes.length > 0 || liveRes.conceptDefinitions.length > 0)) {
-                    data = {
-                        notes: liveRes.notes,
-                        conceptDefinitions: liveRes.conceptDefinitions
-                    };
-                    if (!foundTopic && liveRes.title) {
-                        setTopicTitle(liveRes.title);
-                    }
-                }
-            } catch (e) {}
-
-            if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
-                try {
-                    const res = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
-                    if (res.ok) {
-                        data = await res.json();
-                    }
-                } catch (e) {}
-            }
-
-            if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
-                try {
-                    const aRes = await fetchCurriculumFresh(`/curriculum/activities/${topicId}.json`);
-                    if (aRes.ok) {
-                        const aData = await aRes.json();
-                        const defs = aData.filter((a: any) => a.type === 'definition' && a.content?.term && a.content?.definition)
-                                          .map((a: any) => ({ concept: a.content.term, definition: a.content.definition }));
-                        const notes = aData.filter((a: any) => a.type === 'sentence' && a.content?.text)
-                                           .map((a: any) => a.content.text);
-                        if (defs.length > 0 || notes.length > 0) {
-                            data = { conceptDefinitions: defs, notes };
-                        }
-                    }
-                } catch (aErr) {}
-            }
-
-            if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
-                 throw new Error('Bu konu için yazılacak notlar bulunamadı.');
-            }
-            
-            setContent(data);
         } catch (e: any) {
             setError(e.message || 'İçerik alınırken bir hata oluştu.');
         } finally {

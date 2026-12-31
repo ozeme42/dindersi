@@ -2,8 +2,18 @@
 'use server';
 
 import { getAdminDb } from "@/lib/firebase-admin";
-import { requireTeacher, sanitizePathSegment } from "@/lib/server-auth";
+import { FieldPath } from "firebase-admin/firestore";
+import { requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
 import type { LessonStep } from '@/lib/types';
+import fs from 'fs/promises';
+import path from 'path';
+import {
+    ensureContainerCurriculumFresh,
+    isStaticCurriculumSyncHealthy,
+    readCurriculumJsonCached,
+    readCurriculumManifestCached,
+    readCurriculumTextCached,
+} from "@/lib/live-curriculum-sync";
 
 export async function updateUnitContent(courseId: string, unitId: string, data: { title: string, htmlContent?: string, steps?: LessonStep[], sourceText?: string }): Promise<{ success: boolean, error?: string }> {
     try {
@@ -134,90 +144,92 @@ export async function getUnitSourceText(
             return { success: false, sourceText: '', topicCount: 0, isCombined: false, error: 'Ünite ID eksik.' };
         }
         const safeUnitId = sanitizePathSegment(unitId);
-
-        const fs = await import('fs/promises');
-        const path = await import('path');
+        await ensureContainerCurriculumFresh().catch(() => false);
+        const syncHealthy = isStaticCurriculumSyncHealthy();
         const adminDb = getAdminDb();
 
-        // 1. source-texts.json oku
         const sourceTextsPath = path.join(process.cwd(), 'public', 'curriculum', 'source-texts.json');
         let sourceData: { topics: Record<string, string>; units: Record<string, string> } = { topics: {}, units: {} };
         try {
-            const raw = await fs.readFile(sourceTextsPath, 'utf-8');
-            sourceData = JSON.parse(raw);
+            const rawTexts = await fs.readFile(sourceTextsPath, 'utf-8');
+            sourceData = JSON.parse(rawTexts);
         } catch {}
 
-        // 2. Firestore'dan üniteyi kontrol et
+        // 1. Statik-first: senkronizasyon sağlıklıyken doğrudan statik metni kullan (0 Firestore okuması)
         let firestoreUnitSourceText = '';
-        if (courseId && safeUnitId) {
+        if (!syncHealthy && courseId) {
             try {
-                const unitSnap = await adminDb.collection('courses').doc(courseId).collection('units').doc(safeUnitId).get();
-                if (unitSnap.exists) {
-                    firestoreUnitSourceText = (unitSnap.data() as any)?.sourceText || '';
+                const unitSnap = await adminDb
+                    .collection('courses').doc(courseId)
+                    .collection('units')
+                    .select('sourceText')
+                    .where(FieldPath.documentId(), '==', safeUnitId)
+                    .limit(1)
+                    .get();
+                if (unitSnap.docs[0]?.exists) {
+                    firestoreUnitSourceText = (unitSnap.docs[0].data() as any)?.sourceText || '';
                 }
             } catch (e) {
                 console.warn("Firestore unit read warning in getUnitSourceText:", e);
             }
         }
 
-        const directSourceText = (firestoreUnitSourceText || sourceData.units?.[safeUnitId] || '').trim();
+        const staticUnitSourceText = sourceData.units?.[safeUnitId] || '';
+        const directSourceText = (syncHealthy
+            ? (staticUnitSourceText || firestoreUnitSourceText)
+            : (firestoreUnitSourceText || staticUnitSourceText)).trim();
 
-        // Eğer kullanıcı özellikle "konulardan birleştir" demediyse ve doğrudan metin varsa onu kullan
         if (!forceCombineTopics && directSourceText) {
-            return {
-                success: true,
-                sourceText: directSourceText,
-                topicCount: 0,
-                isCombined: false
-            };
+            return { success: true, sourceText: directSourceText, topicCount: 0, isCombined: false };
         }
 
-        // 3. Manifest dosyasından ünitenin konularını bul
-        const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-        let manifest: any = { classGroups: [] };
-        try {
-            const manifestRaw = await fs.readFile(manifestPath, 'utf-8');
-            manifest = JSON.parse(manifestRaw);
-        } catch {}
-
+        // 2. Manifestten ünitenin konularını bul (statik-first)
+        const manifest = await readCurriculumManifestCached().catch(() => null);
         let unitTopics: Array<{ id: string; title: string; sourceText?: string }> = [];
-        for (const cg of manifest.classGroups || []) {
-            for (const c of cg.courses || []) {
-                if (!courseId || c.id === courseId) {
-                    for (const u of c.units || []) {
-                        if (u.id === safeUnitId) {
-                            unitTopics = u.topics || [];
-                            break;
+        const collectFromManifest = (m: any): boolean => {
+            for (const cg of m?.classGroups || []) {
+                for (const c of cg.courses || []) {
+                    if (!courseId || c.id === courseId) {
+                        for (const u of c.units || []) {
+                            if (u.id === safeUnitId) {
+                                unitTopics = u.topics || [];
+                                return unitTopics.length > 0;
+                            }
                         }
                     }
                 }
-                if (unitTopics.length > 0) break;
             }
-            if (unitTopics.length > 0) break;
-        }
-
-        if (unitTopics.length === 0) {
-            for (const cg of manifest.classGroups || []) {
+            return false;
+        };
+        let found = collectFromManifest(manifest);
+        if (!found && courseId) {
+            for (const cg of manifest?.classGroups || []) {
                 for (const c of cg.courses || []) {
                     for (const u of c.units || []) {
                         if (u.id === safeUnitId) {
                             unitTopics = u.topics || [];
+                            found = unitTopics.length > 0;
                             break;
                         }
                     }
-                    if (unitTopics.length > 0) break;
+                    if (found) break;
                 }
-                if (unitTopics.length > 0) break;
+                if (found) break;
             }
         }
 
-        if (unitTopics.length === 0 && courseId && safeUnitId) {
+        if (unitTopics.length === 0 && (!syncHealthy || !manifest) && courseId && safeUnitId) {
             try {
-                const snap = await adminDb.collection('courses').doc(courseId).collection('units').doc(safeUnitId).collection('topics').get();
+                const snap = await adminDb
+                    .collection('courses').doc(courseId)
+                    .collection('units').doc(safeUnitId)
+                    .collection('topics')
+                    .select('title', 'sourceText')
+                    .get();
                 unitTopics = snap.docs.map(d => ({
                     id: d.id,
                     title: (d.data() as any).title || '',
-                    sourceText: (d.data() as any).sourceText
+                    sourceText: (d.data() as any).sourceText,
                 }));
             } catch (e) {
                 console.warn("Firestore topics read warning in getUnitSourceText:", e);
@@ -226,24 +238,43 @@ export async function getUnitSourceText(
 
         const compositeParts: string[] = [];
         let foundTopicCount = 0;
+        const missingTopicIds: string[] = [];
 
         for (let idx = 0; idx < unitTopics.length; idx++) {
             const t = unitTopics[idx];
-            let tText = (sourceData.topics?.[t.id] || t.sourceText || '').trim();
-
-            if (!tText && courseId && safeUnitId) {
-                try {
-                    const tSnap = await adminDb.collection('courses').doc(courseId).collection('units').doc(safeUnitId).collection('topics').doc(t.id).get();
-                    if (tSnap.exists) {
-                        tText = ((tSnap.data() as any)?.sourceText || '').trim();
-                    }
-                } catch {}
-            }
-
+            const tText = (sourceData.topics?.[t.id] || t.sourceText || '').trim();
             if (tText) {
                 foundTopicCount++;
                 const titleStr = t.title || `Konu ${idx + 1}`;
                 compositeParts.push(`### ${titleStr}\n\n${tText}`);
+            } else {
+                missingTopicIds.push(t.id);
+            }
+        }
+
+        // Statik veri eksikse ve senkronizasyon sağlıksızsa eksik konuları Firestore'dan tamamla
+        if (missingTopicIds.length > 0 && !syncHealthy && courseId && safeUnitId) {
+            for (const topicId of missingTopicIds) {
+                try {
+                    const tSnap = await adminDb
+                        .collection('courses').doc(courseId)
+                        .collection('units').doc(safeUnitId)
+                        .collection('topics')
+                        .select('title', 'sourceText')
+                        .where(FieldPath.documentId(), '==', topicId)
+                        .limit(1)
+                        .get();
+                    if (tSnap.docs[0]?.exists) {
+                        const data = tSnap.docs[0].data() as any;
+                        const tText = String(data.sourceText || '').trim();
+                        if (tText) {
+                            foundTopicCount++;
+                            const t = unitTopics.find(x => x.id === topicId);
+                            const titleStr = t?.title || data.title || `Konu ${foundTopicCount}`;
+                            compositeParts.push(`### ${titleStr}\n\n${tText}`);
+                        }
+                    }
+                } catch {}
             }
         }
 
@@ -260,7 +291,7 @@ export async function getUnitSourceText(
                 success: true,
                 sourceText: combinedFromTopics,
                 topicCount: foundTopicCount,
-                isCombined: true
+                isCombined: true,
             };
         }
 
@@ -268,7 +299,7 @@ export async function getUnitSourceText(
             success: true,
             sourceText: directSourceText || '',
             topicCount: 0,
-            isCombined: false
+            isCombined: false,
         };
     } catch (e: any) {
         console.error("Error in getUnitSourceText:", e);
@@ -277,8 +308,124 @@ export async function getUnitSourceText(
             sourceText: '',
             topicCount: 0,
             isCombined: false,
-            error: e.message || 'Kaynak metin alınamadı.'
+            error: e.message || 'Kaynak metin alınamadı.',
         };
     }
+}
+
+export type UnitEditorContext = {
+    title: string;
+    courseName: string;
+    steps: LessonStep[];
+    sourceText: string;
+    htmlContent: string;
+};
+
+function findUnitPathInManifest(manifest: any, courseId: string, unitId: string) {
+    for (const g of manifest?.classGroups || []) {
+        for (const c of g.courses || []) {
+            if (courseId && c.id !== courseId) continue;
+            for (const u of c.units || []) {
+                if (u.id !== unitId) continue;
+                return {
+                    courseName: String(c.title || ''),
+                    unitTitle: String(u.title || ''),
+                    found: true,
+                };
+            }
+        }
+    }
+    return null;
+}
+
+/**
+ * İçerik düzenleme (ünite) sayfası bağlamını statik-first döner.
+ * Statik senkronizasyon sağlıklıyken 0 Firestore okuması yapar.
+ */
+export async function getUnitEditorContextAction(params: {
+    courseId: string;
+    unitId: string;
+}): Promise<{ success: boolean; context?: UnitEditorContext; error?: string }> {
+    const { courseId, unitId } = params;
+    if (!courseId || !unitId) return { success: false, error: 'Geçersiz ders veya ünite yolu.' };
+
+    await ensureContainerCurriculumFresh().catch(() => false);
+    const syncHealthy = isStaticCurriculumSyncHealthy();
+
+    let title = '';
+    let courseName = '';
+    let steps: LessonStep[] = [];
+    let sourceText = '';
+    let htmlContent = '';
+    let staticFound = false;
+
+    try {
+        const [manifest, flow, sourceTexts, html] = await Promise.all([
+            readCurriculumManifestCached(),
+            readCurriculumJsonCached<any[]>(`flows/${unitId}.json`),
+            readCurriculumJsonCached<{ units?: Record<string, string> }>('source-texts.json'),
+            readCurriculumTextCached(`ozetler/${unitId}.html`),
+        ]);
+
+        const manifestPath = findUnitPathInManifest(manifest, courseId, unitId);
+        if (manifestPath) {
+            courseName = manifestPath.courseName;
+            title = manifestPath.unitTitle;
+            staticFound = true;
+        }
+        if (Array.isArray(flow)) {
+            steps = flow as LessonStep[];
+            if (flow.length > 0) staticFound = true;
+        }
+        sourceText = sourceTexts?.units?.[unitId] || '';
+        if (sourceText) staticFound = true;
+        htmlContent = html || '';
+        if (htmlContent) staticFound = true;
+    } catch (error) {
+        console.warn('getUnitEditorContextAction static read warning:', error);
+    }
+
+    if (staticFound && syncHealthy) {
+        return { success: true, context: { title, courseName, steps, sourceText, htmlContent } };
+    }
+
+    try {
+        const adminDb = getAdminDb();
+        const unitSnap = await adminDb
+            .collection('courses').doc(courseId)
+            .collection('units')
+            .select('title', 'steps', 'sourceText', 'htmlContent')
+            .where(FieldPath.documentId(), '==', unitId)
+            .limit(1)
+            .get();
+        const unitData: any = unitSnap.docs[0]?.exists
+            ? serializeFirestoreData(unitSnap.docs[0].data() as any)
+            : null;
+
+        try {
+            const courseSnap = await adminDb
+                .collection('courses')
+                .select('title')
+                .where(FieldPath.documentId(), '==', courseId)
+                .limit(1)
+                .get();
+            if (courseSnap.docs[0]?.exists) courseName = courseName || String((courseSnap.docs[0].data() as any)?.title || '');
+        } catch {}
+
+        if (unitData) {
+            title = title || String(unitData.title || '');
+            if (steps.length === 0 && Array.isArray(unitData.steps)) steps = unitData.steps;
+            if (!sourceText && unitData.sourceText) sourceText = String(unitData.sourceText);
+            if (!htmlContent && unitData.htmlContent) htmlContent = String(unitData.htmlContent);
+            return { success: true, context: { title, courseName, steps, sourceText, htmlContent } };
+        }
+    } catch (error) {
+        console.warn('getUnitEditorContextAction Firestore fallback warning:', error);
+    }
+
+    if (staticFound) {
+        return { success: true, context: { title, courseName, steps, sourceText, htmlContent } };
+    }
+    return { success: false, error: 'Ünite bulunamadı.' };
 }
 

@@ -2,17 +2,6 @@
 
 import { unstable_noStore as noStore } from 'next/cache';
 import type { ActivityItem, Question } from '@/lib/types';
-import { db } from "@/lib/firebase";
-import { 
-  collection, 
-  query, 
-  where, 
-  getCountFromServer, 
-  writeBatch, 
-  doc, 
-  serverTimestamp, 
-  increment,
-} from 'firebase/firestore';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
 import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';

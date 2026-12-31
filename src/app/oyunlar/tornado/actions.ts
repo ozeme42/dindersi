@@ -1,19 +1,6 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { 
-  doc, 
-  updateDoc, 
-  increment, 
-  collection, 
-  addDoc, 
-  serverTimestamp, 
-  writeBatch,
-  query,
-  where,
-  getCountFromServer,
-} from 'firebase/firestore';
 import { getQuestionsFromBank } from "@/lib/quiz-actions";
 import { isDefinitionValidAndClean } from '@/lib/quiz-validation';
 import type { Question } from '@/lib/types';

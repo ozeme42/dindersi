@@ -463,7 +463,7 @@ export function ConceptCardItem({
                         <span className={cn("bullet-num w-7 h-7 text-xs font-bold shrink-0", sketchnoteTheme?.numBg || 'bg-[#ca8a04]')}>
                             #{currentNum}
                         </span>
-                        {onSpeak && (
+                        {isTeacher && onSpeak && (
                             <button
                                 type="button"
                                 onClick={(e) => { e.stopPropagation(); onSpeak(); }}
@@ -573,7 +573,7 @@ export function ConceptCardItem({
                     <span className={cn("px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-xs font-black backdrop-blur-md", theme.numBadge)}>
                         #{currentNum}
                     </span>
-                    {onSpeak && (
+                    {isTeacher && onSpeak && (
                         <button
                             type="button"
                             onClick={(e) => { e.stopPropagation(); onSpeak(); }}
@@ -735,6 +735,7 @@ export function ConceptExplanationPlayer({
     }, []);
 
     const handleSpeakConcept = useCallback((conceptItem: { concept: string; definition?: string }, idx: number) => {
+        if (!isTeacher) return;
         if (typeof window === 'undefined') return;
 
         if (speakingIndex === idx) {
@@ -765,7 +766,7 @@ export function ConceptExplanationPlayer({
                 setSpeakingIndex(null);
             },
         });
-    }, [speakingIndex, stopSpeech]);
+    }, [isTeacher, speakingIndex, stopSpeech]);
 
     const speakConceptRef = useRef(handleSpeakConcept);
     useEffect(() => {
@@ -1100,21 +1101,23 @@ export function ConceptExplanationPlayer({
                             </div>
 
                             <div className="flex items-center gap-2">
-                                <button
-                                    type="button"
-                                    onClick={() => handleSpeakConcept(focusedEntry.item, focusedEntry.origIdx)}
-                                    className={cn(
-                                        "w-11 h-11 rounded-2xl flex items-center justify-center transition-all cursor-pointer border",
-                                        speakingIndex === focusedEntry.origIdx
-                                            ? "bg-emerald-500 text-white border-emerald-400 shadow-md"
-                                            : (isSketchnote || isLightTheme)
-                                                ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
-                                                : "bg-white/10 hover:bg-white/20 text-white border-white/20"
-                                    )}
-                                    title={speakingIndex === focusedEntry.origIdx ? "Durdur" : "Seslendir"}
-                                >
-                                    {speakingIndex === focusedEntry.origIdx ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
-                                </button>
+                                {isTeacher && (
+                                    <button
+                                        type="button"
+                                        onClick={() => handleSpeakConcept(focusedEntry.item, focusedEntry.origIdx)}
+                                        className={cn(
+                                            "w-11 h-11 rounded-2xl flex items-center justify-center transition-all cursor-pointer border",
+                                            speakingIndex === focusedEntry.origIdx
+                                                ? "bg-emerald-500 text-white border-emerald-400 shadow-md"
+                                                : (isSketchnote || isLightTheme)
+                                                    ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
+                                                    : "bg-white/10 hover:bg-white/20 text-white border-white/20"
+                                        )}
+                                        title={speakingIndex === focusedEntry.origIdx ? "Durdur" : "Seslendir"}
+                                    >
+                                        {speakingIndex === focusedEntry.origIdx ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
+                                    </button>
+                                )}
                                 <button
                                     type="button"
                                     onClick={() => {
@@ -1473,22 +1476,24 @@ export function ConceptExplanationPlayer({
                                                         >
                                                             <Maximize2 size={17} />
                                                         </button>
-                                                        <button
-                                                            type="button"
-                                                            onClick={(e) => {
-                                                                e.stopPropagation();
-                                                                handleSpeakConcept(item, origIdx);
-                                                            }}
-                                                            className={cn(
-                                                                "w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center transition-all cursor-pointer border",
-                                                                isSpeaking
-                                                                    ? "bg-amber-400 text-amber-950 border-amber-300 shadow-md ring-2 ring-amber-200"
-                                                                    : "bg-white/10 hover:bg-white/20 text-white/80 hover:text-white border-white/20"
-                                                            )}
-                                                            title={isSpeaking ? "Durdur" : "Seslendir"}
-                                                        >
-                                                            {isSpeaking ? <VolumeX size={18} /> : <Volume2 size={18} />}
-                                                        </button>
+                                                        {isTeacher && (
+                                                            <button
+                                                                type="button"
+                                                                onClick={(e) => {
+                                                                    e.stopPropagation();
+                                                                    handleSpeakConcept(item, origIdx);
+                                                                }}
+                                                                className={cn(
+                                                                    "w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center transition-all cursor-pointer border",
+                                                                    isSpeaking
+                                                                        ? "bg-amber-400 text-amber-950 border-amber-300 shadow-md ring-2 ring-amber-200"
+                                                                        : "bg-white/10 hover:bg-white/20 text-white/80 hover:text-white border-white/20"
+                                                                )}
+                                                                title={isSpeaking ? "Durdur" : "Seslendir"}
+                                                            >
+                                                                {isSpeaking ? <VolumeX size={18} /> : <Volume2 size={18} />}
+                                                            </button>
+                                                        )}
                                                     </div>
                                                 </div>
 
@@ -1626,8 +1631,8 @@ export function ConceptExplanationPlayer({
                                     isTeacher={isTeacher}
                                     totalConceptCards={isSingleCardMode ? 1 : totalConceptCards}
                                     scrollRef={isLatest ? scrollRef : null}
-                                    onSpeak={() => handleSpeakConcept(item, index)}
-                                    isSpeaking={speakingIndex === index}
+                                    onSpeak={isTeacher ? () => handleSpeakConcept(item, index) : undefined}
+                                    isSpeaking={isTeacher && speakingIndex === index}
                                     isSketchnote={isSketchnote}
                                     sketchnoteTheme={sketchnoteTheme}
                                     isGame3D={isGame3D}

@@ -2,8 +2,6 @@
 
 import { Suspense, useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { useSearchParams, useRouter, useParams } from 'next/navigation';
-import { db } from '@/lib/firebase';
-import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
 import type { LessonStep, Topic, AccordionStep, ActivityLinkStep, ActivityItem, Question, NotebookNoteStep, CategoryTableStep } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -20,6 +18,7 @@ import {
 import { useToast } from '@/hooks/use-toast';
 import { updateTopicContent } from './actions';
 import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
+import { getRegisteredAssetsAction } from '@/app/teacher/smartboard/registered-assets-actions';
 import { setCachedSteps } from '@/lib/lesson-cache';
 import { generateCustomPromptStep } from '@/ai/flows/generate-custom-prompt-step';
 import Link from 'next/link';
@@ -884,106 +883,27 @@ export function TopicEditor({
             console.warn("Canlı Stüdyo verisi okunamadı:", err);
         }
 
-        // 2. ÖNCELİK: Statik /curriculum/yazilacaklar/${topicId}.json (yalnızca canlı/birleşik veri boşsa)
-        if (notesList.length === 0 && definitionsList.length === 0) {
+        // 2. Sunucu taraflı statik-first fallback (0 Firestore okuması)
+        if (notesList.length === 0 || definitionsList.length === 0) {
             try {
-                const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json?v=${Date.now()}`);
-                if (res.ok) {
-                    const data = await res.json();
-                    if (Array.isArray(data?.notes) && data.notes.length > 0) {
-                        notesList = data.notes.filter(Boolean);
-                    }
-                    if (Array.isArray(data?.conceptDefinitions) && data.conceptDefinitions.length > 0) {
-                        definitionsList = data.conceptDefinitions
-                            .filter((item: any) => item && (item.concept || item.term) && (item.definition || item.meaning))
-                            .map((item: any) => ({
-                                concept: String(item.concept || item.term).trim(),
-                                definition: String(item.definition || item.meaning).trim()
-                            }));
-                    }
+                const assets = await getRegisteredAssetsAction({
+                    courseId: courseId || undefined,
+                    unitId: unitId || undefined,
+                    topicId,
+                });
+                if (definitionsList.length === 0 && assets.concepts.length > 0) {
+                    definitionsList = assets.concepts
+                        .filter((c) => c.concept && c.definition)
+                        .map((c) => ({ concept: String(c.concept).trim(), definition: String(c.definition).trim() }));
+                }
+                if (notesList.length === 0 && assets.sentences.length > 0) {
+                    notesList = assets.sentences
+                        .map((s) => String(s.correctSentence || '').trim())
+                        .filter(Boolean)
+                        .map((s, idx) => (/^\d+[\.\)]\s*/.test(s) ? s : `${idx + 1}. ${s}`));
                 }
             } catch (err) {
-                console.warn("Statik yazilacaklar dosyası okunamadı:", err);
-            }
-        }
-
-        // 2. ÖNCELİK: Firestore writingContent (courses/.../topics/${topicId})
-        if ((notesList.length === 0 || definitionsList.length === 0) && courseId && unitId) {
-            try {
-                const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const topicSnap = await getDoc(topicRef);
-                if (topicSnap.exists()) {
-                    const tData = topicSnap.data() as Topic;
-                    if (notesList.length === 0 && tData.writingContent?.notes && tData.writingContent.notes.length > 0) {
-                        notesList = tData.writingContent.notes.filter(Boolean);
-                    }
-                    if (definitionsList.length === 0 && tData.writingContent?.conceptDefinitions && tData.writingContent.conceptDefinitions.length > 0) {
-                        definitionsList = tData.writingContent.conceptDefinitions.filter(item => item.concept && item.definition);
-                    }
-                }
-            } catch (e) {
-                console.warn("Firestore writingContent çekilirken hata:", e);
-            }
-        }
-
-        // 3. ÖNCELİK: Statik /curriculum/activities veya activityItems dosyaları
-        if (notesList.length === 0 || definitionsList.length === 0) {
-            const staticUrls = [
-                `/curriculum/activities/${topicId}.json?v=${Date.now()}`,
-                `/curriculum/activityItems/${topicId}.json?v=${Date.now()}`,
-                `/curriculum/activity-items/${topicId}.json?v=${Date.now()}`
-            ];
-            for (const url of staticUrls) {
-                try {
-                    const aRes = await fetch(url);
-                    if (aRes.ok) {
-                        const aData = await aRes.json();
-                        if (Array.isArray(aData)) {
-                            const loadedDefs: { concept: string; definition: string; }[] = [];
-                            const loadedSentences: string[] = [];
-                            aData.forEach((item: any) => {
-                                if (item.type === 'definition') {
-                                    const concept = item.content?.term || item.concept || item.term || item.title;
-                                    const definition = item.content?.definition || item.definition;
-                                    if (concept && definition) {
-                                        loadedDefs.push({ concept: String(concept).trim(), definition: String(definition).trim() });
-                                    }
-                                } else if (item.type === 'sentence') {
-                                    const s = item.content?.text || item.text;
-                                    if (s) loadedSentences.push(String(s).trim());
-                                }
-                            });
-                            if (definitionsList.length === 0 && loadedDefs.length > 0) {
-                                definitionsList = loadedDefs;
-                            }
-                            if (notesList.length === 0 && loadedSentences.length > 0) {
-                                notesList = loadedSentences.map((s, idx) => `${idx + 1}. ${s}`);
-                            }
-                        }
-                    }
-                } catch (e) {}
-                if (notesList.length > 0 && definitionsList.length > 0) break;
-            }
-        }
-
-        // 4. ÖNCELİK: Firestore activityItems koleksiyonu
-        if (definitionsList.length === 0) {
-            try {
-                const q = query(
-                    collection(db, "activityItems"),
-                    where("topicId", "==", topicId),
-                    where("type", "==", "definition")
-                );
-                const querySnapshot = await getDocs(q);
-                definitionsList = querySnapshot.docs.map(doc => {
-                    const item = doc.data() as ActivityItem;
-                    return {
-                        concept: item.content?.term || (item as any)?.title || '',
-                        definition: item.content?.definition || ''
-                    };
-                }).filter(item => item.concept && item.definition);
-            } catch (e) {
-                console.warn("Firestore activityItems çekilirken hata:", e);
+                console.warn("Kayıtlı konu verileri alınamadı:", err);
             }
         }
 

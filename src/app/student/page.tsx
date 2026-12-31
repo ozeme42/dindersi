@@ -30,22 +30,7 @@ import {
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/auth-context';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
-import { db } from '@/lib/firebase';
-import {
-    collection,
-    getDocs,
-    query,
-    where,
-    Timestamp,
-    onSnapshot,
-    doc,
-    getDoc,
-    getCountFromServer,
-    limit,
-} from 'firebase/firestore';
-import type { UserProfile } from '@/lib/types';
-import { getStudentExams } from '@/app/student/deneme/actions';
+import { getDailyTopAction, getStudentDashboardAction, type DailyTopStudent } from '@/app/student/dashboard-actions';
 import { forceStreakCheck } from '@/app/student/actions';
 import { getMasterySummaryAction } from '@/app/student/ustalik/actions';
 import { formatMasteryDueLabel } from '@/lib/mastery';
@@ -71,12 +56,12 @@ const MASTERY_LADDER_PREVIEW: {
 
 // ===================== GÜNLÜK LİDERLİK =====================
 function HardestWorkersToday() {
-    const [dailyTop, setDailyTop] = useState<UserProfile[]>([]);
+    const [dailyTop, setDailyTop] = useState<DailyTopStudent[]>([]);
     const [isLoading, setIsLoading] = useState(true);
 
     useEffect(() => {
         const fetchDailyTop = async () => {
-            const cacheKey = 'hardest_workers_today_cache';
+            const cacheKey = 'hardest_workers_today_cache_v2';
             try {
                 const cached = sessionStorage.getItem(cacheKey);
                 if (cached) {
@@ -95,52 +80,8 @@ function HardestWorkersToday() {
 
             setIsLoading(true);
             try {
-                const now = new Date();
-                const startOfDay = new Date(
-                    now.getFullYear(),
-                    now.getMonth(),
-                    now.getDate(),
-                    0,
-                    0,
-                    0
-                );
-                const endOfDay = new Date(
-                    now.getFullYear(),
-                    now.getMonth(),
-                    now.getDate(),
-                    23,
-                    59,
-                    59
-                );
-                const q = query(
-                    collection(db, 'scoreEvents'),
-                    where('timestamp', '>=', Timestamp.fromDate(startOfDay)),
-                    where('timestamp', '<=', Timestamp.fromDate(endOfDay)),
-                    limit(60)
-                );
-                const snapshot = await getDocs(q);
-                const userScores: Record<string, number> = {};
-                snapshot.docs.forEach((d) => {
-                    const data = d.data();
-                    const uid = data.userId;
-                    const points = Number(data.points) || 0;
-                    if (uid) userScores[uid] = (userScores[uid] || 0) + points;
-                });
-                const sortedEntries = Object.entries(userScores)
-                    .sort(([, a], [, b]) => b - a)
-                    .slice(0, 3);
-                const topUsers: UserProfile[] = [];
-                for (const [uid, calculatedDailyScore] of sortedEntries) {
-                    if (calculatedDailyScore <= 0) continue;
-                    const userDoc = await getDoc(doc(db, 'users', uid));
-                    if (userDoc.exists()) {
-                        topUsers.push({
-                            ...(userDoc.data() as UserProfile),
-                            uid,
-                            score: calculatedDailyScore,
-                        });
-                    }
-                }
+                const result = await getDailyTopAction();
+                const topUsers = result.success && result.data ? result.data : [];
                 setDailyTop(topUsers);
                 try {
                     sessionStorage.setItem(
@@ -262,7 +203,8 @@ function PageContent() {
     const { user, loading, logout } = useAuth();
     const router = useRouter();
     const [isLoading, setIsLoading] = useState(true);
-    const [liveScore, setLiveScore] = useState(0);
+    const liveScore = Number((user as any)?.score) || 0;
+    const localStreak = Number((user as any)?.currentStreak) || 0;
     const [stats, setStats] = useState({
         totalCourses: 0,
         generalRank: 0,
@@ -275,7 +217,6 @@ function PageContent() {
         solved: 0,
     });
     const [canSpinWheel, setCanSpinWheel] = useState(false);
-    const [localStreak, setLocalStreak] = useState(0);
     const [masterySummary, setMasterySummary] = useState<{
         trackedConcepts: number;
         masteredConcepts: number;
@@ -297,17 +238,6 @@ function PageContent() {
     };
 
     useEffect(() => {
-        if (loading || !user?.uid) return;
-        const unsub = onSnapshot(doc(db, 'users', user.uid), (s) => {
-            if (s.exists()) {
-                setLiveScore(s.data().score || 0);
-                setLocalStreak(s.data().currentStreak || 0);
-            }
-        });
-        return () => unsub();
-    }, [user, loading]);
-
-    useEffect(() => {
         const check = async () => {
             if (loading || !user?.uid) return;
             try {
@@ -316,7 +246,7 @@ function PageContent() {
             } catch (e) {}
         };
         check();
-    }, [user, loading]);
+    }, [user?.uid, loading]);
 
     useEffect(() => {
         if (loading || !user?.uid) return;
@@ -348,7 +278,7 @@ function PageContent() {
                 return;
             }
 
-            const cacheKey = `student_dashboard_stats_${user.uid}`;
+            const cacheKey = `student_dashboard_stats_v2_${user.uid}`;
             try {
                 const cached = sessionStorage.getItem(cacheKey);
                 if (cached) {
@@ -369,136 +299,30 @@ function PageContent() {
 
             setIsLoading(true);
             try {
-                const now = new Date();
-                const startOfDay = new Date(
-                    now.getFullYear(),
-                    now.getMonth(),
-                    now.getDate()
-                );
-                const endOfDay = new Date(
-                    now.getFullYear(),
-                    now.getMonth(),
-                    now.getDate(),
-                    23,
-                    59,
-                    59
-                );
+                const dashboardResult = await getStudentDashboardAction(user.uid);
 
-                // Sıralama sayımları ve müfredat manifestosu ana sorgularla paralel çalışır.
-                const classRanksPromise: Promise<{ classRank: number; branchRank: number }> = (async () => {
-                    if (!user.class) return { classRank: 1, branchRank: 1 };
-                    const userGrade =
-                        user.class.match(/\d+/)?.[0] || user.class.split(' - ')[0];
+                if (dashboardResult.success && dashboardResult.stats && dashboardResult.examStats) {
+                    const newStats = {
+                        totalCourses: dashboardResult.stats.totalCourses,
+                        generalRank: dashboardResult.stats.generalRank,
+                        classRank: dashboardResult.stats.classRank,
+                        branchRank: dashboardResult.stats.branchRank,
+                        todayScore: dashboardResult.stats.todayScore,
+                    };
+                    const newExamStats = dashboardResult.examStats;
+                    setStats(newStats);
+                    setExamStats(newExamStats);
                     try {
-                        const [higherInGrade, higherInBranch] = await Promise.all([
-                            getCountFromServer(
-                                query(
-                                    collection(db, 'users'),
-                                    where('role', '==', 'student'),
-                                    where('class', '>=', userGrade),
-                                    where('class', '<=', userGrade + '\uf8ff'),
-                                    where('score', '>', user.score || 0)
-                                )
-                            ),
-                            getCountFromServer(
-                                query(
-                                    collection(db, 'users'),
-                                    where('role', '==', 'student'),
-                                    where('class', '==', user.class),
-                                    where('score', '>', user.score || 0)
-                                )
-                            ),
-                        ]);
-                        return {
-                            classRank: (higherInGrade.data().count || 0) + 1,
-                            branchRank: (higherInBranch.data().count || 0) + 1,
-                        };
-                    } catch (rErr) {
-                        console.warn('Rank count error:', rErr);
-                        return { classRank: 1, branchRank: 1 };
-                    }
-                })();
-
-                const totalCoursesPromise: Promise<number> = (async () => {
-                    try {
-                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-                        if (mRes.ok) {
-                            const mData = await mRes.json();
-                            const studentGrade = user.class?.match(/\d+/)?.[0];
-                            const group = mData.classGroups?.find(
-                                (g: any) => g.name === studentGrade
-                            );
-                            return group?.courses?.length || 1;
-                        }
-                    } catch (mErr) {}
-                    return 1;
-                })();
-
-                const [
-                    examsSnapshot,
-                    todayScoreSnapshot,
-                    higherScoreUsers,
-                    classRanks,
-                    totalCoursesCount,
-                ] = await Promise.all([
-                    getStudentExams(user.uid),
-                    getDocs(
-                        query(
-                            collection(db, 'scoreEvents'),
-                            where('userId', '==', user.uid),
-                            where('timestamp', '>=', Timestamp.fromDate(startOfDay)),
-                            where('timestamp', '<=', Timestamp.fromDate(endOfDay)),
-                            limit(50)
-                        )
-                    ),
-                    getCountFromServer(
-                        query(
-                            collection(db, 'users'),
-                            where('role', '==', 'student'),
-                            where('score', '>', user.score || 0)
-                        )
-                    ),
-                    classRanksPromise,
-                    totalCoursesPromise,
-                ]);
-
-                let pendingExams = 0;
-                let solvedExams = 0;
-                if (examsSnapshot.success && examsSnapshot.data) {
-                    pendingExams = examsSnapshot.data.filter(
-                        (a: any) => !a.solvedEvent
-                    ).length;
-                    solvedExams = examsSnapshot.data.length - pendingExams;
-                    setExamStats({ pending: pendingExams, solved: solvedExams });
+                        sessionStorage.setItem(
+                            cacheKey,
+                            JSON.stringify({
+                                stats: newStats,
+                                examStats: newExamStats,
+                                timestamp: Date.now(),
+                            })
+                        );
+                    } catch (e) {}
                 }
-
-                const todayTotal = todayScoreSnapshot.docs.reduce(
-                    (s, d) => s + (d.data().points || 0),
-                    0
-                );
-                const generalRank = (higherScoreUsers.data().count || 0) + 1;
-                const { classRank, branchRank } = classRanks;
-
-                const newStats = {
-                    totalCourses: totalCoursesCount,
-                    generalRank,
-                    classRank,
-                    branchRank,
-                    todayScore: todayTotal,
-                };
-                const newExamStats = { pending: pendingExams, solved: solvedExams };
-
-                setStats(newStats);
-                try {
-                    sessionStorage.setItem(
-                        cacheKey,
-                        JSON.stringify({
-                            stats: newStats,
-                            examStats: newExamStats,
-                            timestamp: Date.now(),
-                        })
-                    );
-                } catch (e) {}
             } catch (e) {
                 console.error(e);
             } finally {
@@ -506,7 +330,7 @@ function PageContent() {
             }
         }
         fetchData();
-    }, [user, loading, router]);
+    }, [user?.uid, user?.class, loading, router]);
 
     if (loading || isLoading) {
         return (

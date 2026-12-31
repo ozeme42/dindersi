@@ -24,6 +24,7 @@ import { getCurriculumForSelection, EnrichedCourse } from '@/components/actions/
 import { getUserGamePlayCounts } from '@/app/student/actions';
 import { getCourseDisplayInfo, sortCoursesByPriority } from '@/lib/course-order';
 import { isStudentGameUser } from '@/lib/game-role';
+import { getCachedData, setCachedData } from '@/lib/lesson-cache';
 
 const UNIT_THEMES = [
     {
@@ -145,7 +146,17 @@ export function StudentOyunKurulum({
                     targetClassStr = gradeMatch ? gradeMatch[0] : user.class.split(' - ')[0].trim();
                 }
 
-                const { classGroups: fetchedGroups, error } = await getCurriculumForSelection('games', isStatic);
+                const curriculumCacheKey = `curriculum_selection_v1_games_${String(isStatic)}_guest`;
+                let fetchedGroups = getCachedData<{ name: string; courses: EnrichedCourse[] }[]>(curriculumCacheKey);
+                let error: string | undefined;
+                if (!fetchedGroups) {
+                    const response = await getCurriculumForSelection('games', isStatic);
+                    fetchedGroups = response.classGroups;
+                    error = response.error;
+                    if (!error && fetchedGroups) {
+                        setCachedData(curriculumCacheKey, fetchedGroups, 2 * 60 * 1000);
+                    }
+                }
                 if (!error && fetchedGroups && fetchedGroups.length > 0) {
                     const sortedGroups = [...fetchedGroups].sort((a, b) =>
                         String(a.name).localeCompare(String(b.name), 'tr', { numeric: true })
@@ -179,7 +190,7 @@ export function StudentOyunKurulum({
         };
 
         fetchData();
-    }, [user, loading, isStudent, studentClassId, isStatic, title, finalGamePath]);
+    }, [user?.uid, user?.class, loading, isStudent, studentClassId, isStatic, title, finalGamePath]);
 
     const activeCourseData = useMemo(() => {
         return courses.find((c) => c.id === activeCourseId) || courses[0];

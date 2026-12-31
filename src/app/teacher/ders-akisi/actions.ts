@@ -1,7 +1,7 @@
 'use server';
 
 import type { Topic, Unit, Course, SchoolClass } from "@/lib/types";
-import { ensureContainerCurriculumFresh } from "@/lib/live-curriculum-sync";
+import { ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy } from "@/lib/live-curriculum-sync";
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -77,7 +77,11 @@ async function collectLiveFlowIds(): Promise<Set<string>> {
         // Directory may not exist in all environments
     }
 
-    // 2. Live Firestore steps check (catches newly saved flows before manifest sync)
+    // 2. Live Firestore steps check yalnızca statik senkronizasyon sağlıksızsa yapılır.
+    // Yazılabilir sunucuda dosyalar + manifest zaten günceldir (tam koleksiyon taraması yapılmaz).
+    if (isStaticCurriculumSyncHealthy()) {
+        return flowIds;
+    }
     try {
         const { getAdminDb } = await import('@/lib/firebase-admin');
         const adminDb = getAdminDb();

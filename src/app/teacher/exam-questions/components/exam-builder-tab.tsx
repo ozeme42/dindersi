@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import type { Assignment, Question, SchoolClass, UserProfile } from '@/lib/types';
 import type { CenterCourse, SkillPoolStats } from '../types';
 import { createExam, getExamPoolQuestions, updateExam } from '@/app/teacher/exams/actions';
+import { invalidateCachedAction } from '@/hooks/use-cached-action';
 import { getSkillQuestionsByIds } from '../actions';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
@@ -491,6 +492,8 @@ export function ExamBuilderTab({
                 : await createExam(payload);
 
             if (result.success) {
+                invalidateCachedAction('teacher-exam-overview');
+                if (editingExam?.id) invalidateCachedAction(`teacher-exam-detail:${editingExam.id}`);
                 toast({
                     title: 'Başarılı',
                     description: isEditMode ? 'Deneme sınavı güncellendi.' : 'Deneme sınavı oluşturuldu ve öğrencilere atandı.',

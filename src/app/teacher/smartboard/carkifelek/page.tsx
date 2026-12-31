@@ -10,10 +10,12 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { cn, deduplicateStudents, deduplicateByWheelName } from '@/lib/utils';
 import Link from 'next/link';
-import { db } from '@/lib/firebase';
-import { collection, getDocs, query, where, orderBy } from 'firebase/firestore';
 import type { SchoolClass, UserProfile } from '@/lib/types';
-import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import {
+    getGameSetupClassesAction,
+    getGameSetupGuestStudentsAction,
+} from '@/app/teacher/smartboard/setup-actions';
 import { Label } from '@/components/ui/label';
 import { UserAvatar } from '@/components/user-avatar';
 import { playSound } from '@/lib/audio-service';
@@ -105,41 +107,15 @@ export default function WheelOfFortunePage() {
         const fetchInitialData = async () => {
             setIsLoadingData(true);
             try {
-                let fetchedClasses: SchoolClass[] = [];
-                // 1. Sınıfları önce yerel dosyadan oku
-                try {
-                    const cRes = await fetchCurriculumFresh('/curriculum/classes.json');
-                    if (cRes.ok) fetchedClasses = await cRes.json();
-                } catch {}
-                if (!fetchedClasses || fetchedClasses.length === 0) {
-                    try {
-                        const classesSnap = await getDocs(query(collection(db, "classes"), orderBy("name")));
-                        fetchedClasses = classesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass));
-                    } catch (e) {
-                        console.warn("Classes could not be loaded:", e);
-                    }
-                }
-                setAllClasses(fetchedClasses);
+                // Tek sunucu çağrıları: sınıflar classes.json'dan, sanal öğrenciler guest-students.json'dan
+                // okunur (0 istemci Firestore okuması, 0 istemci manifest indirmesi).
+                const [fetchedClasses, loadedGuestsRaw] = await Promise.all([
+                    getGameSetupClassesAction(),
+                    getGameSetupGuestStudentsAction(),
+                ]);
+                setAllClasses(fetchedClasses as SchoolClass[]);
 
-                let loadedGuests: UserProfile[] = [];
-                // 2. Sanal öğrencileri önce yerel JSON dosyasından oku (0ms, 0 Firestore reads)
-                try {
-                    const gRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
-                    if (gRes.ok) loadedGuests = await gRes.json();
-                } catch (fErr) {
-                    console.warn("Yerel sanal öğrenciler dosyası okunamadı, Firestore'a geçiliyor:", fErr);
-                }
-
-                if (!loadedGuests || loadedGuests.length === 0) {
-                    try {
-                        const guestsQuery = query(collection(db, "users"), where("role", "==", "guest"));
-                        const guestsSnap = await getDocs(guestsQuery);
-                        loadedGuests = guestsSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
-                    } catch (e) {
-                        console.warn("Could not query guest users:", e);
-                    }
-                }
-
+                let loadedGuests: UserProfile[] = (loadedGuestsRaw as UserProfile[]) || [];
                 if (loadedGuests.length === 0) {
                     loadedGuests = [...DEMO_SANAL_OGRENCILER];
                 }

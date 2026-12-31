@@ -24,9 +24,11 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { doc, getDoc, collection, query, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
 import { getCachedData, setCachedData } from '@/lib/lesson-cache';
+import {
+    getLessonNotesFallbackAction,
+    getLessonNotesPageContextAction,
+} from '@/app/student/ders-notlari/actions';
 import { getAllDefinitionsForTopic, getAllNotesForTopic } from '@/lib/topic-notes-loader';
 import { ConceptExplanationPlayer } from '@/components/lesson-content-viewer';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
@@ -196,43 +198,23 @@ function DersNotlariDisplayPage() {
             let builtNavUnits: NavUnit[] = [];
 
             try {
-                const manifestRes = await fetchCurriculumFresh('/curriculum/manifest.json');
+                const ctx = await getLessonNotesPageContextAction({ courseId, unitId, topicId });
                 if (!isCurrent()) return;
-                if (manifestRes.ok) {
-                    const manifest = await manifestRes.json();
-                    if (!isCurrent()) return;
-                    for (const g of manifest.classGroups || []) {
-                        for (const c of g.courses || []) {
-                            if (c.id === courseId) {
-                                courseData = c;
-                                const sortedUnits = sortByTitle<any>(c.units || []);
-                                builtNavUnits = sortedUnits.map((un: any) => ({
-                                    id: un.id,
-                                    title: un.title || 'Ünite',
-                                    hasUnitOzet: Boolean(un.hasUnitOzet),
-                                    topics: sortByTitle<any>(un.topics || []).map((top: any) => ({
-                                        id: top.id,
-                                        title: top.title || 'Konu',
-                                        unitId: un.id,
-                                        unitTitle: un.title || 'Ünite',
-                                        hasOzetContent: Boolean(top.hasOzetContent),
-                                        hasYazilacaklarContent: Boolean(top.hasYazilacaklarContent),
-                                        hasFlowContent: Boolean(top.hasFlowContent),
-                                    })),
-                                }));
-                                const u = (c.units || []).find((un: any) => un.id === unitId);
-                                if (u) {
-                                    unitData = u;
-                                    sortedTopics = sortByTitle<any>(u.topics || []);
-                                    const t = (u.topics || []).find((top: any) => top.id === topicId);
-                                    if (t) {
-                                        topicTitle = t.title || '';
-                                        topicData = t;
-                                        topicFlowFlag = Boolean(t.hasFlowContent);
-                                    }
-                                }
-                            }
-                        }
+                if (ctx.found) {
+                    courseData = { id: courseId, title: ctx.courseTitle };
+                    builtNavUnits = ctx.navUnits as NavUnit[];
+                    if (ctx.unitTitle) {
+                        unitData = {
+                            id: unitId,
+                            title: ctx.unitTitle,
+                            htmlContent: ctx.unitHtmlContent || undefined,
+                        };
+                    }
+                    sortedTopics = ctx.sortedTopics;
+                    if (ctx.topicTitle) {
+                        topicTitle = ctx.topicTitle;
+                        topicData = { id: topicId, title: ctx.topicTitle, hasFlowContent: ctx.topicHasFlow };
+                        topicFlowFlag = ctx.topicHasFlow;
                     }
                 }
             } catch (e) {}
@@ -241,10 +223,15 @@ function DersNotlariDisplayPage() {
 
             if (!courseData && courseId) {
                 try {
-                    const courseSnap = await getDoc(doc(db, 'courses', courseId));
+                    const fallback = await getLessonNotesFallbackAction({
+                        courseId,
+                        unitId,
+                        topicId,
+                        needCourse: true,
+                    });
                     if (!isCurrent()) return;
-                    if (courseSnap.exists()) {
-                        courseData = { id: courseSnap.id, ...courseSnap.data() };
+                    if (fallback.courseTitle) {
+                        courseData = { id: courseId, title: fallback.courseTitle };
                     }
                 } catch (e) {}
             }
@@ -255,22 +242,40 @@ function DersNotlariDisplayPage() {
             if (topicData) setTopicHasFlow(topicFlowFlag);
             setNavUnits(builtNavUnits);
 
+            // Taze önbellekteki konu içeriği zaten ekranda; canlı Firestore/statik
+            // yenilemesi yapmadan navigasyon bilgisiyle devam et (0 ek okuma).
+            if (cached && topicId !== 'unit-summary') {
+                if (!topicTitle && cached.title) setTopicTitle(cached.title);
+                return;
+            }
+
             if (topicId === 'unit-summary') {
                 if (cached) return;
 
                 if (sortedTopics.length === 0) {
                     try {
-                        const unitRef = doc(db, 'courses', courseId, 'units', unitId);
-                        const unitSnap = await getDoc(unitRef);
+                        const fallback = await getLessonNotesFallbackAction({
+                            courseId,
+                            unitId,
+                            topicId,
+                            needUnit: true,
+                            needUnitTopics: true,
+                            needUnitHtml: true,
+                        });
                         if (!isCurrent()) return;
-                        if (unitSnap.exists()) {
-                            unitData = { id: unitSnap.id, ...unitSnap.data() } as any;
-                            if (unitData?.title) setUnitTitle(unitData.title);
-                            const topicsSnap = await getDocs(query(collection(db, 'courses', courseId, 'units', unitId, 'topics')));
-                            if (!isCurrent()) return;
-                            sortedTopics = topicsSnap.docs
-                                .map(d => ({ id: d.id, ...d.data() as any }))
-                                .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
+                        if (fallback.unitTitle) {
+                            unitData = {
+                                ...(unitData || {}),
+                                id: unitId,
+                                title: fallback.unitTitle,
+                                htmlContent: fallback.unitHtmlContent || (unitData as any)?.htmlContent || '',
+                            };
+                            setUnitTitle(fallback.unitTitle);
+                        } else if (fallback.unitHtmlContent && unitData) {
+                            unitData = { ...unitData, htmlContent: fallback.unitHtmlContent };
+                        }
+                        if (fallback.topics?.length) {
+                            sortedTopics = sortByTitle<any>(fallback.topics);
                         }
                     } catch (e) {}
                 }
@@ -278,21 +283,25 @@ function DersNotlariDisplayPage() {
                 let allDefinitions: { concept: string; definition: string }[] = [];
                 let allNotes: string[] = [];
 
-                for (const tData of sortedTopics) {
-                    const tTitle = tData.title || 'Konu';
+                const perTopicContent = await Promise.all(
+                    sortedTopics.map(async (tData) => {
+                        const [defs, tNotes] = await Promise.all([
+                            getAllDefinitionsForTopic(tData.id, tData),
+                            getAllNotesForTopic(tData.id, tData),
+                        ]);
+                        return { title: tData.title || 'Konu', defs, tNotes };
+                    })
+                );
+                if (!isCurrent()) return;
 
-                    const defs = await getAllDefinitionsForTopic(tData.id, tData);
-                    if (!isCurrent()) return;
-                    if (defs.length > 0) {
-                        allDefinitions.push({ concept: '[BAŞLIK]', definition: tTitle });
-                        allDefinitions = [...allDefinitions, ...defs];
+                for (const item of perTopicContent) {
+                    if (item.defs.length > 0) {
+                        allDefinitions.push({ concept: '[BAŞLIK]', definition: item.title });
+                        allDefinitions = [...allDefinitions, ...item.defs];
                     }
-
-                    const tNotes = await getAllNotesForTopic(tData.id, tData);
-                    if (!isCurrent()) return;
-                    if (tNotes.length > 0) {
-                        allNotes.push(`[BAŞLIK] ${tTitle.toUpperCase()}`);
-                        allNotes = [...allNotes, ...tNotes];
+                    if (item.tNotes.length > 0) {
+                        allNotes.push(`[BAŞLIK] ${item.title.toUpperCase()}`);
+                        allNotes = [...allNotes, ...item.tNotes];
                     }
                 }
 
@@ -319,7 +328,7 @@ function DersNotlariDisplayPage() {
                     notes: allNotes,
                     htmlContent: unitHtmlContent
                 };
-                setCachedData(cacheKey, unitContent, 30 * 1000);
+                setCachedData(cacheKey, unitContent, 5 * 60 * 1000);
                 setContent(unitContent);
             } else {
                 const liveStudio = await getLiveTopicYazilacaklarAction({ courseId, unitId, topicId }).catch(() => null);
@@ -330,14 +339,17 @@ function DersNotlariDisplayPage() {
                 }
                 if (!topicTitle) {
                     try {
-                        const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                        const topicSnap = await getDoc(topicRef);
+                        const fallback = await getLessonNotesFallbackAction({
+                            courseId,
+                            unitId,
+                            topicId,
+                            needTopic: true,
+                        });
                         if (!isCurrent()) return;
-                        if (topicSnap.exists()) {
-                            const liveTopic = topicSnap.data() as any;
-                            topicData = { id: topicSnap.id, ...liveTopic };
-                            topicTitle = topicData?.title || '';
-                            if (liveTopic?.hasFlowContent) setTopicHasFlow(true);
+                        if (fallback.topic?.title) {
+                            topicData = { ...fallback.topic };
+                            topicTitle = fallback.topic.title;
+                            if (fallback.topic.hasFlowContent) setTopicHasFlow(true);
                         }
                     } catch (e) {}
                 }

@@ -1,20 +1,5 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import {
-  doc,
-  updateDoc,
-  increment,
-  collection,
-  addDoc,
-  serverTimestamp,
-  writeBatch,
-  query,
-  where,
-  getDocs,
-  getCountFromServer,
-  limit
-} from 'firebase/firestore';
 import { unstable_noStore as noStore } from 'next/cache';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { pickStudioDistractors, prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';

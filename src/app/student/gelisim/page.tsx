@@ -120,25 +120,55 @@ function StudentProgressMatrixContent() {
         }
 
         let cancelled = false;
+        const cacheKey = `learning_matrix_v1_${user.uid}`;
+
+        const applyMatrix = (grade: string, matrixCourses: StudentCourseProgressReport[]) => {
+            setGradeName(grade);
+            setCourses(matrixCourses);
+            if (matrixCourses.length > 0) {
+                setSelectedCourseId((prev) =>
+                    prev && matrixCourses.some((c) => c.courseId === prev)
+                        ? prev
+                        : matrixCourses[0].courseId
+                );
+            }
+        };
+
         async function loadMatrix() {
+            try {
+                const cachedRaw = sessionStorage.getItem(cacheKey);
+                if (cachedRaw) {
+                    const parsed = JSON.parse(cachedRaw);
+                    if (parsed?.timestamp && Date.now() - parsed.timestamp < 2 * 60 * 1000 && Array.isArray(parsed.courses)) {
+                        if (cancelled) return;
+                        applyMatrix(parsed.gradeName || '', parsed.courses);
+                        setIsLoading(false);
+                        return;
+                    }
+                }
+            } catch {}
+
             setIsLoading(true);
             setError(null);
-            const res = await getStudentLearningMatrix(user!.uid, user!.class);
+            const authUser = user as any;
+            const res = await getStudentLearningMatrix(user!.uid, user!.class, {
+                completedTopics: Array.isArray(authUser?.completedTopics) ? authUser.completedTopics : [],
+                topicCompletionCounts: authUser?.topicCompletionCounts || {},
+            });
             if (cancelled) return;
 
             if (!res.success) {
                 setError(res.error || 'Veriler alınamadı.');
                 setCourses([]);
             } else {
-                setGradeName(res.gradeName);
-                setCourses(res.courses);
-                if (res.courses.length > 0) {
-                    setSelectedCourseId((prev) =>
-                        prev && res.courses.some((c) => c.courseId === prev)
-                            ? prev
-                            : res.courses[0].courseId
-                    );
-                }
+                applyMatrix(res.gradeName, res.courses);
+                try {
+                    sessionStorage.setItem(cacheKey, JSON.stringify({
+                        gradeName: res.gradeName,
+                        courses: res.courses,
+                        timestamp: Date.now(),
+                    }));
+                } catch {}
             }
             setIsLoading(false);
         }
@@ -147,7 +177,7 @@ function StudentProgressMatrixContent() {
         return () => {
             cancelled = true;
         };
-    }, [user, loading]);
+    }, [user?.uid, user?.class, loading]);
 
     const activeCourse = useMemo(
         () => courses.find((c) => c.courseId === selectedCourseId) || courses[0] || null,

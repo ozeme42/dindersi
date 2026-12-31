@@ -2,12 +2,10 @@
 
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { db } from '@/lib/firebase';
-import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
 import type { LessonStep, Topic } from '@/lib/types';
 import { Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
-import { saveTopicDraft, loadTopicDraft, publishTopicContent, discardTopicDraft } from './actions';
+import { saveTopicDraft, loadTopicDraft, publishTopicContent, discardTopicDraft, getTopicEditorContextAction } from './actions';
 import { setCachedSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
@@ -102,28 +100,24 @@ function TopicEditorWrapper() {
         setIsLoading(true);
         const load = async () => {
             try {
-                const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const [topicSnap, unitSnap, courseSnap] = await Promise.all([
-                    getDocFromServer(topicRef).catch(() => getDoc(topicRef)),
-                    getDoc(doc(db, 'courses', courseId, 'units', unitId)).catch(() => null),
-                    getDoc(doc(db, 'courses', courseId)).catch(() => null),
-                ]);
-                if (isMounted) {
-                    // Üst bağlam adları (stüdyo başlığındaki yol gösterici için) — başarısız olursa sessizce boş kalır
-                    setCourseName(courseSnap?.exists() ? String((courseSnap.data() as any)?.title || '') : '');
-                    setUnitName(unitSnap?.exists() ? String((unitSnap.data() as any)?.title || '') : '');
-                }
-                if (!topicSnap.exists()) {
+                const ctxResult = await getTopicEditorContextAction({ courseId, unitId, topicId });
+                if (!ctxResult.success || !ctxResult.context) {
                     if (isMounted) {
-                        toast({ title: "Hata", description: "Konu bulunamadı.", variant: "destructive" });
+                        toast({ title: "Hata", description: ctxResult.error || "Konu bulunamadı.", variant: "destructive" });
                     }
                     return;
                 }
+                const ctx = ctxResult.context;
+                if (isMounted) {
+                    // Üst bağlam adları (stüdyo başlığındaki yol gösterici için) — başarısız olursa sessizce boş kalır
+                    setCourseName(ctx.courseName || '');
+                    setUnitName(ctx.unitName || '');
+                }
 
-                const topicData = { id: topicSnap.id, ...topicSnap.data() } as Topic;
-                const pubSteps = addIdToSteps(topicData.steps || []);
-                const pubSource = topicData.sourceText || '';
-                const pubHtml = topicData.htmlContent || '';
+                const topicData = { id: topicId, title: ctx.title, steps: ctx.steps, sourceText: ctx.sourceText, htmlContent: ctx.htmlContent } as unknown as Topic;
+                const pubSteps = addIdToSteps(ctx.steps || []);
+                const pubSource = ctx.sourceText || '';
+                const pubHtml = ctx.htmlContent || '';
                 const pubSnapshot = serializeState(pubSteps, pubSource, pubHtml);
 
                 // 1) Sunucudaki taslak (topics/{id}/drafts/current) — server action ile (admin SDK)

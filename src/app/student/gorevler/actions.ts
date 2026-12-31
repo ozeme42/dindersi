@@ -1,22 +1,8 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import {
-  collection,
-  getDocs,
-  query,
-  where,
-  orderBy,
-  doc,
-  getDoc,
-  runTransaction,
-  serverTimestamp,
-  increment,
-  arrayUnion,
-} from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
 import { unstable_noStore as noStore } from "next/cache";
-import fs from "fs/promises";
-import path from "path";
 import type { Course, Unit, Topic, UserProgress } from "@/lib/types";
 import { getRegisteredStudioItemsForGame, getQuestionsFromBank } from "@/lib/quiz-actions";
 import { filterStudioWordList, prepareStudioDefinitionPairs } from "@/lib/studio-game-helpers";
@@ -47,28 +33,37 @@ export async function getStudentCurriculum(classId: string, className?: string) 
     }
 
     // 2. Fallback: Firestore (Sadece manifestte bulunamazsa)
-    const q = query(
-      collection(db, "courses"),
-      where("classId", "==", classId),
-      orderBy("title", "asc")
-    );
-    const coursesSnap = await getDocs(q);
+    const adminDb = getAdminDb();
+    let resolvedClassId = classId;
+    if (!resolvedClassId && className) {
+      const classSnap = await adminDb.collection("classes")
+        .where("name", "==", className)
+        .limit(1)
+        .get();
+      if (!classSnap.empty) resolvedClassId = classSnap.docs[0].id;
+    }
+    const coursesSnap = await adminDb.collection("courses")
+      .where("classId", "==", resolvedClassId)
+      .orderBy("title", "asc")
+      .get();
 
     const courses: (Course & { units: any[] })[] = [];
 
     for (const courseDoc of coursesSnap.docs) {
-      const courseData = { id: courseDoc.id, ...courseDoc.data() } as Course;
+      const courseData = { id: courseDoc.id, ...(courseDoc.data() as any) } as Course;
 
-      const unitsRef = collection(db, `courses/${courseDoc.id}/units`);
-      const unitsSnap = await getDocs(query(unitsRef, orderBy("title", "asc")));
+      const unitsSnap = await adminDb.collection(`courses/${courseDoc.id}/units`)
+        .orderBy("title", "asc")
+        .get();
 
       const units = [];
       for (const unitDoc of unitsSnap.docs) {
-        const unitData = { id: unitDoc.id, ...unitDoc.data() } as Unit;
+        const unitData = { id: unitDoc.id, ...(unitDoc.data() as any) } as Unit;
 
-        const topicsRef = collection(db, `courses/${courseDoc.id}/units/${unitDoc.id}/topics`);
-        const topicsSnap = await getDocs(query(topicsRef, orderBy("title", "asc")));
-        const topics = topicsSnap.docs.map((t) => ({ id: t.id, ...t.data() } as Topic));
+        const topicsSnap = await adminDb.collection(`courses/${courseDoc.id}/units/${unitDoc.id}/topics`)
+          .orderBy("title", "asc")
+          .get();
+        const topics = topicsSnap.docs.map((t) => ({ id: t.id, ...(t.data() as any) } as Topic));
 
         units.push({ ...unitData, topics });
       }
@@ -83,44 +78,38 @@ export async function getStudentCurriculum(classId: string, className?: string) 
   }
 }
 
+function serializeProgressData(data: Record<string, any>): UserProgress {
+  const sanitized: Record<string, any> = {};
+
+  for (const [key, value] of Object.entries(data || {})) {
+    if (value && typeof value === "object") {
+      const item = { ...value } as any;
+      for (const field of ['lastCompletedAt', 'lastCompleted']) {
+        if (!item[field]) continue;
+        if (typeof item[field].toDate === 'function') {
+          item[field] = item[field].toDate().toISOString();
+        } else if (typeof item[field] === 'object' && 'seconds' in item[field]) {
+          item[field] = new Date(item[field].seconds * 1000).toISOString();
+        } else if (typeof item[field] !== 'string') {
+          delete item[field];
+        }
+      }
+      sanitized[key] = item;
+    } else {
+      sanitized[key] = value;
+    }
+  }
+
+  return sanitized as UserProgress;
+}
+
 // 2. Öğrencinin genel konu ilerlemesini getir
 export async function getUserTopicProgress(userId: string): Promise<UserProgress> {
   try {
-    const docRef = doc(db, "userProgress", userId);
-    const docSnap = await getDoc(docRef);
-
-    if (docSnap.exists()) {
-      const data = docSnap.data();
-      const sanitized: Record<string, any> = {};
-
-      for (const [key, value] of Object.entries(data)) {
-        if (value && typeof value === "object") {
-          const item = { ...value } as any;
-          if (item.lastCompletedAt) {
-            if (typeof item.lastCompletedAt.toDate === "function") {
-              item.lastCompletedAt = item.lastCompletedAt.toDate().toISOString();
-            } else if (typeof item.lastCompletedAt === "object" && "seconds" in item.lastCompletedAt) {
-              item.lastCompletedAt = new Date(item.lastCompletedAt.seconds * 1000).toISOString();
-            } else if (typeof item.lastCompletedAt !== "string") {
-              delete item.lastCompletedAt;
-            }
-          }
-          if (item.lastCompleted) {
-            if (typeof item.lastCompleted.toDate === "function") {
-              item.lastCompleted = item.lastCompleted.toDate().toISOString();
-            } else if (typeof item.lastCompleted === "object" && "seconds" in item.lastCompleted) {
-              item.lastCompleted = new Date(item.lastCompleted.seconds * 1000).toISOString();
-            } else if (typeof item.lastCompleted !== "string") {
-              delete item.lastCompleted;
-            }
-          }
-          sanitized[key] = item;
-        } else {
-          sanitized[key] = value;
-        }
-      }
-
-      return JSON.parse(JSON.stringify(sanitized)) as UserProgress;
+    const adminDb = getAdminDb();
+    const docSnap = await adminDb.collection("userProgress").doc(userId).get();
+    if (docSnap.exists) {
+      return JSON.parse(JSON.stringify(serializeProgressData(docSnap.data() as Record<string, any>))) as UserProgress;
     }
     return {};
   } catch (error) {
@@ -129,20 +118,72 @@ export async function getUserTopicProgress(userId: string): Promise<UserProgress
   }
 }
 
+/**
+ * Görevler sayfası açılışı için kullanıcı, genel ilerleme ve ödül olaylarını
+ * tek sunucu çağrısında birleştirip yalnızca birleştirilmiş ilerlemeyi döner.
+ */
+export async function getStudentMissionProgressAction(userId: string): Promise<UserProgress> {
+  noStore();
+  if (!userId) return {};
+  try {
+    const adminDb = getAdminDb();
+    const [userSnap, progressSnap, rewardsSnap] = await Promise.all([
+      adminDb.collection("users").doc(userId).get(),
+      adminDb.collection("userProgress").doc(userId).get(),
+      adminDb.collection("scoreEvents")
+        .where("userId", "==", userId)
+        .where("gameType", "==", "topic-completion-reward")
+        .limit(300)
+        .get(),
+    ]);
+
+    const mergedProgress: Record<string, any> = {
+      ...(progressSnap.exists ? serializeProgressData(progressSnap.data() as Record<string, any>) : {}),
+    } as Record<string, any>;
+
+    if (userSnap.exists) {
+      const completedTopics = (userSnap.data() as any)?.completedTopics || [];
+      completedTopics.forEach((tId: string) => {
+        if (!mergedProgress[tId]) {
+          mergedProgress[tId] = { completionCount: 1, completed: true };
+        } else {
+          mergedProgress[tId].completed = true;
+          mergedProgress[tId].completionCount = Math.max(mergedProgress[tId].completionCount || 0, 1);
+        }
+      });
+    }
+
+    rewardsSnap.docs.forEach((d) => {
+      const tId = (d.data() as any)?.context;
+      if (!tId) return;
+      if (!mergedProgress[tId]) {
+        mergedProgress[tId] = { completionCount: 0, completed: false };
+      }
+      mergedProgress[tId].completed = true;
+      mergedProgress[tId].completionCount = Math.max(mergedProgress[tId].completionCount || 0, 1);
+    });
+
+    return JSON.parse(JSON.stringify(mergedProgress)) as UserProgress;
+  } catch (error) {
+    console.error("Görev ilerlemesi çekilemedi:", error);
+    return {};
+  }
+}
+
 // 3. Belirli bir konudaki oyun skorlarını getir
 export async function getUserTopicGameScores(userId: string, topicId: string) {
   try {
-    const q = query(
-      collection(db, "scoreEvents"),
-      where("userId", "==", userId),
-      where("context", "==", topicId)
-    );
-    const snapshot = await getDocs(q);
+    const adminDb = getAdminDb();
+    const snapshot = await adminDb.collection("scoreEvents")
+      .where("userId", "==", userId)
+      .where("context", "==", topicId)
+      .limit(200)
+      .get();
 
     const scores: Record<string, number> = {};
 
     snapshot.docs.forEach((d) => {
-      const data = d.data();
+      const data = d.data() as any;
       if (!scores[data.gameType] || data.points > scores[data.gameType]) {
         scores[data.gameType] = data.points;
       }
@@ -250,6 +291,60 @@ export async function getTopicMissionAvailabilityAction({
   }
 }
 
+export type TopicMissionEvent = {
+  gameType?: string;
+  gameId?: string;
+  points?: number;
+  completed?: boolean;
+  isReward?: boolean;
+};
+
+/**
+ * Görevler sayfasında bir konuya tıklandığında hem görev uygunluğunu hem de
+ * kullanıcının o konudaki olay özetini tek çağrıda getirir.
+ */
+export async function getTopicMissionDataAction({
+  userId,
+  courseId,
+  unitId,
+  topicId,
+}: {
+  userId?: string;
+  courseId?: string;
+  unitId?: string;
+  topicId?: string;
+}): Promise<{ availableSteps: string[]; events: TopicMissionEvent[] }> {
+  noStore();
+  const availabilityPromise = getTopicMissionAvailabilityAction({ courseId, unitId, topicId });
+
+  let events: TopicMissionEvent[] = [];
+  try {
+    if (userId && topicId) {
+      const adminDb = getAdminDb();
+      const snapshot = await adminDb.collection('scoreEvents')
+        .where('userId', '==', userId)
+        .where('context', '==', topicId)
+        .limit(200)
+        .get();
+      events = snapshot.docs.map((docSnap) => {
+        const data = docSnap.data() as any;
+        return {
+          gameType: typeof data.gameType === 'string' ? data.gameType : undefined,
+          gameId: typeof data.gameId === 'string' ? data.gameId : undefined,
+          points: Number(data.points) || 0,
+          completed: data.completed === true,
+          isReward: data.gameType === 'topic-completion-reward',
+        };
+      });
+    }
+  } catch (error) {
+    console.error('Topic mission events could not be loaded:', error);
+  }
+
+  const availability = await availabilityPromise;
+  return { availableSteps: availability.availableSteps, events };
+}
+
 // 4. Bölüm Sonu Ödülünü Al, Puanı İşle ve KONUYU TAMAMLANDI SAY
 export async function claimTopicRewardAction(
   userId: string,
@@ -258,39 +353,35 @@ export async function claimTopicRewardAction(
   topicTitle: string
 ) {
   try {
+    const adminDb = getAdminDb();
     // 1. Geriye dönük kontrol: Eski kayıtlarla daha önce alınmış mı?
-    const eventsRef = collection(db, "scoreEvents");
-    const q = query(
-      eventsRef,
-      where("userId", "==", userId),
-      where("context", "==", topicId),
-      where("gameType", "==", "topic-completion-reward")
-    );
-
-    const snapshot = await getDocs(q);
+    const snapshot = await adminDb.collection("scoreEvents")
+      .where("userId", "==", userId)
+      .where("context", "==", topicId)
+      .where("gameType", "==", "topic-completion-reward")
+      .limit(1)
+      .get();
     if (!snapshot.empty) {
       return { success: false, error: "Bu ödülü zaten aldınız." };
     }
 
     const safeTopicId = String(topicId).replace(/[^a-zA-Z0-9_-]/g, "_");
-    const rewardDocRef = doc(db, "scoreEvents", `reward_${userId}_${safeTopicId}`);
+    const rewardDocRef = adminDb.collection("scoreEvents").doc(`reward_${userId}_${safeTopicId}`);
 
     // 2. Atomik Transaction ile çift ödül alımını engelle ve tüm işlemleri uygula
-    await runTransaction(db, async (transaction) => {
-      const userRef = doc(db, "users", userId);
-      const userProgressRef = doc(db, "userProgress", userId);
+    await adminDb.runTransaction(async (transaction) => {
+      const userRef = adminDb.collection("users").doc(userId);
+      const userProgressRef = adminDb.collection("userProgress").doc(userId);
 
-      const [userDoc, existingRewardDoc] = await Promise.all([
-        transaction.get(userRef),
-        transaction.get(rewardDocRef),
-      ]);
+      const userDoc = await transaction.get(userRef);
+      const existingRewardDoc = await transaction.get(rewardDocRef);
 
-      if (!userDoc.exists()) throw new Error("Kullanıcı bulunamadı.");
-      if (existingRewardDoc.exists()) throw new Error("ALREADY_CLAIMED");
+      if (!userDoc.exists) throw new Error("Kullanıcı bulunamadı.");
+      if (existingRewardDoc.exists) throw new Error("ALREADY_CLAIMED");
 
       transaction.update(userRef, {
-        score: increment(reward),
-        completedTopics: arrayUnion(topicId),
+        score: FieldValue.increment(reward),
+        completedTopics: FieldValue.arrayUnion(topicId),
       });
 
       transaction.set(rewardDocRef, {
@@ -298,7 +389,7 @@ export async function claimTopicRewardAction(
         points: reward,
         context: topicId,
         gameType: "topic-completion-reward",
-        timestamp: serverTimestamp(),
+        timestamp: FieldValue.serverTimestamp(),
         isMission: true,
         description: `${topicTitle} Konu Tamamlama Ödülü`,
         completed: true,
@@ -308,9 +399,9 @@ export async function claimTopicRewardAction(
         userProgressRef,
         {
           [topicId]: {
-            completionCount: increment(1),
+            completionCount: FieldValue.increment(1),
             completed: true,
-            lastCompletedAt: serverTimestamp(),
+            lastCompletedAt: FieldValue.serverTimestamp(),
           },
         },
         { merge: true }

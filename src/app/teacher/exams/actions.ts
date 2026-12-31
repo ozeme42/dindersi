@@ -7,6 +7,14 @@ import { FieldValue, Timestamp as AdminTimestamp } from "firebase-admin/firestor
 import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
 import type { Assignment, Question } from "@/lib/types";
 import { getAllSkillQuestions, querySkillPool } from "@/lib/deneme-pool";
+import {
+    getStaticAutoExams,
+    removeStaticAutoExam,
+    toStaticAutoExamFromAssignment,
+    updateStaticAutoExam,
+    writeStaticAutoExams,
+} from "@/lib/exam-questions-static";
+import { recordCurriculumUpdate } from "@/lib/live-curriculum-sync";
 
 const EXAM_QUESTIONS_CACHE_TTL_MS = 60 * 1000;
 let mergedQuestionsCache: { data: any[]; expiresAt: number } | null = null;
@@ -121,7 +129,23 @@ export async function createExam(data: Omit<Assignment, 'id' | 'createdAt'>): Pr
         if (data.startDate) dataToSave.startDate = AdminTimestamp.fromDate(new Date(data.startDate));
         if (data.dueDate) dataToSave.dueDate = AdminTimestamp.fromDate(new Date(data.dueDate));
         
-        await adminDb.collection('assignments').add(dataToSave);
+        const docRef = adminDb.collection('assignments').doc();
+        await docRef.set(dataToSave);
+
+        if ((data as any)?.isAutoExam === true) {
+            try {
+                const existing = (await getStaticAutoExams()) || [];
+                const next = existing.filter(exam => exam.id !== docRef.id);
+                next.push(toStaticAutoExamFromAssignment(docRef.id, {
+                    ...dataToSave,
+                    createdAt: new Date().toISOString(),
+                }));
+                await writeStaticAutoExams(next);
+            } catch (staticError) {
+                console.warn('Static auto exam append skipped:', staticError);
+            }
+            await recordCurriculumUpdate({ autoExams: true }).catch(() => {});
+        }
         return { success: true };
     } catch (error: any) {
         console.error("Error creating exam:", error);
@@ -157,6 +181,15 @@ export async function updateExam(assignmentId: string, data: Partial<Omit<Assign
         }
         
         await examRef.update(dataToUpdate);
+
+        if (snap.data()?.isAutoExam === true || (data as any)?.isAutoExam === true) {
+            try {
+                await updateStaticAutoExam(assignmentId, data);
+            } catch (staticError) {
+                console.warn('Static auto exam update skipped:', staticError);
+            }
+            await recordCurriculumUpdate({ autoExams: true }).catch(() => {});
+        }
         return { success: true };
     } catch (error: any) {
         console.error("Error updating exam:", error);
@@ -177,7 +210,16 @@ export async function deleteExam(assignmentId: string): Promise<{ success: boole
         if (caller.role !== 'superadmin' && snap.data()?.teacherId !== caller.uid) {
             return { success: false, error: 'Bu denemeyi silme yetkiniz yok.' };
         }
+        const isAutoExam = snap.data()?.isAutoExam === true;
         await examRef.delete();
+        if (isAutoExam) {
+            try {
+                await removeStaticAutoExam(assignmentId);
+            } catch (staticError) {
+                console.warn('Static auto exam removal skipped:', staticError);
+            }
+            await recordCurriculumUpdate({ autoExams: true }).catch(() => {});
+        }
         return { success: true };
     } catch (error: any) {
         console.error("Error deleting exam:", error);

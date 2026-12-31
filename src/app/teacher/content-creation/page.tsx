@@ -86,8 +86,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-import { db } from '@/lib/firebase';
-import { collection, getDocs, query, orderBy } from 'firebase/firestore';
+import { getGameSetupInitialDataAction } from '@/app/teacher/smartboard/setup-actions';
 import type { SchoolClass, Course, Unit, Topic, LessonStep } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
@@ -282,73 +281,38 @@ export default function ContentCreationPage() {
         }
 
         try {
-            const classesQuery = query(collection(db, 'classes'), orderBy('createdAt', 'asc'));
-            const [classesSnapshot, allCoursesSnapshot] = await Promise.all([
-                getDocs(classesQuery),
-                getDocs(collection(db, 'courses')),
-            ]);
+            // Tek sunucu çağrısı: sınıflar + tüm ders/ünite/konu ağacı statik manifestten
+            // gelir (0 istemci Firestore okuması).
+            const { classes, courses } = await getGameSetupInitialDataAction();
+            const allCourses = (courses || []) as any[];
 
-            const allCourses = allCoursesSnapshot.docs.map(
-                (doc) => ({ id: doc.id, ...doc.data() } as Course)
-            );
-
-            // 1. AŞAMA: Sınıfları ve Dersleri anında ekranda göster
-            const initialClasses: EnrichedClass[] = classesSnapshot.docs.map(classDoc => {
-                const classData = { id: classDoc.id, ...classDoc.data() } as SchoolClass;
-                const classCourses = allCourses
-                    .filter(course => course.classId === classDoc.id)
-                    .map(course => ({ ...course, units: [] } as EnrichedCourse));
-                return { ...classData, courses: classCourses };
+            const enrichCourse = (course: any): EnrichedCourse => ({
+                ...(course as Course),
+                units: (course.units || []).map((unitData: any) => ({
+                    ...(unitData as Unit),
+                    topics: (unitData.topics || []) as Topic[],
+                    hasFlowContent: Boolean(unitData.hasFlowContent || (unitData.steps || []).length > 0),
+                })) as EnrichedUnit[],
             });
 
-            const generalCourses = allCourses
-                .filter(course => !course.classId)
-                .map(course => ({ ...course, units: [] } as EnrichedCourse));
+            const enrichedClasses: EnrichedClass[] = (classes || []).map((cls: any) => ({
+                ...(cls as SchoolClass),
+                courses: allCourses
+                    .filter((course) => course.classId === cls.id)
+                    .map(enrichCourse),
+            }));
 
+            const generalCourses = allCourses
+                .filter((course) => !course.classId)
+                .map(enrichCourse);
             if (generalCourses.length > 0) {
-                initialClasses.unshift({
+                enrichedClasses.unshift({
                     id: 'general',
                     name: 'Genel',
                     courses: generalCourses,
-                    createdAt: new Date()
+                    createdAt: new Date(),
                 } as EnrichedClass);
             }
-
-            setCurriculum(initialClasses);
-            setIsLoading(false);
-
-            // 2. AŞAMA: Tüm Üniteleri ve Konuları paralel çek
-            const enrichCourseUnits = async (course: Course): Promise<EnrichedCourse> => {
-                try {
-                    const unitsSnapshot = await getDocs(
-                        query(collection(db, `courses/${course.id}/units`), orderBy('title'))
-                    );
-                    const units = await Promise.all(unitsSnapshot.docs.map(async (unitDoc) => {
-                        const unitData = { id: unitDoc.id, ...unitDoc.data() } as Unit;
-                        try {
-                            const topicsSnapshot = await getDocs(
-                                query(collection(db, `courses/${course.id}/units/${unitDoc.id}/topics`), orderBy('title'))
-                            );
-                            const topics = topicsSnapshot.docs.map(tDoc => ({ id: tDoc.id, ...tDoc.data() } as Topic));
-                            return {
-                                ...unitData,
-                                topics,
-                                hasFlowContent: (unitData.steps || []).length > 0
-                            } as EnrichedUnit;
-                        } catch (e) {
-                            return { ...unitData, topics: [], hasFlowContent: (unitData.steps || []).length > 0 } as EnrichedUnit;
-                        }
-                    }));
-                    return { ...course, units };
-                } catch (e) {
-                    return { ...course, units: [] };
-                }
-            };
-
-            const enrichedClasses: EnrichedClass[] = await Promise.all(initialClasses.map(async (cls) => {
-                const coursesWithUnits = await Promise.all(cls.courses.map(enrichCourseUnits));
-                return { ...cls, courses: coursesWithUnits };
-            }));
 
             cachedCurriculumData = enrichedClasses;
             setCurriculum(enrichedClasses);

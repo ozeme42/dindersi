@@ -1,9 +1,9 @@
 'use server';
 
-import { db } from '@/lib/firebase';
+import { getAdminDb } from '@/lib/firebase-admin';
+import { FieldValue } from 'firebase-admin/firestore';
 import { SHOP_CATALOG, SHOP_CATALOG_MAP } from '@/lib/shop-catalog';
 import type { ShopItem } from '@/lib/types';
-import { arrayUnion, doc, getDoc, runTransaction, updateDoc } from 'firebase/firestore';
 import { unstable_noStore as noStore } from 'next/cache';
 
 export async function purchaseItem(
@@ -22,16 +22,17 @@ export async function purchaseItem(
   }
 
   const authoritativePrice = catalogItem.price;
-  const userRef = doc(db, 'users', userId);
+  const adminDb = getAdminDb();
+  const userRef = adminDb.collection('users').doc(userId);
 
   try {
-    await runTransaction(db, async (transaction) => {
+    await adminDb.runTransaction(async (transaction) => {
       const userDoc = await transaction.get(userRef);
-      if (!userDoc.exists()) {
+      if (!userDoc.exists) {
         throw new Error('Kullanıcı bulunamadı.');
       }
 
-      const userData = userDoc.data();
+      const userData: any = userDoc.data() || {};
       const currentScore = userData.score || 0;
       const ownedItems: string[] = Array.isArray(userData.ownedItems) ? userData.ownedItems : [];
 
@@ -45,7 +46,7 @@ export async function purchaseItem(
 
       transaction.update(userRef, {
         score: currentScore - authoritativePrice,
-        ownedItems: arrayUnion(itemId),
+        ownedItems: FieldValue.arrayUnion(itemId),
       });
     });
 
@@ -71,18 +72,18 @@ export async function equipItem(
   }
 
   const fieldToUpdate = itemType === 'avatarFrame' ? 'equippedFrameUrl' : 'equippedBadgeId';
-  const userRef = doc(db, 'users', userId);
+  const adminDb = getAdminDb();
+  const userRef = adminDb.collection('users').doc(userId);
 
   try {
     if (assetValue !== null) {
-      const userSnap = await getDoc(userRef);
-      if (!userSnap.exists()) {
+      const userSnap = await userRef.get();
+      if (!userSnap.exists) {
         return { success: false, error: 'Kullanıcı bulunamadı.' };
       }
 
-      const ownedItems: string[] = Array.isArray(userSnap.data().ownedItems)
-        ? userSnap.data().ownedItems
-        : [];
+      const userData: any = userSnap.data() || {};
+      const ownedItems: string[] = Array.isArray(userData.ownedItems) ? userData.ownedItems : [];
 
       if (itemType === 'avatarBadge') {
         const badgeItem = SHOP_CATALOG_MAP.get(assetValue);
@@ -99,9 +100,7 @@ export async function equipItem(
       }
     }
 
-    await updateDoc(userRef, {
-      [fieldToUpdate]: assetValue,
-    });
+    await userRef.set({ [fieldToUpdate]: assetValue }, { merge: true });
     return { success: true };
   } catch (error: any) {
     console.error('Error equipping item:', error);

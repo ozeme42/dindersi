@@ -4,7 +4,7 @@ import { getAdminDb } from "@/lib/firebase-admin";
 import type { Topic, SchoolClass, Course, Unit, UserProfile, ActivityItem } from "@/lib/types";
 import { sortCoursesByPriority } from "@/lib/course-order";
 import { unstable_noStore as noStore } from 'next/cache';
-import { ensureContainerCurriculumFresh } from '@/lib/live-curriculum-sync';
+import { ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy } from '@/lib/live-curriculum-sync';
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -21,8 +21,10 @@ export type ClassGroup = {
 
 // In-memory cache for manifest.json with mtime tracking (0ms latency, instant updates on file changes)
 let CACHED_MANIFEST: { mtime: number; data: any } | null = null;
-// Keep live content flags near-real-time so edits in another tab/session appear within seconds.
-const LIVE_FLAGS_TTL_MS = 3_000;
+// Keep live content flags cached; content saves explicitly invalidate this cache
+// and remote curriculum syncs force a fresh read, so we avoid scanning the
+// entire topics collection group on every menu navigation.
+const LIVE_FLAGS_TTL_MS = 5 * 60 * 1000;
 let LIVE_FLAGS_CACHE: {
     fetchedAt: number;
     yazTopicIds: Set<string>;
@@ -42,6 +44,12 @@ async function getLiveContentFlags(forceRefresh: boolean = false) {
     const yazTopicIds = new Set<string>();
     const ozetTopicIds = new Set<string>();
     const flowTopicIds = new Set<string>();
+    // Statik-first: senkronizasyon dosyalara yazabiliyorsa manifest güncel bayrakları içerir;
+    // 3 koleksiyon grubu sorgusu (collectionGroup) atılmaz (0 Firestore okuması).
+    if (isStaticCurriculumSyncHealthy()) {
+        LIVE_FLAGS_CACHE = { fetchedAt: Date.now(), yazTopicIds, ozetTopicIds, flowTopicIds };
+        return LIVE_FLAGS_CACHE;
+    }
     try {
         const adminDb = getAdminDb();
         const [yazSnap, ozetSnap, flowSnap] = await Promise.all([

@@ -1,10 +1,17 @@
 'use server';
 
 import { unstable_noStore as noStore } from 'next/cache';
+import { FieldPath as AdminFieldPath } from 'firebase-admin/firestore';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { requireTeacher, serializeFirestoreData } from '@/lib/server-auth';
 import type { Assignment, Question, UserProfile } from '@/lib/types';
 import { calculateDenemeScore, isQuestionAnswerCorrect } from '@/lib/deneme-scoring';
+import { ensureContainerCurriculumFresh, isStaticCurriculumSyncHealthy } from '@/lib/live-curriculum-sync';
+import {
+    getStaticSkillQuestionsForTopic,
+    lookupStaticSkillQuestionsByIds,
+} from '@/lib/exam-questions-static';
+import { resolveDenemeAssignment } from '@/lib/deneme-server';
 
 const DENEME_GAME_TYPE = 'Deneme';
 
@@ -89,13 +96,36 @@ function mapQuestionData(id: string, rawData: any): Question {
  */
 async function fetchOrderedQuestions(
     adminDb: FirebaseFirestore.Firestore,
-    questionIds: string[]
+    questionIds: string[],
+    staticTopicId?: string
 ): Promise<Question[]> {
     const ids = (questionIds || []).filter(Boolean);
     if (ids.length === 0) return [];
 
     const uniqueIds = Array.from(new Set(ids));
     const found = new Map<string, Question>();
+
+    // Statik dosyalar güncelse soruları diskten oku (0 Firestore okuması).
+    if (isStaticCurriculumSyncHealthy()) {
+        if (staticTopicId) {
+            const topicQuestions = await getStaticSkillQuestionsForTopic(staticTopicId);
+            if (topicQuestions) {
+                const required = new Set(uniqueIds);
+                for (const q of topicQuestions) {
+                    if (required.has(q.id) && !found.has(q.id)) {
+                        found.set(q.id, mapQuestionData(q.id, q));
+                    }
+                }
+            }
+        }
+        const remainingForIndex = uniqueIds.filter(id => !found.has(id));
+        if (remainingForIndex.length > 0) {
+            const staticFound = await lookupStaticSkillQuestionsByIds(remainingForIndex);
+            staticFound.forEach((question, id) => {
+                if (!found.has(id)) found.set(id, mapQuestionData(id, question));
+            });
+        }
+    }
 
     const fetchFromCollection = async (collectionName: 'examQuestions' | 'questions', idList: string[]) => {
         for (let i = 0; i < idList.length; i += 100) {
@@ -109,10 +139,13 @@ async function fetchOrderedQuestions(
         }
     };
 
-    await fetchFromCollection('examQuestions', uniqueIds);
-    const missingIds = uniqueIds.filter(id => !found.has(id));
-    if (missingIds.length > 0) {
-        await fetchFromCollection('questions', missingIds);
+    const missingFromStatic = uniqueIds.filter(id => !found.has(id));
+    if (missingFromStatic.length > 0) {
+        await fetchFromCollection('examQuestions', missingFromStatic);
+        const missingIds = uniqueIds.filter(id => !found.has(id));
+        if (missingIds.length > 0) {
+            await fetchFromCollection('questions', missingIds);
+        }
     }
 
     return ids.map(id => found.get(id) || ({
@@ -131,12 +164,15 @@ async function fetchUsersMap(
     const uniqueIds = Array.from(new Set((userIds || []).filter(Boolean)));
     const users = new Map<string, UserProfile>();
 
-    for (let i = 0; i < uniqueIds.length; i += 100) {
-        const chunk = uniqueIds.slice(i, i + 100);
+    for (let i = 0; i < uniqueIds.length; i += 10) {
+        const chunk = uniqueIds.slice(i, i + 10);
         if (chunk.length === 0) continue;
-        const snaps = await adminDb.getAll(...chunk.map(uid => adminDb.collection('users').doc(uid)));
-        for (const snap of snaps) {
-            if (!snap.exists) continue;
+        const snaps = await adminDb
+            .collection('users')
+            .where(AdminFieldPath.documentId(), 'in', chunk)
+            .select('displayName', 'username', 'avatar', 'photoURL', 'equippedFrameUrl', 'equippedBadgeId', 'class')
+            .get();
+        for (const snap of snaps.docs) {
             const data = serializeFirestoreData(snap.data()) as any;
             users.set(snap.id, { uid: snap.id, ...data } as UserProfile);
         }
@@ -270,14 +306,39 @@ export async function getTeacherExamResultsOverview(): Promise<{
             examQuery = examQuery.where('teacherId', '==', caller.uid);
         }
 
-        const [assignmentsSnap, eventsSnap] = await Promise.all([
-            examQuery.get(),
-            adminDb.collection('scoreEvents').where('gameType', '==', DENEME_GAME_TYPE).get(),
-        ]);
+        const assignmentsSnap = await examQuery
+            .select(
+                'title',
+                'className',
+                'courseName',
+                'unitName',
+                'topicName',
+                'isAutoExam',
+                'questionIds',
+                'assignedTo',
+                'createdAt',
+                'teacherId',
+                'assignmentType',
+            )
+            .get();
+
+        // Tüm deneme sonuçlarını çekmek yerine yalnızca bu öğretmenin denemelerine
+        // ait event'leri, sadece gereken alanlarla ve 10'arlı `in` sorgularıyla oku.
+        const examIds = assignmentsSnap.docs.map(docSnap => docSnap.id);
+        const eventDocs: FirebaseFirestore.QueryDocumentSnapshot[] = [];
+        for (let i = 0; i < examIds.length; i += 10) {
+            const chunk = examIds.slice(i, i + 10);
+            const chunkSnap = await adminDb
+                .collection('scoreEvents')
+                .where('context', 'in', chunk.map(id => buildDenemeContext(id)))
+                .select('userId', 'context', 'totalPoints', 'points', 'correctCount', 'totalCount', 'timestamp')
+                .get();
+            eventDocs.push(...chunkSnap.docs);
+        }
 
         // Aynı öğrencinin birden fazla kaydı varsa en yüksek puanlı olanı dikkate al.
         const bestEventsByExam = new Map<string, Map<string, any>>();
-        eventsSnap.docs.forEach(docSnap => {
+        eventDocs.forEach(docSnap => {
             const data = serializeFirestoreData(docSnap.data()) as any;
             const userId = String(data?.userId || '');
             const context = String(data?.context || '');
@@ -403,26 +464,41 @@ export async function getTeacherExamResultsDetail(assignmentId: string): Promise
     try {
         const caller = await requireTeacher();
         const adminDb = getAdminDb();
+        await ensureContainerCurriculumFresh().catch(() => false);
 
-        const assignmentSnap = await adminDb.collection('assignments').doc(assignmentId).get();
-        if (!assignmentSnap.exists) {
+        const resolved = await resolveDenemeAssignment(adminDb, assignmentId);
+        if (!resolved) {
             return { success: false, error: 'Deneme sınavı bulunamadı.' };
         }
 
-        const rawAssignment = serializeFirestoreData(assignmentSnap.data()) as any;
+        const assignment = resolved.assignment;
+        const rawAssignment = assignment as any;
         if (caller.role !== 'superadmin' && rawAssignment.teacherId && rawAssignment.teacherId !== caller.uid) {
             return { success: false, error: 'Bu denemenin sonuçlarını görüntüleme yetkiniz yok.' };
         }
 
-        const assignment = { id: assignmentSnap.id, ...rawAssignment } as Assignment;
         const questionIds = Array.isArray(assignment.questionIds) ? assignment.questionIds : [];
+        const staticTopicId = assignment.isAutoExam
+            ? assignment.autoExamTopicId || assignment.topicIds?.[0]
+            : undefined;
 
         const [questions, eventsSnap] = await Promise.all([
-            fetchOrderedQuestions(adminDb, questionIds),
+            fetchOrderedQuestions(adminDb, questionIds, staticTopicId),
             adminDb
                 .collection('scoreEvents')
                 .where('gameType', '==', DENEME_GAME_TYPE)
                 .where('context', '==', buildDenemeContext(assignmentId))
+                .select(
+                    'userId',
+                    'answers',
+                    'correctCount',
+                    'totalCount',
+                    'points',
+                    'totalPoints',
+                    'fullBonus',
+                    'timestamp',
+                    'isLateSubmission',
+                )
                 .get(),
         ]);
 

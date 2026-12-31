@@ -8,7 +8,12 @@ import { getAdminDb } from "@/lib/firebase-admin";
 import { FieldValue } from "firebase-admin/firestore";
 import { commitBatchInChunks, requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
 import { invalidateAllCurriculumCaches } from "@/lib/cache-invalidation";
-import { recordCurriculumUpdate } from "@/lib/live-curriculum-sync";
+import {
+    ensureContainerCurriculumFresh,
+    isStaticCurriculumSyncHealthy,
+    readCurriculumJsonCached,
+    recordCurriculumUpdate,
+} from "@/lib/live-curriculum-sync";
 import type { Question } from "@/lib/types";
 import { z } from "zod";
 import { generateQuestions } from "@/ai/flows/generate-questions-flow";
@@ -16,6 +21,41 @@ import type { GenerateQuestionsInput } from "@/ai/flows/generate-questions-flow"
 
 const QUESTIONS_DIR = path.join(process.cwd(), 'public', 'curriculum', 'questions');
 const COUNTS_FILE_PATH = path.join(process.cwd(), 'public', 'curriculum', 'question-counts.json');
+
+/**
+ * Bir konunun sorularını statik dosyadan (mtime önbellekli, 0 Firestore okuması)
+ * döner; dosya yoksa ve statik senkronizasyon sağlıksızsa Admin SDK fallback çalışır.
+ */
+export async function getTopicQuestionsAction(topicId: string): Promise<Question[]> {
+    if (!topicId) return [];
+    await ensureContainerCurriculumFresh().catch(() => false);
+    const safeTopicId = sanitizePathSegment(topicId);
+    const staticList = await readCurriculumJsonCached<any[]>(`questions/${safeTopicId}.json`);
+    if (Array.isArray(staticList)) {
+        return staticList.map((q: any) => ({
+            ...q,
+            createdAt: q?.createdAt || new Date(0).toISOString(),
+        })) as Question[];
+    }
+    if (isStaticCurriculumSyncHealthy()) {
+        return [];
+    }
+    try {
+        const adminDb = getAdminDb();
+        const snap = await adminDb.collection('questions').where('topicId', '==', topicId).get();
+        return snap.docs.map((d) => {
+            const data = serializeFirestoreData(d.data() as any) as any;
+            return {
+                id: d.id,
+                ...data,
+                createdAt: data?.createdAt || new Date(0).toISOString(),
+            } as Question;
+        });
+    } catch (error) {
+        console.warn('getTopicQuestionsAction warning:', error);
+        return [];
+    }
+}
 
 // Serialize concurrent writes to question-counts.json so rapid edits never overwrite each other
 let countsWriteQueue: Promise<void> = Promise.resolve();

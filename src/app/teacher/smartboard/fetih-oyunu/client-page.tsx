@@ -6,13 +6,16 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, PartyPopper, Users, UserPlus, Trash2, Shuffle, Book, Library, ListTodo, Settings, UserCheck, GitBranch, Map } from "lucide-react";
 import { cn, deduplicateStudents } from "@/lib/utils";
-import { collection, getDocs, query, orderBy, where } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 import type { UserProfile, Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { Loader2 } from "lucide-react";
 import { SelectionGrid } from "@/components/selection-grid";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { useToast } from "@/hooks/use-toast";
+import {
+    getGameSetupInitialDataAction,
+    getGameSetupGuestStudentsAction,
+    getCourseUnitsForSetupAction,
+    getUnitTopicsForSetupAction,
+} from "@/app/teacher/smartboard/setup-actions";
 import { Input } from "@/components/ui/input";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -77,79 +80,29 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
   const fetchInitialData = useCallback(async () => {
     setIsLoading(true);
     try {
-        const [manifestRes, guestRes, classesSnap, coursesSnap] = await Promise.all([
-            fetchCurriculumFresh('/curriculum/manifest.json').catch(() => null),
-            fetchCurriculumFresh('/curriculum/guest-students.json').catch(() => null),
-            getDocs(query(collection(db, 'classes'), orderBy('name'))).catch(() => null),
-            getDocs(query(collection(db, 'courses'))).catch(() => null)
+        const [{ classes, courses }, studentsRaw] = await Promise.all([
+            getGameSetupInitialDataAction(),
+            getGameSetupGuestStudentsAction(),
         ]);
 
-        let mData: any = null;
-        if (manifestRes && manifestRes.ok) {
-          mData = await manifestRes.json();
-        }
+        const classesList: SchoolClass[] = (classes as any[]).map((cg: any) => ({
+          ...cg,
+          name: `${cg.name}. Sınıf`,
+          grade: cg.name,
+          branches: cg.branches || ['A', 'B', 'C', 'D'],
+          createdAt: new Date().toISOString(),
+        }));
 
-        const firestoreClasses = classesSnap 
-          ? classesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as SchoolClass))
-          : [];
+        const coursesList: EnrichedCourse[] = (courses as any[]).map((c: any) => ({
+          ...c,
+          units: (c.units || []).map((u: any) => ({
+            ...u,
+            courseId: c.id,
+            topics: (u.topics || []).map((t: any) => ({ ...t, unitId: u.id })),
+          })),
+        }));
 
-        let classesList: SchoolClass[] = [];
-        const gradeNameToClassIdMap = new globalThis.Map<string, string>();
-        if (firestoreClasses.length > 0) {
-          classesList = firestoreClasses;
-          firestoreClasses.forEach(c => {
-            const grade = c.name.replace(/[^0-9]/g, '');
-            if (grade) gradeNameToClassIdMap.set(grade, c.id);
-            gradeNameToClassIdMap.set(c.id, c.id);
-            gradeNameToClassIdMap.set(c.name, c.id);
-          });
-        } else if (mData?.classGroups) {
-          classesList = mData.classGroups.map((cg: any) => ({
-            id: cg.name,
-            name: `${cg.name}. Sınıf`,
-            grade: cg.name,
-            branches: ['A', 'B', 'C', 'D'],
-            createdAt: new Date().toISOString()
-          }));
-        }
-
-        let coursesList: EnrichedCourse[] = [];
-        if (mData?.classGroups) {
-          for (const cg of mData.classGroups) {
-            const classId = gradeNameToClassIdMap.get(cg.name) || cg.name;
-            for (const c of cg.courses || []) {
-              coursesList.push({
-                ...c,
-                classId: classId,
-                units: (c.units || []).map((u: any) => ({
-                  ...u,
-                  courseId: c.id,
-                  topics: (u.topics || []).map((t: any) => ({
-                    ...t,
-                    unitId: u.id,
-                  }))
-                }))
-              });
-            }
-          }
-        } else if (coursesSnap) {
-          coursesList = coursesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course));
-        }
-
-        let students: UserProfile[] = [];
-        if (guestRes && guestRes.ok) {
-            try {
-                students = await guestRes.json();
-            } catch {}
-        }
-        if (!students || students.length === 0) {
-            try {
-                const studentsSnap = await getDocs(query(collection(db, 'users'), where('role', '==', 'guest')));
-                students = studentsSnap ? studentsSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile)) : [];
-            } catch (err) {
-                console.warn("Firestore fallback error in fetih-oyunu:", err);
-            }
-        }
+        const students = (studentsRaw as UserProfile[]) || [];
         setAllClasses(classesList);
         setAllStudents(deduplicateStudents(students));
         setAllCourses(coursesList);
@@ -221,10 +174,8 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
 
     setIsDataLoading(true);
     try {
-      const unitsRef = collection(db, `courses/${courseId}/units`);
-      const q = query(unitsRef, orderBy("title"));
-      const unitsSnapshot = await getDocs(q);
-      setUnits(unitsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Unit)));
+      const loadedUnits = await getCourseUnitsForSetupAction(courseId);
+      setUnits(loadedUnits as Unit[]);
       setTopics([]);
       handleNext();
     } catch (err) {
@@ -245,10 +196,8 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
     } else {
       setIsDataLoading(true);
       try {
-        const topicsRef = collection(db, `courses/${selection.courseId}/units/${unitId}/topics`);
-        const q = query(topicsRef, orderBy("title"));
-        const topicsSnapshot = await getDocs(q);
-        setTopics(topicsSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Topic)));
+        const loadedTopics = await getUnitTopicsForSetupAction({ courseId: selection.courseId, unitId });
+        setTopics(loadedTopics as Topic[]);
         handleNext();
       } catch (err) {
         console.error("Failed to load topics:", err);

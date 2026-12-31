@@ -10,8 +10,7 @@ import { Input } from '@/components/ui/input';
 import { Progress } from '@/components/ui/progress';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { useToast } from '@/hooks/use-toast';
-import { collection, getDocs, orderBy, query } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { getGameSetupInitialDataAction } from '@/app/teacher/smartboard/setup-actions';
 import { useAuth } from '@/context/auth-context';
 import { cn } from '@/lib/utils';
 import { TeacherShell } from '@/components/teacher-shell';
@@ -318,10 +317,9 @@ export default function ScalesPage() {
       }
       setFetchError(null);
       try {
-        const [scalesResult, classesSnap, coursesSnap, templatesData] = await Promise.all([
+        const [scalesResult, setupData, templatesData] = await Promise.all([
           getTeacherScales(user.uid),
-          getDocs(query(collection(db, 'classes'), orderBy('name'))),
-          getDocs(query(collection(db, 'courses'), orderBy('title'))),
+          getGameSetupInitialDataAction(),
           getScaleTemplates(),
         ]);
 
@@ -332,26 +330,22 @@ export default function ScalesPage() {
           setManualScales([]);
         }
 
-        const classes = classesSnap.docs.map((doc) => ({ id: doc.id, ...doc.data() } as SchoolClass));
-        const courses = coursesSnap.docs.map((doc) => ({ id: doc.id, ...doc.data() } as Course));
+        const classes = (setupData.classes || []) as SchoolClass[];
+        const courses = (setupData.courses || []) as Course[];
         setAllClasses(classes);
         setAllCourses(courses);
         setTemplates(templatesData);
 
-        const enrichedClasses: EnrichedClass[] = await Promise.all(
-          classes.map(async (cls) => {
-            const coursesForClass = courses.filter((course) => course.classId === cls.id || !course.classId);
-            const enrichedCourses = await Promise.all(
-              coursesForClass.map(async (course) => {
-                const unitsSnapshot = await getDocs(query(collection(db, `courses/${course.id}/units`)));
-                const units = unitsSnapshot.docs.map((doc) => ({ id: doc.id, ...doc.data() } as Unit));
-                units.sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
-                return { ...course, units };
-              })
+        const enrichedClasses: EnrichedClass[] = classes.map((cls) => {
+          const coursesForClass = courses.filter((course) => course.classId === cls.id || !course.classId);
+          const enrichedCourses = coursesForClass.map((course) => {
+            const units = [...(((course as any).units || []) as Unit[])].sort((a, b) =>
+              (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
             );
-            return { ...cls, courses: enrichedCourses };
-          })
-        );
+            return { ...course, units };
+          });
+          return { ...cls, courses: enrichedCourses };
+        });
         setUnitBasedData(enrichedClasses);
       } catch (error) {
         console.error('Error fetching scales data:', error);

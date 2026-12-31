@@ -5,9 +5,7 @@ import { useParams } from 'next/navigation';
 import Link from 'next/link';
 
 import {
-  getCourseForSoruBankasi,
-  getQuestionBankProgress,
-  getQuestionCounts,
+  getSoruBankasiCoursePageAction,
   updateTopicTestProgress,
   getCourseLeaderboard,
   getQuestionsForTest
@@ -544,6 +542,7 @@ function QuestionBankCoursePageComponent() {
     const [topicProgress, setTopicProgress] = useState<QuestionBankProgress>({});
     const [testCounts, setTestCounts] = useState<{ [topicId: string]: { easy: number; medium: number; hard: number; } }>({});
     const [classRank, setClassRank] = useState<{rank: number; total: number} | null>(null);
+    const [rankLoading, setRankLoading] = useState(false);
 
     const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null);
     const [activeTest, setActiveTest] = useState<{ topic: Topic, difficulty: 'Kolay' | 'Orta' | 'Zor', testIndex: number } | null>(null);
@@ -551,38 +550,64 @@ function QuestionBankCoursePageComponent() {
 
     useEffect(() => {
         if (!user?.uid || !courseId) return;
+        const cacheKey = `soru_bankasi_course_page_v1_${user.uid}_${courseId}`;
+        try {
+            const raw = sessionStorage.getItem(cacheKey);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && Date.now() - Number(parsed.at || 0) < 2 * 60 * 1000 && parsed.course) {
+                    setCourse(parsed.course);
+                    setTopicProgress(parsed.progress || {});
+                    setTestCounts(parsed.testCounts || {});
+                    setIsLoading(false);
+                    return;
+                }
+            }
+        } catch {}
+
         const fetchInitialData = async () => {
             setIsLoading(true);
             try {
-                const [courseResult, progressResult, rankResult] = await Promise.all([
-                    getCourseForSoruBankasi(courseId),
-                    getQuestionBankProgress(courseId, user.uid),
-                    user.class ? getCourseLeaderboard(courseId, user.class, user.uid) : Promise.resolve(null)
-                ]);
-                if (!courseResult.course) {
-                    setLoadError(courseResult.error || 'Ders bulunamadı.');
+                // Tek sunucu çağrısı: ders + ilerleme + soru sayıları (0 istemci Firestore okuması)
+                const result = await getSoruBankasiCoursePageAction(courseId, user.uid);
+                if (!result.success || !result.course) {
+                    setLoadError(result.error || 'Ders bulunamadı.');
                     return;
                 }
-                setCourse(courseResult.course);
-                setTopicProgress(progressResult);
-                if (rankResult) setClassRank({ rank: rankResult.rank, total: rankResult.total });
-
-                const allTopics = courseResult.course.units?.flatMap(u => u.topics || []) || [];
-                const counts = await Promise.all(allTopics.map(t => getQuestionCounts(t.id)));
-
-                const newCounts: any = {};
-                allTopics.forEach((t, i) => {
-                    const c = counts[i];
-                    newCounts[t.id] = c ? { easy: c.easy || 0, medium: c.medium || 0, hard: c.hard || 0 } : { easy: 0, medium: 0, hard: 0 };
-                });
-                setTestCounts(newCounts);
+                const nextCourse = result.course;
+                const nextProgress = result.progress || {};
+                const nextCounts = result.testCounts || {};
+                setCourse(nextCourse);
+                setTopicProgress(nextProgress);
+                setTestCounts(nextCounts);
+                try {
+                    sessionStorage.setItem(cacheKey, JSON.stringify({
+                        at: Date.now(),
+                        course: nextCourse,
+                        progress: nextProgress,
+                        testCounts: nextCounts,
+                    }));
+                } catch {}
             } catch (e: any) {
                 console.error(e);
                 setLoadError('Ders bilgileri yüklenirken bir hata oluştu.');
             } finally { setIsLoading(false); }
         };
         fetchInitialData();
-    }, [user, courseId]);
+    }, [user?.uid, courseId]);
+
+    // Sınıf sıralaması yalnızca kullanıcı istediğinde yüklenir (gereksiz toplu okuma yapılmaz)
+    const handleLoadRank = useCallback(async () => {
+        if (!user?.uid || !user?.class || !courseId || rankLoading) return;
+        setRankLoading(true);
+        try {
+            const rankResult = await getCourseLeaderboard(courseId, user.class, user.uid);
+            if (rankResult && !rankResult.error) {
+                setClassRank({ rank: rankResult.rank, total: rankResult.total });
+            }
+        } catch {}
+        finally { setRankLoading(false); }
+    }, [user?.uid, user?.class, courseId, rankLoading]);
 
     const sortedUnits = useMemo(() => {
         if (!course?.units) return [];
@@ -791,16 +816,26 @@ function QuestionBankCoursePageComponent() {
             return { success: false, error: saveResult.error || 'İlerleme kaydedilemedi. Lütfen tekrar dene.' };
         }
 
-        setTopicProgress(prev => ({
-            ...prev,
+        const nextProgress = {
+            ...topicProgress,
             [activeTest.topic.id]: {
-                ...(prev[activeTest.topic.id] || {}),
+                ...(topicProgress[activeTest.topic.id] || {}),
                 [difficultyMap[difficulty]]: {
-                    ...(prev[activeTest.topic.id]?.[difficultyMap[difficulty]] || {}),
+                    ...(topicProgress[activeTest.topic.id]?.[difficultyMap[difficulty]] || {}),
                     [testIndex]: result
                 }
             }
-        }));
+        } as QuestionBankProgress;
+        setTopicProgress(nextProgress);
+        try {
+            const cacheKey = `soru_bankasi_course_page_v1_${user.uid}_${courseId}`;
+            sessionStorage.setItem(cacheKey, JSON.stringify({
+                at: Date.now(),
+                course,
+                progress: nextProgress,
+                testCounts,
+            }));
+        } catch {}
 
         if (isTopicCompletedNow) {
             playSound('win');
@@ -884,12 +919,27 @@ function QuestionBankCoursePageComponent() {
                         <h1 className="text-sm sm:text-lg font-headline font-black text-slate-900 truncate">
                             {course?.title || 'Yükleniyor...'}
                         </h1>
-                        {classRank && (
-                            <div className="flex items-center gap-1 mt-0.5">
+                        {classRank ? (
+                            <button
+                                type="button"
+                                onClick={handleLoadRank}
+                                className="flex items-center gap-1 mt-0.5 hover:opacity-80 transition-opacity touch-manipulation"
+                                title="Sınıf sıralamasını yenile"
+                            >
                                 <Trophy className="w-3 h-3 text-amber-500 shrink-0" />
                                 <span className="text-[11px] font-bold text-amber-600 truncate">Sınıf Sıralaması: #{classRank.rank}</span>
-                            </div>
-                        )}
+                            </button>
+                        ) : user?.class ? (
+                            <button
+                                type="button"
+                                onClick={handleLoadRank}
+                                disabled={rankLoading}
+                                className="flex items-center gap-1 mt-0.5 text-[11px] font-bold text-amber-600 hover:text-amber-700 disabled:opacity-60 transition-colors touch-manipulation"
+                            >
+                                {rankLoading ? <Loader2 className="w-3 h-3 animate-spin shrink-0" /> : <Trophy className="w-3 h-3 text-amber-500 shrink-0" />}
+                                <span className="truncate">{rankLoading ? 'Sıralama yükleniyor...' : 'Sınıf sıralamamı gör'}</span>
+                            </button>
+                        ) : null}
                     </div>
                     <div className="flex items-center gap-1.5 bg-amber-50 border-2 border-amber-200 rounded-xl px-2.5 sm:px-3 py-1.5 shrink-0">
                         <Star className="w-3.5 h-3.5 text-amber-500 fill-amber-400 shrink-0" />

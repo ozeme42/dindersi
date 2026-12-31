@@ -6,10 +6,15 @@ import { getAdminDb } from '@/lib/firebase-admin';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
 import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
-import { ensureContainerCurriculumFresh, recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+import {
+    ensureContainerCurriculumFresh,
+    isStaticCurriculumSyncHealthy,
+    readCurriculumJsonCached,
+    readCurriculumManifestCached,
+    readCurriculumTextCached,
+    recordCurriculumUpdate,
+} from '@/lib/live-curriculum-sync';
 import { normalizeConcept } from '@/lib/concept-utils';
-import { db as clientDb } from '@/lib/firebase';
-import { collection, doc, getDoc, getDocs, query, setDoc, where } from 'firebase/firestore';
 
 export { normalizeConcept };
 
@@ -381,30 +386,28 @@ async function writeTopicStudioToFirestore(params: {
             return true;
         }
     } catch (adminErr) {
-        console.warn('Admin SDK Firestore sync warning, trying client fallback:', adminErr);
-    }
-
-    try {
-        if (courseId && unitId) {
-            const topicPayload: Record<string, any> = {
-                writingContent,
-                hasYazilacaklarContent,
-            };
-            if (typeof sourceText === 'string') {
-                topicPayload.sourceText = sourceText.trim();
-            }
-            await setDoc(doc(clientDb, 'courses', courseId, 'units', unitId, 'topics', topicId), topicPayload, { merge: true });
-            return true;
-        }
-    } catch (clientErr) {
-        console.warn('Client SDK writingContent fallback warning:', clientErr);
+        console.warn('Admin SDK Firestore sync warning:', adminErr);
     }
 
     return false;
 }
 
+const LIVE_TOPIC_YAZILACAKLAR_CACHE_TTL_MS = 5 * 60_000;
+const liveTopicYazilacaklarCache = new Map<string, { at: number; data: LiveTopicYazilacaklarResult }>();
+const LOAD_ALL_YAZILACAKLAR_CACHE_TTL_MS = 60_000;
+let loadAllYazilacaklarCache: {
+    at: number;
+    data: { success: boolean; items: YazilacaklarTopicItem[]; error?: string };
+} | null = null;
+
 async function invalidateStudioCaches() {
+    liveTopicYazilacaklarCache.clear();
+    loadAllYazilacaklarCache = null;
     await invalidateAllCurriculumCaches();
+}
+
+export async function clearLiveTopicYazilacaklarCache(): Promise<void> {
+    liveTopicYazilacaklarCache.clear();
 }
 
 const formatCourseTitle = (title: string): string => {
@@ -443,6 +446,9 @@ const formatCourseTitle = (title: string): string => {
  * edits are never masked by stale baked JSON files, while local files also stay usable offline.
  */
 export async function loadAllYazilacaklarData(): Promise<{ success: boolean; items: YazilacaklarTopicItem[]; error?: string }> {
+    if (loadAllYazilacaklarCache && Date.now() - loadAllYazilacaklarCache.at < LOAD_ALL_YAZILACAKLAR_CACHE_TTL_MS) {
+        return loadAllYazilacaklarCache.data;
+    }
     try {
         await ensureContainerCurriculumFresh();
         await Promise.all([
@@ -498,7 +504,9 @@ export async function loadAllYazilacaklarData(): Promise<{ success: boolean; ite
 
         try {
             const adminDb = getAdminDb();
-            if (adminDb) {
+            // Statik-first: senkronizasyon dosyalara yazabiliyorsa yerel dosyalar günceldir;
+            // tam koleksiyon taraması yapılmaz (0 Firestore okuması).
+            if (adminDb && !isStaticCurriculumSyncHealthy()) {
                 const [topicsSnap, actSnap] = await Promise.all([
                     adminDb.collectionGroup('topics').select('writingContent', 'sourceText', 'updatedAt').get(),
                     adminDb.collection('activityItems').select('topicId', 'type', 'content', 'createdAt', 'updatedAt').get(),
@@ -713,7 +721,9 @@ export async function loadAllYazilacaklarData(): Promise<{ success: boolean; ite
             }
         }
 
-        return { success: true, items };
+        const result = { success: true, items };
+        loadAllYazilacaklarCache = { at: Date.now(), data: result };
+        return result;
     } catch (error: any) {
         console.error('loadAllYazilacaklarData error:', error);
         return { success: false, items: [], error: error.message || 'Veriler yüklenirken hata oluştu.' };
@@ -996,15 +1006,7 @@ export async function syncCentralStudioBidirectionalAction(): Promise<{
     }
 }
 
-/**
- * Reads a single topic's freshest Kavram & Notlar data by comparing local files
- * and live Firestore `writingContent.updatedAt` (with fallback to `activityItems`).
- */
-export async function getLiveTopicYazilacaklarAction(params: {
-    courseId?: string;
-    unitId?: string;
-    topicId: string;
-}): Promise<{
+export interface LiveTopicYazilacaklarResult {
     success: boolean;
     title?: string;
     concepts: string[];
@@ -1015,41 +1017,67 @@ export async function getLiveTopicYazilacaklarAction(params: {
     sourceText?: string;
     updatedAt?: string;
     source: 'live' | 'static' | 'empty';
-}> {
-    const emptyRes = {
+}
+
+/**
+ * Reads a single topic's freshest Kavram & Notlar data by comparing local files
+ * and live Firestore `writingContent.updatedAt` (with fallback to `activityItems`).
+ *
+ * Data-saving behavior:
+ * - Results are cached in-memory for a short TTL (cleared on studio saves/syncs).
+ * - On writable hosts where static curriculum files are kept in sync, the static
+ *   files are authoritative and Firestore is not read at all.
+ * - On read-only hosts (static files cannot be updated) live Firestore is read and
+ *   compared by timestamp, as before.
+ */
+export async function getLiveTopicYazilacaklarAction(params: {
+    courseId?: string;
+    unitId?: string;
+    topicId: string;
+}): Promise<LiveTopicYazilacaklarResult> {
+    const emptyRes: LiveTopicYazilacaklarResult = {
         success: true,
         concepts: [],
         conceptDefinitions: [],
         notes: [],
         activitySentences: [],
-        source: 'empty' as const,
+        source: 'empty',
     };
     const topicId = String(params.topicId || '').trim();
     if (!topicId) return emptyRes;
 
+    const cacheKey = `${params.courseId || ''}|${params.unitId || ''}|${topicId}`;
+    const cached = liveTopicYazilacaklarCache.get(cacheKey);
+    if (cached && Date.now() - cached.at < LIVE_TOPIC_YAZILACAKLAR_CACHE_TTL_MS) {
+        return cached.data;
+    }
+
     try {
+        await ensureContainerCurriculumFresh().catch(() => false);
+
         let { courseId, unitId } = params;
         let topicTitle = '';
 
         try {
-            const manifest = JSON.parse(await fs.readFile(MANIFEST_PATH, 'utf-8'));
-            const resolved = resolveCourseUnitFromManifest(manifest, topicId);
-            if (!courseId && resolved.courseId) courseId = resolved.courseId;
-            if (!unitId && resolved.unitId) unitId = resolved.unitId;
-            if (resolved.title) topicTitle = resolved.title;
+            const manifest = await readCurriculumManifestCached();
+            if (manifest) {
+                const resolved = resolveCourseUnitFromManifest(manifest, topicId);
+                if (!courseId && resolved.courseId) courseId = resolved.courseId;
+                if (!unitId && resolved.unitId) unitId = resolved.unitId;
+                if (resolved.title) topicTitle = resolved.title;
+            }
         } catch {}
 
-        // 1. Static read
-        let localJson: any = null;
-        let actJson: any[] = [];
-        let localHtml = '';
-        let localSourceText = '';
-        await Promise.all([
-            fs.readFile(path.join(YAZILACAKLAR_DIR, `${topicId}.json`), 'utf-8').then(r => { localJson = JSON.parse(r); }).catch(() => {}),
-            fs.readFile(path.join(ACTIVITIES_DIR, `${topicId}.json`), 'utf-8').then(r => { const p = JSON.parse(r); if (Array.isArray(p)) actJson = p; }).catch(() => {}),
-            fs.readFile(path.join(OZETLER_DIR, `${topicId}.html`), 'utf-8').then(r => { localHtml = r; }).catch(() => {}),
-            fs.readFile(SOURCE_TEXTS_PATH, 'utf-8').then(r => { localSourceText = JSON.parse(r)?.topics?.[topicId] || ''; }).catch(() => {}),
+        // 1. Static read (mtime-cached: 0ms in steady state)
+        const [localJson, actRaw, localHtmlRaw, sourceTexts] = await Promise.all([
+            readCurriculumJsonCached<any>(`yazilacaklar/${topicId}.json`),
+            readCurriculumJsonCached<any>(`activities/${topicId}.json`),
+            readCurriculumTextCached(`ozetler/${topicId}.html`),
+            readCurriculumJsonCached<{ topics?: Record<string, string> }>('source-texts.json'),
         ]);
+        const actJson: any[] = Array.isArray(actRaw) ? actRaw : [];
+        const localHtml = localHtmlRaw || '';
+        const localSourceText = sourceTexts?.topics?.[topicId] || '';
 
         let localUpdatedAtMs = parseIsoMillis(localJson?.updatedAt);
         for (const it of actJson) {
@@ -1074,31 +1102,56 @@ export async function getLiveTopicYazilacaklarAction(params: {
         });
         const staticHasData = staticDeduped.concepts.length > 0 || staticDeduped.conceptDefinitions.length > 0 || staticDeduped.notes.length > 0 || staticDeduped.activitySentences.length > 0;
 
-        // 2. Live Firestore read (Admin SDK preferred, client fallback)
+        // Static files are fresh after `ensureContainerCurriculumFresh()` on hosts where
+        // the delta sync can write to disk. Skip Firestore entirely in that case.
+        if (staticHasData && isStaticCurriculumSyncHealthy()) {
+            const result: LiveTopicYazilacaklarResult = {
+                success: true,
+                title: topicTitle || localJson?.title || undefined,
+                concepts: staticDeduped.concepts,
+                conceptDefinitions: staticDeduped.conceptDefinitions,
+                notes: staticDeduped.notes,
+                activitySentences: staticDeduped.activitySentences,
+                htmlContent: localHtml || undefined,
+                sourceText: localSourceText || undefined,
+                updatedAt: localJson?.updatedAt || (localUpdatedAtMs ? new Date(localUpdatedAtMs).toISOString() : undefined),
+                source: 'static',
+            };
+            liveTopicYazilacaklarCache.set(cacheKey, { at: Date.now(), data: result });
+            return result;
+        }
+
+        // 2. Live Firestore read (Admin SDK only)
         let liveTopicData: any = null;
         let liveActItems: any[] = [];
         try {
             const adminDb = getAdminDb();
-            if (adminDb && courseId && unitId) {
-                const snap = await adminDb.collection('courses').doc(courseId).collection('units').doc(unitId).collection('topics').doc(topicId).get();
-                if (snap.exists) liveTopicData = snap.data();
+            if (adminDb) {
+                if (courseId && unitId) {
+                    const snap = await adminDb
+                        .collection('courses')
+                        .doc(courseId)
+                        .collection('units')
+                        .doc(unitId)
+                        .collection('topics')
+                        .doc(topicId)
+                        .get();
+                    if (snap.exists) liveTopicData = snap.data();
+                }
+                if (!liveTopicData) {
+                    const rootSnap = await adminDb.collection('topics').doc(topicId).get();
+                    if (rootSnap.exists) liveTopicData = rootSnap.data();
+                }
                 if (!liveTopicData?.writingContent) {
-                    const actSnap = await adminDb.collection('activityItems').where('topicId', '==', topicId).get();
+                    const actSnap = await adminDb
+                        .collection('activityItems')
+                        .where('topicId', '==', topicId)
+                        .select('type', 'content', 'updatedAt', 'createdAt')
+                        .get();
                     liveActItems = actSnap.docs.map(d => d.data());
                 }
             }
-        } catch {
-            try {
-                if (courseId && unitId) {
-                    const snap = await getDoc(doc(clientDb, 'courses', courseId, 'units', unitId, 'topics', topicId));
-                    if (snap.exists()) liveTopicData = snap.data();
-                }
-                if (!liveTopicData?.writingContent) {
-                    const actSnap = await getDocs(query(collection(clientDb, 'activityItems'), where('topicId', '==', topicId)));
-                    liveActItems = actSnap.docs.map(d => d.data());
-                }
-            } catch {}
-        }
+        } catch {}
 
         if (liveTopicData?.title && !topicTitle) {
             topicTitle = String(liveTopicData.title);
@@ -1148,7 +1201,7 @@ export async function getLiveTopicYazilacaklarAction(params: {
             ? (liveWc?.updatedAt || (liveUpdatedAtMs ? new Date(liveUpdatedAtMs).toISOString() : undefined))
             : (localJson?.updatedAt || (localUpdatedAtMs ? new Date(localUpdatedAtMs).toISOString() : undefined));
 
-        return {
+        const result: LiveTopicYazilacaklarResult = {
             success: true,
             title: topicTitle || undefined,
             concepts: chosen.concepts,
@@ -1160,6 +1213,12 @@ export async function getLiveTopicYazilacaklarAction(params: {
             updatedAt,
             source: chosenSource,
         };
+        // Cache only when data exists; empty/missing topics should re-check cheaply.
+        // (Static-miss on writable host retries Firestore, but the empty case is rare.)
+        if (chosenSource !== 'empty') {
+            liveTopicYazilacaklarCache.set(cacheKey, { at: Date.now(), data: result });
+        }
+        return result;
     } catch (error: any) {
         console.warn('getLiveTopicYazilacaklarAction warning:', error);
         return emptyRes;
