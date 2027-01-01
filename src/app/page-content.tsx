@@ -134,7 +134,7 @@ export const SiteFooter = () => {
             </Link>
 
             <a 
-                href="https://storage.googleapis.com/tamuyum.firebasestorage.app/downloads/dindersiatolyesi.apk?v=2.1.0-20270101"
+                href="https://storage.googleapis.com/tamuyum.firebasestorage.app/downloads/dindersiatolyesi.apk?v=2.1.0-20270101-2"
                 download="dindersiatolyesi-v2.1.0.apk"
                 className="group flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-100 hover:border-indigo-300 hover:bg-emerald-100 transition-all duration-300 shadow-sm focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:outline-none"
                 title="Android Uygulamasını İndir (APK v2.1.0)"
