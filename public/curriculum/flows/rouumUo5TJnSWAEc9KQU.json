@@ -105,7 +105,12 @@
     "type": "content",
     "title": "1. İhlas Suresi: Arapça Metni, Okunuşu ve Anlamı",
     "content": "<ul><li><strong>Kimlik:</strong> Mekke'de inmiştir, 112. suredir ve <strong>4 ayettir</strong>. 'İhlas' içtenlik, dini yalnız Allah'a has kılmak demektir.</li><li><strong>Arapça Metin & Okunuş:</strong><br/>1) <mark>قُلْ هُوَ اللّٰهُ أَحَدٌ</mark> (Kul hüvellâhü ehad) — De ki: O, Allah'tır, bir tektir.<br/>2) <mark>اَللّٰهُ الصَّمَدُ</mark> (Allâhü's-samed) — Allah Samed'dir (her şey O'na muhtaçtır).<br/>3) <mark>لَمْ يَلِدْ وَلَمْ يُولَدْ</mark> (Lem yelid ve lem yûled) — Doğurmamış ve doğurulmamıştır.<br/>4) <mark>وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ</mark> (Ve lem yekün lehû küfüven ehad) — Hiçbir şey O'na denk değildir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s8-1-ihlas-kimlik.jpg",
+      "/uploads/lesson-images/5-4-4/s8-2-ihlas-ayetler.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -163,7 +168,12 @@
     "type": "content",
     "title": "2. Kevser Suresi: Arapça Metni, Okunuşu ve Anlamı",
     "content": "<ul><li><strong>Kimlik:</strong> Mekke'de inmiştir, 108. suredir ve <strong>3 ayetiyle Kur'an'ın en kısa suresidir</strong>. Kevser, bitmez tükenmez hayır ve cennetteki Kevser havuzu/ırmağıdır.</li><li><strong>Arapça Metin & Okunuş:</strong><br/>1) <mark>إِنَّٓا أَعْطَيْنَاكَ الْكَوْثَرَ</mark> (İnnâ a'taynâke'l-kevser) — Şüphesiz biz sana Kevser'i verdik.<br/>2) <mark>فَصَلِّ لِرَبِّكَ وَانْحَرْ</mark> (Fesalli lirabbike venhar) — Öyleyse Rabbin için namaz kıl ve kurban kes.<br/>3) <mark>إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ</mark> (İnne şânieke hüve'l-ebter) — Asıl soyu kesik olan, sana buğzedendir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s10-1-kevser-kimlik.jpg",
+      "/uploads/lesson-images/5-4-4/s10-2-kevser-ayetler.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -196,7 +206,12 @@
     "type": "content",
     "title": "3. Tecvit Dikkat Noktaları ve Günlük Hayat Mesajları",
     "content": "<ul><li><strong>Tecvit Uygulaması:</strong> <mark>إِنَّٓا أَعْطَيْنَاكَ</mark> (Medd-i Munfasıl), <mark>قُلْ هُوَ اللّٰهُ</mark> (kalın Lafzatullah), <mark>أَحَدٌ / الصَّمَدُ / يَلِدْ</mark> duraklarında kalkale harfi (د) vurgulu seslendirilir.</li><li><strong>Mesaj:</strong> İhlas Suresi saf tevhit inancını; Kevser Suresi ise Allah'ın nimetlerine şükür olarak ibadette (namaz ve kurban) ihlaslı olmayı öğretir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s12-1-tecvit.jpg",
+      "/uploads/lesson-images/5-4-4/s12-2-ihlas-kulluk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

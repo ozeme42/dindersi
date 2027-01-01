@@ -52,7 +52,12 @@
   {
     "type": "content",
     "title": "Ahlaki Gelişim ve Sabır",
-    "content": "Oruç ibadeti, kişiye sabır ve irade kontrolü yeteneği kazandırarak, olumsuz durumlar karşısında duygu ve düşüncelerini yönetme becerisini geliştirir. Hz Peygamber'in \"Oruç sabrın yarısıdır\" hadisi, orucun bu ahlaki yönünü vurgulamaktadır."
+    "content": "Oruç ibadeti, kişiye sabır ve irade kontrolü yeteneği kazandırarak, olumsuz durumlar karşısında duygu ve düşüncelerini yönetme becerisini geliştirir. Hz Peygamber'in \"Oruç sabrın yarısıdır\" hadisi, orucun bu ahlaki yönünü vurgulamaktadır.",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s7-1-irade-ve-sabir.jpg",
+      "/uploads/lesson-images/6-2-3/s7-2-sabr-yarisi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "clozeParagraph",
@@ -84,7 +89,12 @@
   {
     "type": "content",
     "title": "Paylaşma ve Dayanışma",
-    "content": "Ramazan ayında verilen iftar davetleri, fitre ve sadakalar gibi uygulamalar, toplumda yardımseverlik, cömertlik ve dayanışma duygularını güçlendirir. Oruç tutan kişi, aç kimselerin halinden daha iyi anlayarak bencillik ve kibirden uzak durur, elindeki nimetleri başkalarıyla paylaşma bilinci kazanır."
+    "content": "Ramazan ayında verilen iftar davetleri, fitre ve sadakalar gibi uygulamalar, toplumda yardımseverlik, cömertlik ve dayanışma duygularını güçlendirir. Oruç tutan kişi, aç kimselerin halinden daha iyi anlayarak bencillik ve kibirden uzak durur, elindeki nimetleri başkalarıyla paylaşma bilinci kazanır.",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s9-1-iftar-fitre-sadaka.jpg",
+      "/uploads/lesson-images/6-2-3/s9-2-halden-anlama-paylasma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "questions": [
@@ -120,7 +130,12 @@
   {
     "type": "content",
     "title": "Sağlık Faydaları",
-    "content": "Oruç, insan vücudunun yenilenmesine katkıda bulunarak hücrelerin onarılmasını sağlar ve hastalıklara karşı direnci artırır. Ayrıca, beslenme alışkanlıklarının belirli bir düzene girmesine yardımcı olur, bu da genel sağlığa olumlu etki yapar."
+    "content": "Oruç, insan vücudunun yenilenmesine katkıda bulunarak hücrelerin onarılmasını sağlar ve hastalıklara karşı direnci artırır. Ayrıca, beslenme alışkanlıklarının belirli bir düzene girmesine yardımcı olur, bu da genel sağlığa olumlu etki yapar.",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s11-1-beden-yenilenmesi.jpg",
+      "/uploads/lesson-images/6-2-3/s11-2-duzenli-beslenme.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "gameTemplate": "kutuyu-ac",
@@ -166,7 +181,12 @@
   {
     "type": "content",
     "content": "Ramazan ayındaki oruçlar, mukabeleler, teravih namazları ve tövbeler bireyi manevi yönden temizler, günahlarından arınmasına vesile olur. Bu durum, Allah'ın rızasını kazanmaya yardımcı olurken, hem bireysel hem de toplumsal huzur ve mutluluğa katkıda bulunur.",
-    "title": "Manevi Arınma ve Huzur"
+    "title": "Manevi Arınma ve Huzur",
+    "images": [
+      "/uploads/lesson-images/6-2-3/s13-1-manevi-arinma.jpg",
+      "/uploads/lesson-images/6-2-3/s13-2-bireysel-toplumsal-huzur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "timeLimit": 30,

@@ -112,7 +112,14 @@
     "type": "content",
     "title": "1. Doğru Sözlü Olmak",
     "content": "<ul><li>Ahlak, insanın iyi veya kötü huylarının ve iradeli davranışlarının bütünüdür.</li><li><mark>Doğruluk</mark>; söz, davranış ve niyet bakımından dürüstlükten yana olmaktır.</li><li>Dostluklar <mark>güven</mark> üzerine kurulur ve doğru sözlülük toplumda değer kazandırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s11-1-ahlak-dogruluk.jpg",
+      "/uploads/lesson-images/6-3-1/s11-2-durustluk-iyilik.jpg",
+      "/uploads/lesson-images/6-3-1/s11-3-guven-adalet-samimiyet.jpg",
+      "/uploads/lesson-images/6-3-1/s13-1-guveni-zedelemek.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -159,7 +166,14 @@
     "type": "content",
     "title": "2. Merhametli Olmak",
     "content": "<ul><li>Merhamet; şefkat gösterme, acıma, affetme ve bağışlama anlamlarına gelir.</li><li>Bütün varlıklara sevgiyle yaklaşmak merhametin temelini oluşturur.</li><li>Canlıların acıları karşısında duyarlı olmak vicdani bir sorumluluktur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s3-1-merhamet-sefkat-affetme.jpg",
+      "/uploads/lesson-images/6-3-2/s3-2-yaratilanlari-sevme.jpg",
+      "/uploads/lesson-images/6-3-2/s3-3-sevgi-sefkat-vicdan.jpg",
+      "/uploads/lesson-images/6-3-2/s3-4-canlilara-duyarlilik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -192,13 +206,27 @@
     "type": "content",
     "title": "3. Adap ve Nezaket Kurallarına Uymak",
     "content": "<ul><li>Adap, bir toplumda kural hâlini almış iyi ve güzel davranışlar demektir.</li><li><mark>Nezaket</mark>, insanlara kibar ve saygılı davranmayı gerektiren ince davranışlardır.</li><li>Teşekkür etmek, selam vermek ve özür dilemek nezaket kurallarındandır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s11-1-nezaket-ince-davranis.jpg",
+      "/uploads/lesson-images/6-3-3/s11-2-adap-guzel-davranis.jpg",
+      "/uploads/lesson-images/6-3-3/s11-3-toplumsal-huzur.jpg",
+      "/uploads/lesson-images/6-3-3/s13-1-selam-iyi-niyet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Vatanımızı Sevmek",
     "content": "<ul><li>Vatan, bir milletin hâkim güç olarak yaşadığı sınırları belli toprak parçasıdır.</li><li>Vatanını korumak ve bağımsızlık için mücadele etmek dinimizin emirlerindendir.</li><li>Vatan savunmasında hayatını kaybeden müminlere <mark>şehit</mark> denir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-4/s11-1-vatan-kutsal-toprak.jpg",
+      "/uploads/lesson-images/6-3-4/s11-2-millet-birligi.jpg",
+      "/uploads/lesson-images/6-3-4/s11-3-gecmis-ve-gelecek.jpg",
+      "/uploads/lesson-images/6-3-4/s13-1-vatan-koruma-gorevi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

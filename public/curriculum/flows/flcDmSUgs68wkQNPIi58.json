@@ -137,7 +137,13 @@
     "type": "content",
     "title": "1. Doğruluk ve Önemi",
     "content": "<ul><li>Ahlak, insanın iyi veya kötü vasıflandırılmasına yol açan manevi niteliklerin bütünüdür.</li><li><mark>Doğruluk</mark>; söz, davranış ve niyet bakımından dürüstlük ve iyilikten yana olmaktır.</li><li>İnsan ilişkilerinde güven, adalet ve samimiyet erdemlerini besler.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s11-1-ahlak-dogruluk.jpg",
+      "/uploads/lesson-images/6-3-1/s11-2-durustluk-iyilik.jpg",
+      "/uploads/lesson-images/6-3-1/s11-3-guven-adalet-samimiyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -184,7 +190,13 @@
     "type": "content",
     "title": "2. Yalanın Olumsuz Sonuçları",
     "content": "<ul><li>Yalan söylemek, bireysel ve toplumsal sorunlara yol açar ve güveni zedeler.</li><li>Yalan, insanların birbirine düşmanlık beslemesine ve sosyal barışın bozulmasına sebep olur.</li><li>Doğru sözlü insan kalbe huzur verirken, yalan şüphe ve huzursuzluk yaratır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s13-1-guveni-zedelemek.jpg",
+      "/uploads/lesson-images/6-3-1/s13-2-sosyal-baris-bozulma.jpg",
+      "/uploads/lesson-images/6-3-1/s13-3-kalbe-huzur-suphe.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -217,7 +229,13 @@
     "type": "content",
     "title": "3. Peygamberimizin Örnekliği",
     "content": "<ul><li>Hz. Peygamber hayatı boyunca dürüstlüğü ilke edinmiş ve <mark>el-emin</mark> lakabıyla anılmıştır.</li><li>Peygamberimiz doğruluğun iyiliğe ve cennete götürdüğünü müjdelemiştir.</li><li>Kur'an-ı Kerim, Müslümanları doğru sözlü olmaya ve adaleti titizlikle ayakta tutmaya çağırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s15-1-el-emin-lakabi.jpg",
+      "/uploads/lesson-images/6-3-1/s15-2-iyilige-cennete.jpg",
+      "/uploads/lesson-images/6-3-1/s15-3-adaleti-ayakta-tutma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

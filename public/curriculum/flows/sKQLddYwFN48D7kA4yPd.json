@@ -41,7 +41,13 @@
   {
     "content": "<ul><li>Felak Suresi, Kuran-ı Kerim'in 113.suresidir.</li><li>Mekke'de inmiştir ve 5 ayetten oluşur.</li><li>'Felak', 'yarılma, çatlama, şafak sökmesi' anlamlarına gelir.</li></ul>",
     "title": "Felak Suresi'ne Giriş",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-4/s6-1-yuz-on-ucuncu-sure.jpg",
+      "/uploads/lesson-images/6-1-4/s6-2-mekke-bes-ayet.jpg",
+      "/uploads/lesson-images/6-1-4/s6-3-felak-safak-sokmesi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "pdfSlide",
@@ -59,17 +65,35 @@
   {
     "title": "Sure'nin Konusu",
     "type": "content",
-    "content": "<ul><li>Felak Suresi, kötülüklerden Allah'a sığınmayı öğütler.</li><li>Gecenin, düğümlere üfüren büyücülerin, kıskançların ve yaratılmış diğer tüm kötülüklerin şerrinden Allah'a sığınılması gerektiği vurgulanır.</li></ul>"
+    "content": "<ul><li>Felak Suresi, kötülüklerden Allah'a sığınmayı öğütler.</li><li>Gecenin, düğümlere üfüren büyücülerin, kıskançların ve yaratılmış diğer tüm kötülüklerin şerrinden Allah'a sığınılması gerektiği vurgulanır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-4/s9-1-kotuluklerden-siginma.jpg",
+      "/uploads/lesson-images/6-1-4/s9-2-gece-haset-serrinden.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "FELAK SURESİ ANLAMI\n<ul><li>Rahmân ve Rahîm olan Allah’ın adıyla.</li>\n\n<li>1.De ki: ben, karanlığı yarıp sabahı ortaya çıkaran Rabbe sığınırım,</li>\n<li>2.Yarattığı şeylerin şerrinden,</li>\n<li>3.Karanlığı çöktüğü zaman gecenin şerrinden,</li>\n<li>4.Düğümlere üfleyenlerin şerrinden,</li>\n<li>5.Ve hased ettiği zaman hasedçinin şerrinden. (Allah’a sığınırım).</li></ul>\n",
     "type": "content",
-    "title": "Felak Suresi"
+    "title": "Felak Suresi",
+    "images": [
+      "/uploads/lesson-images/6-1-4/s10-1-besmele.jpg",
+      "/uploads/lesson-images/6-1-4/s10-2-sabahin-rabbine.jpg",
+      "/uploads/lesson-images/6-1-4/s10-3-yaratilan-serrinden.jpg",
+      "/uploads/lesson-images/6-1-4/s10-4-karanlik-gece-serrinden.jpg",
+      "/uploads/lesson-images/6-1-4/s10-5-dugum-ufleyenler.jpg",
+      "/uploads/lesson-images/6-1-4/s10-6-hasedcinin-serrinden.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Sure'nin Mesajları",
     "type": "content",
-    "content": "<ul><li>Felak Suresi, insanlara Allah'a güvenmeyi, kötülüklerden korunmak için O'na sığınmayı ve her türlü kötülüğün ancak Allah'ın izniyle gerçekleşebileceğini hatırlatır.</li></ul>"
+    "content": "<ul><li>Felak Suresi, insanlara Allah'a güvenmeyi, kötülüklerden korunmak için O'na sığınmayı ve her türlü kötülüğün ancak Allah'ın izniyle gerçekleşebileceğini hatırlatır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-4/s11-1-allaha-guven-korunma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "cards": [

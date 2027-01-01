@@ -137,7 +137,13 @@
     "type": "content",
     "title": "Kunut Kavramı ve Anlamı",
     "content": "<ul><li>Sözlükte <mark>itaat etmek</mark>, ibadet etmek ve ayakta durmak anlamlarına gelir.</li><li>Terim olarak namazda Allah'a (cc) sığınmak ve dua etmek demektir.</li><li>İnsanların zor zamanlarında Allah'tan yardım isteme biçimidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-5/s11-1-itaat-ibadet-ayakta.jpg",
+      "/uploads/lesson-images/6-3-5/s11-2-allaha-siginma-dua.jpg",
+      "/uploads/lesson-images/6-3-5/s11-3-zor-zamanda-yardim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -184,7 +190,13 @@
     "type": "content",
     "title": "Kunut Duaları Ne Zaman Okunur?",
     "content": "<ul><li>Yatsı namazının ardından kılınan <mark>vitir namazının</mark> son rekatında okunur.</li><li>Salgın hastalıklar, doğal afetler gibi zor durumlarda okunması tavsiye edilmiştir.</li><li>Allah'a (cc) bağışlanma dilemek için başvurulan bir dua yöntemidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-5/s13-1-vitir-son-rekat.jpg",
+      "/uploads/lesson-images/6-3-5/s13-2-afet-salgin-dua.jpg",
+      "/uploads/lesson-images/6-3-5/s13-3-bagislanma-dileme.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -217,7 +229,13 @@
     "type": "content",
     "title": "Kunut Dualarının İçeriği",
     "content": "<ul><li>Allah'tan yardım istemeyi ve günahların affını dilemeyi içerir.</li><li>Sadece Allah'a kulluk etmeyi ve O'na güvenmeyi ifade eder.</li><li>Nimetlerin O'ndan geldiğini bilerek şükretmeyi vurgular.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-5/s15-1-yardim-ve-af.jpg",
+      "/uploads/lesson-images/6-3-5/s15-2-kulluk-ve-guven.jpg",
+      "/uploads/lesson-images/6-3-5/s15-3-nimet-ve-sukur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

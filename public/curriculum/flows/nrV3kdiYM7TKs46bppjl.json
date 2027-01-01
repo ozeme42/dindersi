@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Hz. Muhammed’in (sav) Soyu ve Ailesi",
     "content": "<ul><li>Peygamberimizin soyu Hz. İbrahim’in oğlu <mark>Hz. İsmail’e</mark> dayanmaktadır.</li><li>Ailesi Mekke’nin önde gelen kabilelerinden <mark>Kureyş</mark> kabilesine mensuptur.</li><li>Dedesi <mark>Abdülmuttalib</mark> kabilenin saygın bir reisiydi.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s8-1-hz-ismail-soyu.jpg",
+      "/uploads/lesson-images/6-4-2/s8-2-kureys-kabilesi.jpg",
+      "/uploads/lesson-images/6-4-2/s8-3-abdulmuttalib.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Doğumu ve Çocukluk Yılları",
     "content": "<ul><li>Miladi 20 Nisan 571’de <mark>Mekke</mark> şehrinde dünyaya gelmiştir.</li><li>Babası <mark>Abdullah</mark> o doğmadan önce, annesi <mark>Amine</mark> ise altı yaşındayken vefat etmiştir.</li><li>Sütannesi <mark>Halime’nin</mark> yanında dört yaşına kadar kalmış ve bereketli bir çocukluk geçirmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s10-1-dogum-571-mekke.jpg",
+      "/uploads/lesson-images/6-4-2/s10-2-abdullah-amine.jpg",
+      "/uploads/lesson-images/6-4-2/s10-3-halime-sutanne.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Dedesi ve Amcasının Himayesinde",
     "content": "<ul><li>Annesinin vefatından sonra dedesinin, dedesinin vefatından sonra ise amcası <mark>Ebu Talib’in</mark> yanında kalmıştır.</li><li>Amcasının yanında ticareti öğrenmiş ve <mark>çobanlık</mark> yaparak ailesine destek olmuştur.</li><li>Küçük yaşlardan itibaren dürüstlüğü ve <mark>güvenilirliği</mark> ile tanınmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s12-1-dede-ve-amca.jpg",
+      "/uploads/lesson-images/6-4-2/s12-2-ticaret-cobanlik.jpg",
+      "/uploads/lesson-images/6-4-2/s12-3-durustluk-guven.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Mekke'nin Konumu ve Coğrafi Yapısı",
     "content": "<ul><li>Hz. Muhammed (sav) Arap Yarımadası'nın Hicaz bölgesindeki <mark>Mekke</mark> şehrinde doğmuştur.</li><li>Yeryüzündeki ilk ibadet yeri olan <mark>Kâbe</mark> bu şehirde yer almaktadır.</li><li>Sıcak ve kurak iklimi nedeniyle tarıma elverişli olmayan Mekke'de geçim genellikle ticaret ve hayvancılığa dayanıyordu.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s8-1-hicaz-mekke.jpg",
+      "/uploads/lesson-images/6-4-1/s8-2-ilk-mabet-kabe.jpg",
+      "/uploads/lesson-images/6-4-1/s8-3-ticaret-hayvancilik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Cahiliye Dönemi ve İnanç Yapısı",
     "content": "<ul><li>Hz. Peygamber'in doğduğu döneme adalet ve eşitlikten uzak olması sebebiyle <mark>Cahiliye Dönemi</mark> denilmiştir.</li><li>Dinî hayatta en yaygın inanış taş ve ağaçtan yapılmış nesnelere tapılan <mark>putperestlik</mark> idi.</li><li>Putlara tapmak ve Allah'a ortak koşmak <mark>şirk</mark> olarak kabul edilirken, Hz. İbrahim'in tevhit inancını sürdürenlere <mark>Hanif</mark> denirdi.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s10-1-cahiliye-donemi.jpg",
+      "/uploads/lesson-images/6-4-1/s10-2-putperestlik.jpg",
+      "/uploads/lesson-images/6-4-1/s10-3-sirk-ve-hanif.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Siyasi, Sosyal ve Ekonomik Hayat",
     "content": "<ul><li>Toplum, merkezi bir otoriteden yoksun, kan bağına dayanan <mark>kabile</mark> sistemiyle yönetilirdi.</li><li>Çöllerde göçebe yaşayanlara <mark>Bedevi</mark>, yerleşik yaşayanlara ise hadari denmekteydi.</li><li>Kölelik yaygındı, kadınlara değer verilmezdi ve bu olumsuz zihniyet İslam'ın gelmesiyle ortadan kaldırılmaya başlandı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s12-1-kabile-sistemi.jpg",
+      "/uploads/lesson-images/6-4-1/s12-2-bedevi-hadari.jpg",
+      "/uploads/lesson-images/6-4-1/s12-3-islamin-degisimi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

@@ -105,7 +105,12 @@
     "type": "content",
     "title": "1. Cennet Müjdesi ve Hz. Adem Kıssası (Bakara 25-39)",
     "content": "<ul><li><strong>25. Ayet:</strong> <mark>وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ</mark> (Ve beşşirillezîne âmenû ve amilü's-sâlihâti) — İman edip salih amel işleyenler cennetle müjdelenir.</li><li><strong>30-31. Ayetler:</strong> <mark>إِنّ۪ي جَاعِلٌ فِي الْأَرْضِ خَل۪يفَةً</mark> (İnnî câilün fi'l-ardı halîfeten) ve <mark>وَعَلَّمَ اٰدَمَ الْأَسْمَٓاءَ كُلَّهَا</mark> — Allah'ın insana verdiği akıl, ilim ve sorumluluk anlatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s8-1-cennet-mujdesi.jpg",
+      "/uploads/lesson-images/5-4-2/s8-2-akil-ilim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -163,7 +168,12 @@
     "type": "content",
     "title": "2. İsrailoğulları'na Verilen Nimetler ve İmtihanlar (Bakara 40-74)",
     "content": "<ul><li><strong>Sabır ve Namaz (45. ayet):</strong> <mark>وَاسْتَع۪ينُوا بِالصَّبْرِ وَالصَّلٰوةِ</mark> (Veste'înû bi's-sabri ve's-salâti) — Zorluklarda sabır ve namazla Allah'tan yardım istenmesi öğütlenir.</li><li><strong>Ahde Vefa ve Doğruluk:</strong> İsrailoğulları'nın verdikleri sözleri unutmaları, hakkı gizlememeleri gerektiği (<mark>وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ</mark>) hatırlatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s10-1-sabir-namaz.jpg",
+      "/uploads/lesson-images/5-4-2/s10-2-ahde-vefa.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -196,7 +206,12 @@
     "type": "content",
     "title": "3. Toplumsal Ahit İlkeleri (Bakara 83) ve Okuma Kuralları",
     "content": "<ul><li><strong>83. Ayet İlkeleri:</strong> <mark>لَا تَعْبُدُونَ إِلَّا اللّٰهَ وَبِالْوَالِدَيْنِ إِحْسَانًا وَذِي الْقُرْبٰى وَالْيَتَامٰى وَالْمَسَاك۪ينِ وَقُولُوا لِلنَّاسِ حُسْنًا</mark> — Yalnız Allah'a kulluk, anne-babaya iyilik, akraba-yetim-yoksula destek ve insanlara güzel söz söylemek.</li><li><strong>Okuma Uygulaması:</strong> <mark>اَلْأَسْمَٓاءَ</mark> (Medd-i Muttasıl), <mark>اٰمَنُوا</mark> (okunmayan elif), <mark>إِلَّا اللّٰهَ</mark> (kalın Lafzatullah) ve <mark>لِلنَّاسِ</mark> (şemsiye + şedde).</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s12-1-iyilik-destek.jpg",
+      "/uploads/lesson-images/5-4-2/s12-2-okuma-kurallari.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

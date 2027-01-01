@@ -69,27 +69,61 @@
   {
     "content": "<ul><li>Allah'ın (cc) emir, yasak ve öğütlerini insanlara bildirmekle görevli elçilerdir.</li><li>Hz. Âdem, yeryüzündeki ilk insan ve ilk peygamberdir.</li><li>Peygamberler Allah’ın (cc) seçtiği elçilerdir. </li><li>Allah (cc) insanlara doğru yolu göstermeleri için farklı zamanlarda birçok peygamber görevlendirmiştir.</li><li> Bunlardan bazılarına da ilahi kitaplar göndermiştir.</li><li>“Peygamber” kelimesi, Farsça kökenli olup sözlükte “haber getiren” anlamına gelir.</li><li> Terim anlamı ise “Allah’ın (cc) emir, yasak ve öğütlerini insanlara bildirmekle görevli kişilerdir.</li><li> Peygamberlerin en önemli özelliği Allah’tan (cc) vahiy almalarıdır.</li></ul>",
     "title": "Peygamberlerin Görevi",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s11-1-elcilerin-gorevi.jpg",
+      "/uploads/lesson-images/6-1-1/s11-2-hz-adem-ilk.jpg",
+      "/uploads/lesson-images/6-1-1/s11-3-secilmis-elciler.jpg",
+      "/uploads/lesson-images/6-1-1/s11-4-farkli-zamanlar.jpg",
+      "/uploads/lesson-images/6-1-1/s11-5-ilahi-kitaplar.jpg",
+      "/uploads/lesson-images/6-1-1/s11-6-haber-getiren.jpg",
+      "/uploads/lesson-images/6-1-1/s11-7-terim-anlami.jpg",
+      "/uploads/lesson-images/6-1-1/s11-8-vahiy-almalari.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Peygamberler Allah'tan (cc) vahiy alırlar ve bu vahyi insanlara tebliğ ederler.</li><li>Vahiy, Allah'ın emir ve hükümlerini peygamberlere bildirmesi, tebliğ ise peygamberlerin bu vahyi insanlara iletmesidir. </li><li>Kur’an-ı Kerim’de peygamberler için “resul” ve “nebi” kavramları kullanılır. </li><li>Resul “elçi”, nebi ise “haberci” anlamına gelir.</li></ul>",
     "type": "content",
-    "title": "Vahiy ve Tebliğ"
+    "title": "Vahiy ve Tebliğ",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s12-1-vahiy-teblig.jpg",
+      "/uploads/lesson-images/6-1-1/s12-2-vahiy-iletme.jpg",
+      "/uploads/lesson-images/6-1-1/s12-3-resul-ve-nebi.jpg",
+      "/uploads/lesson-images/6-1-1/s12-4-elci-ve-haberci.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "content": "<ul><li>Peygamberler, güvenilir, dürüst, akıllı, zeki ve sabırlı insanlardır.</li><li>Günah işlemekten uzak dururlar ve topluma örnek olurlar.</li></ul>",
-    "title": "Peygamberlerin Özellikleri"
+    "title": "Peygamberlerin Özellikleri",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s13-1-guvenilir-durust-zeki.jpg",
+      "/uploads/lesson-images/6-1-1/s13-2-gunahsiz-ornek.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Peygamberlerin Allah'ın izniyle gösterdiği olağanüstü olaylardır.</li><li>Bu mucizeler, peygamberliğin doğruluğunu kanıtlamak ve insanları inanmaya teşvik etmek içindir.</li></ul>",
     "type": "content",
-    "title": "Mucizeler"
+    "title": "Mucizeler",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s14-1-olaganustu-olaylar.jpg",
+      "/uploads/lesson-images/6-1-1/s14-2-kanit-ve-tesvik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "İlk ve Son Peygamber",
-    "content": "<ul><li>Hz.Âdem ilk peygamber, Hz.Muhammed (sav) ise son peygamberdir.<li><li>Kur’an’da ismi geçen yirmi beş peygamber vardır.</li><li>Peygamberlik, Allah (cc) tarafından verilen bir görev olup insanların tercihine bağlı değildir.</li></ul>"
+    "content": "<ul><li>Hz.Âdem ilk peygamber, Hz.Muhammed (sav) ise son peygamberdir.<li><li>Kur’an’da ismi geçen yirmi beş peygamber vardır.</li><li>Peygamberlik, Allah (cc) tarafından verilen bir görev olup insanların tercihine bağlı değildir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s15-1-ilk-ve-son.jpg",
+      "/uploads/lesson-images/6-1-1/s15-2-yirmi-bes-peygamber.jpg",
+      "/uploads/lesson-images/6-1-1/s15-3-ilahi-gorev.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "İnteraktif Sunum",

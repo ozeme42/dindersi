@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Din ve Gelenek İlişkisi",
     "content": "<ul><li>Örf ve adetler, toplumun benimsediği <mark>yazılı olmayan kurallardır</mark>.</li><li>Din, geleneklerimizin oluşumunda ve şekillenmesinde temel bir rehberdir.</li><li>Bebeklere isim verilirken ezan okunması, dinin günlük hayattaki izlerindendir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-1/s8-1-orf-adet.jpg",
+      "/uploads/lesson-images/6-5-1/s8-2-din-gelenek-rehber.jpg",
+      "/uploads/lesson-images/6-5-1/s8-3-bebek-isim-ezan.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Yaygın Geleneklerimiz",
     "content": "<ul><li>Mevlit programları, sevinçli ve üzüntülü günlerde <mark>sevgi bağlarını</mark> güçlendirir.</li><li>Asker uğurlamalarında gençlerin omzuna bayrak asılıp kına yakılması vatan sevgisini yansıtır.</li><li>Taziye ziyaretleri, acıların paylaşıldığı ve sabrın tavsiye edildiği önemli bir gelenektir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-1/s10-1-mevlit-sevgi.jpg",
+      "/uploads/lesson-images/6-5-1/s10-2-asker-ugurlama-kina.jpg",
+      "/uploads/lesson-images/6-5-1/s10-3-taziye-ziyareti.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Yardımlaşma Kültürü",
     "content": "<ul><li>Sadaka taşı, ihtiyaç sahiplerinin kimseyi incitmeden yardım almasını sağlar.</li><li>Zimem defteri, borçluların kimin ödediğini bilmeden borçlarının kapatılmasıdır.</li><li>Vakıf geleneği, toplum yararına yapılan kalıcı yardımlaşma örnekleridir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-1/s12-1-sadaka-tasi.jpg",
+      "/uploads/lesson-images/6-5-1/s12-2-zimem-defteri.jpg",
+      "/uploads/lesson-images/6-5-1/s12-3-vakif-gelenegi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

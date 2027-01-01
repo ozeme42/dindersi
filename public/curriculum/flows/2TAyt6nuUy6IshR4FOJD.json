@@ -47,27 +47,54 @@
   {
     "title": "Vahiy Nedir?",
     "type": "content",
-    "content": "<ul><li>Vahiy, Allah'ın insanlara iletmek istediği mesajlardır.</li><li>İnsanların doğruyu yanlışı ayırt edebilmeleri, hayatın anlamını ve ölümden sonraki hayat gibi önemli soruların cevaplarını bulabilmeleri için gönderilmiştir.</li></ul>"
+    "content": "<ul><li>Vahiy, Allah'ın insanlara iletmek istediği mesajlardır.</li><li>İnsanların doğruyu yanlışı ayırt edebilmeleri, hayatın anlamını ve ölümden sonraki hayat gibi önemli soruların cevaplarını bulabilmeleri için gönderilmiştir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-2/s8-1-ilahi-mesajlar.jpg",
+      "/uploads/lesson-images/6-1-2/s8-2-dogru-yanlis-anlam.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Vahiy'in temel amacı insanları doğru yola yönlendirerek dünya ve ahiret mutluluğunu sağlamaktır.</li><li>İnsanlara görev ve sorumluluklarını hatırlatır ve Allah'ı tanıtır.</li></ul>",
     "type": "content",
-    "title": "Vahiy'in Amacı Nedir?"
+    "title": "Vahiy'in Amacı Nedir?",
+    "images": [
+      "/uploads/lesson-images/6-1-2/s9-1-dunya-ahiret-mutluluk.jpg",
+      "/uploads/lesson-images/6-1-2/s9-2-sorumluluk-tanitma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "Peygamberlerin Rolü Nedir?",
     "type": "content",
-    "content": "<ul><li>Peygamberler, Allah'ın vahyini insanlara ileten elçilerdir.</li><li>Vahyin daha iyi anlaşılması ve uygulanması için insanlar arasından seçilmişlerdir.</li><li>İbadetleri öğretmiş, topluma rehberlik etmiş ve insanları uyarmışlardır.</li></ul>"
+    "content": "<ul><li>Peygamberler, Allah'ın vahyini insanlara ileten elçilerdir.</li><li>Vahyin daha iyi anlaşılması ve uygulanması için insanlar arasından seçilmişlerdir.</li><li>İbadetleri öğretmiş, topluma rehberlik etmiş ve insanları uyarmışlardır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-2/s10-1-vahyi-ileten-elciler.jpg",
+      "/uploads/lesson-images/6-1-2/s10-2-anlasilmasi-uygulanmasi.jpg",
+      "/uploads/lesson-images/6-1-2/s10-3-ibadet-rehberlik-uyari.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "content": "<ul><li>Vahiy, inanç, ibadet, ahlak ve toplumsal konularda mesajlar içerir.</li><li>Bu mesajlar bazen kıssalar yoluyla anlatılır.</li><li>İnsanların Allah'a, kendilerine, ailelerine ve çevrelerine karşı sorumluluklarını vurgular.</li></ul>",
-    "title": "Vahiy'in Konuları Nelerdir?"
+    "title": "Vahiy'in Konuları Nelerdir?",
+    "images": [
+      "/uploads/lesson-images/6-1-2/s11-1-inanc-ibadet-ahlak.jpg",
+      "/uploads/lesson-images/6-1-2/s11-2-kissalar-yoluyla.jpg",
+      "/uploads/lesson-images/6-1-2/s11-3-sorumluluklar.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "Vahiy'in Önemi Nedir?",
     "content": "<ul><li>Vahiy, insanların doğru yolu bulmaları, dünya ve ahiret mutluluğuna ulaşmaları için önemli bir kılavuzdur.</li><li>Peygamberlerin örnek hayatları ve öğütleri de vahyin anlaşılmasını ve yaşanmasını kolaylaştırır.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-2/s12-1-en-onemli-kilavuz.jpg",
+      "/uploads/lesson-images/6-1-2/s12-2-ornek-hayatlar.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Bilgi Kartları (Veri Bankası)",

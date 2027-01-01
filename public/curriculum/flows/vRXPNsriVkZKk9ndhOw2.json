@@ -137,7 +137,13 @@
     "type": "content",
     "title": "1. Adap ve Nezaket Kurallarının Önemi",
     "content": "<ul><li>Nezaket, insanları yormayan ve mutlu eden <mark>ince davranışlardır</mark>.</li><li>Adap kelimesi, bir toplumda kural hâline gelmiş <mark>iyi ve güzel davranışlar</mark> demektir.</li><li>Bu kurallara uymak toplumsal birliği, sevgiyi ve <mark>huzuru pekiştirir</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s11-1-nezaket-ince-davranis.jpg",
+      "/uploads/lesson-images/6-3-3/s11-2-adap-guzel-davranis.jpg",
+      "/uploads/lesson-images/6-3-3/s11-3-toplumsal-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -184,7 +190,13 @@
     "type": "content",
     "title": "2. Selamlaşma Adabı",
     "content": "<ul><li>Selam, Müslümanların iyi niyet ve <mark>güven dileklerini bildiren</mark> bir dua cümlesidir.</li><li>En yaygın selam ifadesi <mark>Selamünaleyküm</mark> sözüdür.</li><li>Hz. Muhammed (sav) aranızda selamı yayarak <mark>sevgiyi artırmamızı</mark> tavsiye etmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s13-1-selam-iyi-niyet.jpg",
+      "/uploads/lesson-images/6-3-3/s13-2-selamunaleykum.jpg",
+      "/uploads/lesson-images/6-3-3/s13-3-selami-yaymak.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -217,7 +229,13 @@
     "type": "content",
     "title": "3. İletişim ve Sofra Adabı",
     "content": "<ul><li>İletişim ve konuşma adabının temelini <mark>doğru sözlü olmak</mark> oluşturur.</li><li>Sofra adabında yemeğe besmeleyle başlamak ve <mark>sağ elle yemek</mark> önemlidir.</li><li>Yeme iç tüketimde aşırıya kaçmamak ve <mark>israftan kaçınmak</mark> esastır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s15-1-iletisim-dogru-soz.jpg",
+      "/uploads/lesson-images/6-3-3/s15-2-sofra-besmele-sag-el.jpg",
+      "/uploads/lesson-images/6-3-3/s15-3-israftan-kacinma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

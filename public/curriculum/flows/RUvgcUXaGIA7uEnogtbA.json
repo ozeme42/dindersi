@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Edebiyat ve Din İlişkisi",
     "content": "<ul><li>Dil, bir toplumun kültürünü ve değerlerini aktaran <mark>en temel araçtır</mark>.</li><li>Edebiyat, dinî kavramların (Allah, peygamber, cennet vb.) nesilden nesile aktarılmasını sağlar.</li><li>Dinî motifler hem yazılı eserlerde hem de atasözü ve deyim gibi <mark>sözlü edebiyat</mark> ürünlerinde yer alır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-2/s8-1-dil-kultur-araci.jpg",
+      "/uploads/lesson-images/6-5-2/s8-2-dini-kavramlar-aktarimi.jpg",
+      "/uploads/lesson-images/6-5-2/s8-3-sozlu-yazili-edebiyat.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Dinî Edebî Türler",
     "content": "<ul><li>Tevhit: Allah'ın birliğini, Münacat: Allah'a duayı ifade eder.</li><li>Naat: Hz. Muhammed'i öven şiirlerdir; Mevlit ise onun <mark>doğumunu</mark> anlatan eserlerdir.</li><li>Süleyman Çelebi'nin Vesiletü'n-Necat'ı, edebiyatımızın en önemli mevlit örneğidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-2/s10-1-tevhit-munacat.jpg",
+      "/uploads/lesson-images/6-5-2/s10-2-naat-mevlit.jpg",
+      "/uploads/lesson-images/6-5-2/s10-3-vesiletun-necat.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Önemli Şahsiyetler ve Eserler",
     "content": "<ul><li>Hoca Ahmet Yesevi'nin <mark>Divan-ı Hikmet</mark> eseri dinî edebiyatımızın temel taşlarındandır.</li><li>Yunus Emre, Mevlana ve Hacı Bektaş Veli gibi isimler eserleriyle kültürümüzü şekillendirmiştir.</li><li>İstiklal Marşı gibi millî metinlerimizde bile şüheda, mabed ve ezan gibi dinî ögeler bulunur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-2/s12-1-hoca-ahmet-yesevi.jpg",
+      "/uploads/lesson-images/6-5-2/s12-2-yunus-mevlana-hacibektas.jpg",
+      "/uploads/lesson-images/6-5-2/s12-3-istiklal-marsi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

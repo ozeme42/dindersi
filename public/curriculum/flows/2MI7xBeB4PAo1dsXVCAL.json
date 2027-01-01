@@ -105,7 +105,13 @@
     "type": "content",
     "title": "Şükür Nedir?",
     "content": "<ul><li>Şükür, <mark>Allah</mark>'ın verdiği sayısız nimetin O'nun sonsuz iyiliğinin sonucu olduğunu fark etmektir.</li><li>Müslüman, Rabbine kalp, dil ve beden ile <mark>teşekkür</mark> eder.</li><li>Namaz, oruç ve zekât gibi ibadetler Allah'a şükretmenin en güzel yollarıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-4-3/s8-1-sukur-kabe.jpg",
+      "/uploads/lesson-images/7-4-3/s8-2-kalp-dil-beden.jpg",
+      "/uploads/lesson-images/7-4-3/s8-3-namaz-oruc-zekat.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -152,7 +158,13 @@
     "type": "content",
     "title": "Nimet ve İmtihan",
     "content": "<ul><li>Yüce Allah’ın insana verdiği bütün nimetler birer <mark>imtihan</mark> vesilesidir.</li><li>Kim nimete şükrederse kendi iyiliği için yapmış olur, nankörlük eden ise kendine zarar verir.</li><li>Nimeti vereni hatırlamak nimeti <mark>bereketlendirir</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-4-3/s10-1-nimetler-imtihan.jpg",
+      "/uploads/lesson-images/7-4-3/s10-2-sukur-nankorluk.jpg",
+      "/uploads/lesson-images/7-4-3/s10-3-nimeti-hatirlamak.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,8 +196,14 @@
   {
     "type": "content",
     "title": "İnsanlara Teşekkür ve Sabır",
-    "content": "<ul><li>İnsanlara teşekkür etmeyen, <mark>Allah</mark>'a da şükretmez.</li><li>Mümin sevindirici bir işle karşılaşınca şükder, üzücü bir işle karşılaşınca <mark>sabreder</mark>.</li><li>Şükür ve sabır müminin hayatına anlam katan temel erdemlerdir.</li></ul>",
-    "isPublished": true
+    "content": "<ul><li>İnsanlara teşekkür etmeyen, <mark>Allah</mark>'a da şükretmez.</li><li>Mümin sevindirici bir işle karşılaşınca şükreder, üzücü bir işle karşılaşınca <mark>sabreder</mark>.</li><li>Şükür ve sabır müminin hayatına anlam katan temel erdemlerdir.</li></ul>",
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-4-3/s12-1-insanlara-tesekkur.jpg",
+      "/uploads/lesson-images/7-4-3/s12-2-sukur-sabir.jpg",
+      "/uploads/lesson-images/7-4-3/s12-3-sukur-sabir-erdem.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

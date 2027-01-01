@@ -108,7 +108,14 @@
     "type": "content",
     "title": "1. Hz. Muhammed’in (sav) Doğduğu Çevre",
     "content": "<ul><li>Hz. Muhammed (sav) Hicaz bölgesindeki <mark>Mekke</mark> şehrinde dünyaya gelmiştir.</li><li>Yeryüzünün ilk ibadet evi olan <mark>Kâbe</mark> Mekke'de yer almaktadır.</li><li>İslam öncesi döneme yaygın ahlaki çöküntü nedeniyle <mark>Cahiliye Dönemi</mark> denilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s8-1-hicaz-mekke.jpg",
+      "/uploads/lesson-images/6-4-1/s8-2-ilk-mabet-kabe.jpg",
+      "/uploads/lesson-images/6-4-1/s8-3-ticaret-hayvancilik.jpg",
+      "/uploads/lesson-images/6-4-1/s10-1-cahiliye-donemi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -155,7 +162,14 @@
     "type": "content",
     "title": "2. Hz. Muhammed’in (sav) Ailesi ve Çocukluğu",
     "content": "<ul><li>Hz. Muhammed (sav) soylu bir aile olan <mark>Kureyş</mark> kabilesine mensuptur.</li><li>Babası Abdullah, annesi Âmine, dedesi <mark>Abdülmuttalib</mark> ve amcası Ebû Talib'dir.</li><li>Çocukluk yıllarında gelenekler gereği sütanneye verilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s8-1-hz-ismail-soyu.jpg",
+      "/uploads/lesson-images/6-4-2/s8-2-kureys-kabilesi.jpg",
+      "/uploads/lesson-images/6-4-2/s8-3-abdulmuttalib.jpg",
+      "/uploads/lesson-images/6-4-2/s10-1-dogum-571-mekke.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +202,27 @@
     "type": "content",
     "title": "3. Hz. Muhammed’in (sav) Gençlik Yılları",
     "content": "<ul><li>Güvenilir kişiliği ve dürüstlüğü nedeniyle halk ona <mark>el-emin</mark> lakabını vermiştir.</li><li>Mekke'de hakları çiğnenen mazlumlara yardım etmek için kurulan <mark>Hilfülfudul</mark>'e katılmıştır.</li><li>Gençliğinde kötülüklerden uzak durmuş, ticaretle uğraşmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-3/s8-1-dogruluk-iffet.jpg",
+      "/uploads/lesson-images/6-4-3/s8-2-el-emin-lakabi.jpg",
+      "/uploads/lesson-images/6-4-3/s8-3-adalet-ve-guven.jpg",
+      "/uploads/lesson-images/6-4-3/s10-1-hilfulfudul.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Bir Sure Öğreniyorum: Fil Suresi",
     "content": "<ul><li><mark>Fil Suresi</mark>, Kâbe'yi yıkmaya gelen Ebrehe'nin ordusunun helak edilişini anlatır.</li><li>Ebrehe fillerle donatılmış ordusuyla <mark>Sana</mark> yerine Mekke'yi hedef almıştır.</li><li>Yüce Allah ebabil kuşları vasıtasıyla tuzaklarını boşa çıkararak <mark>Kâbe</mark>'yi korumuştur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-4/s8-1-ebrehe-kilise.jpg",
+      "/uploads/lesson-images/6-4-4/s8-2-kabeyi-yikma-karari.jpg",
+      "/uploads/lesson-images/6-4-4/s8-3-filli-ordu.jpg",
+      "/uploads/lesson-images/6-4-4/s10-1-abdulmuttalib-allah-korur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

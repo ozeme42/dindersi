@@ -105,7 +105,12 @@
     "type": "content",
     "title": "1. Kâfirun Suresi (109. Sure — 6 Ayet)",
     "content": "<ul><li><strong>Arapça Metin:</strong> <mark>قُلْ يَٓا أَيُّهَا الْكَافِرُونَ • لَٓا أَعْبُدُ مَا تَعْبُدُونَ • وَلَٓا أَنْتُمْ عَابِدُونَ مَٓا أَعْبُدُ • وَلَٓا أَنَا عَابِدٌ مَا عَبَدْتُمْ • وَلَٓا أَنْتُمْ عَابِدُونَ مَٓا أَعْبُدُ • لَكُمْ د۪ينُكُمْ وَلِيَ د۪ينِ</mark></li><li><strong>Mesajı:</strong> Mekkeli müşriklerin 'Bir yıl senin ilahına, bir yıl bizim putlarımıza tapalım' teklifini kesinlikle reddeder; inançta netlik ve şirkten uzaklaşma ilkesini koyar ('Sizin dininiz size, benim dinim bana!').</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-2-3/s7-1-kafirun-teklif.jpg",
+      "/uploads/lesson-images/7-2-3/s7-2-kafirun-dininiz.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -163,7 +168,12 @@
     "type": "content",
     "title": "2. Fil (105/5 Ayet) ve Kureyş (106/4 Ayet) Sureleri",
     "content": "<ul><li><strong>Fil Suresi:</strong> <mark>أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْف۪يلِ • أَلَمْ يَجْعَلْ كَيْدَهُمْ ف۪ي تَضْل۪يلٍ • وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَاب۪يلَ • تَرْم۪يهِمْ بِحِجَارَةٍ مِنْ سِجّ۪يلٍ • فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ</mark> — Ebrehe'nin Kâbe'yi yıkmak isteyen fil ordusunun Ebabil kuşlarıyla yenilgisini anlatır.</li><li><strong>Kureyş Suresi:</strong> <mark>لِإ۪يلَافِ قُرَيْشٍ • إ۪يلَافِهِمْ رِحْلَةَ الشِّتَٓاءِ وَالصَّيْفِ • فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ • اَلَّذ۪ي أَطْعَمَهُمْ مِنْ جُوعٍ وَاٰمَنَهُمْ مِنْ خَوْفٍ</mark> — Rızık ve emniyet için Kâbe'nin Rabbine şükür ve kulluğu emreder.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-2-3/s9-1-fil-ebabil.jpg",
+      "/uploads/lesson-images/7-2-3/s9-2-kureys-rizik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -196,7 +206,12 @@
     "type": "content",
     "title": "3. Maun Suresi (107. Sure — 7 Ayet)",
     "content": "<ul><li><strong>Arapça Metin:</strong> <mark>أَرَأَيْتَ الَّذ۪ي يُكَذِّبُ بِالدّ۪ينِ • فَذٰلِكَ الَّذ۪ي يَدُعُّ الْيَت۪يمَ • وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْك۪ينِ • فَوَيْلٌ لِلْمُصَلّ۪ينَ • اَلَّذ۪ينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ • اَلَّذ۪ينَ هُمْ يُرَٓاؤُ۫نَ • وَيَمْنَعُونَ الْمَاعُونَ</mark></li><li><strong>Mesajı & Tecvit:</strong> Yetimi itip kakanları, yoksula sahip çıkmayanları, namazını önemsemeyip gösteriş (<mark>يُرَٓاؤُ۫نَ</mark> = Meddimuttasıl!) yapanları ve komşusundan küçücük bir yardımı (<mark>الْمَاعُونَ</mark>) esirgeyenleri uyarır!</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-2-3/s11-1-maun-yetim-yoksul.jpg",
+      "/uploads/lesson-images/7-2-3/s11-2-maun-gosteris-yardim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

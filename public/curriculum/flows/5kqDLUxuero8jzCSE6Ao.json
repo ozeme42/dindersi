@@ -103,7 +103,13 @@
     "title": "İftar Duasının Anlamı ve Önemi",
     "content": "<ul><li>Oruç açılırken dua etmek Peygamberimizin çok önemli bir <mark>sünnetidir</mark>.</li><li>Hz. Peygamber, oruçlunun iftar vaktinde yapacağı duanın <mark>geri çevrilmeyeceğini</mark> müjdelemiştir.</li><li>İftar duası, verilen <mark>nimetler</mark> için Yüce Allah'a şükretmenin en güzel yoludur.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-2-4/s8-1-sunnet-dua.jpg",
+      "/uploads/lesson-images/6-2-4/s8-2-dua-kabul-mujdesi.jpg",
+      "/uploads/lesson-images/6-2-4/s8-3-nimetlere-sukur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -150,7 +156,13 @@
     "isPublished": true,
     "title": "İftar Duasının İçeriği ve Mesajı",
     "content": "<ul><li>İftar duasında Allah'a olan <mark>inanç</mark>, güven ve bağlılık ifade edilir.</li><li>İbadetlerin yalnızca <mark>Allah rızası</mark> için yapıldığı açıkça vurgulanır.</li><li>Rızkın tek sahibinin Allah olduğu belirtilerek <mark>tevekkül</mark> bilinci pekiştirilir.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-2-4/s10-1-inanc-guven-baglilik.jpg",
+      "/uploads/lesson-images/6-2-4/s10-2-allah-rizasi.jpg",
+      "/uploads/lesson-images/6-2-4/s10-3-rizik-tevekkul.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -183,7 +195,13 @@
     "title": "İftar Duasının Okunuşu ve Türkçe Anlamı",
     "isPublished": true,
     "content": "<ul><li>Duamız: 'Allâhümme leke sumtü ve bike âmentü ve aleyke tevekkeltü ve alâ rızḳıke eftartü' şeklindedir.</li><li>Anlamı: 'Allah'ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim. Senin rızkınla orucumu açtım.' demektir.</li><li>Bu duayı öğrenmek ve anlamını düşünerek okumak <mark>ibadet bilincimizi</mark> güçlendirir.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-2-4/s12-1-okunusu.jpg",
+      "/uploads/lesson-images/6-2-4/s12-2-turkce-anlami.jpg",
+      "/uploads/lesson-images/6-2-4/s12-3-ibadet-bilinci.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

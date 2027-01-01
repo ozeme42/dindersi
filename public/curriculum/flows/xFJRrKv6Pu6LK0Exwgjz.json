@@ -44,7 +44,15 @@
   {
     "content": "<ul><li>Ramazan ayı ve oruç ibadetiyle ilgili bilinmesi gereken başlıca kavramlar.</li><li>Sahur (imsaktan önce yemek yenen vakit). İmsak (oruca başlama vakti). İftar (orucu açma vakti).</li><li>Teravih (yatsı namazından sonra kılınan sünnet namaz). Mukabele (Kur'an-ı Kerim'i birinin okuyup diğerlerinin takip etmesi).</li><li>Fitre (maddi durumu uygun olanların verdiği vacip sadaka).</li><li>Bu kavramlar, ibadetin doğru ve anlamlı bir şekilde yerine getirilmesi için önem taşır.</li></ul>",
     "title": "Ramazan Ayı ve Oruç İbadetinin Temel Kavramları",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-2-2/s6-1-temel-kavramlar.jpg",
+      "/uploads/lesson-images/6-2-2/s6-2-sahur-imsak-iftar.jpg",
+      "/uploads/lesson-images/6-2-2/s6-3-teravih-mukabele.jpg",
+      "/uploads/lesson-images/6-2-2/s6-4-fitre.jpg",
+      "/uploads/lesson-images/6-2-2/s6-5-anlamli-ibadet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "blanks": [
@@ -76,7 +84,14 @@
   {
     "type": "content",
     "title": "Oruçlunun Uyması Gereken Kurallar",
-    "content": "Oruç ibadetini yerine getirirken öncelikle niyet etmek gerekir. Oruçlu bir kimsenin yalan, kötü söz ve davranışlardan kaçınması, sabırlı olması ve öfkesine hakim olması önemlidir. Bilinçli olarak yemek, içmek gibi durumlar orucu bozarken, unutarak yapılanlar orucu bozmaz. Hastalık veya yolculuk gibi geçerli mazeretlerle tutulamayan oruçlar kaza edilir, iyileşemeyecek durumdaki hastalar ise fidye verir."
+    "content": "Oruç ibadetini yerine getirirken öncelikle niyet etmek gerekir. Oruçlu bir kimsenin yalan, kötü söz ve davranışlardan kaçınması, sabırlı olması ve öfkesine hakim olması önemlidir. Bilinçli olarak yemek, içmek gibi durumlar orucu bozarken, unutarak yapılanlar orucu bozmaz. Hastalık veya yolculuk gibi geçerli mazeretlerle tutulamayan oruçlar kaza edilir, iyileşemeyecek durumdaki hastalar ise fidye verir.",
+    "images": [
+      "/uploads/lesson-images/6-2-2/s8-1-niyet-etmek.jpg",
+      "/uploads/lesson-images/6-2-2/s8-2-sabir-guzel-ahlak.jpg",
+      "/uploads/lesson-images/6-2-2/s8-3-bilincli-unutarak.jpg",
+      "/uploads/lesson-images/6-2-2/s8-4-kaza-ve-fidye.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "questions": [
@@ -112,7 +127,14 @@
   {
     "type": "content",
     "title": "Oruç Çeşitleri",
-    "content": "Oruçlar farz, vacip ve sünnet olmak üzere üç ana çeşide ayrılır. Farz oruç, Allah'ın kesin emri olan Ramazan orucu, kaza orucu ve kefaret orucunu kapsar. Vacip oruç, farz kadar kesin olmasa da dinen tutulması gereken adak orucudur. Sünnet oruç ise Hz Peygamber'in tavsiye ettiği Muharrem ve Şevval aylarında tutulan oruçlardır."
+    "content": "Oruçlar farz, vacip ve sünnet olmak üzere üç ana çeşide ayrılır. Farz oruç, Allah'ın kesin emri olan Ramazan orucu, kaza orucu ve kefaret orucunu kapsar. Vacip oruç, farz kadar kesin olmasa da dinen tutulması gereken adak orucudur. Sünnet oruç ise Hz Peygamber'in tavsiye ettiği Muharrem ve Şevval aylarında tutulan oruçlardır.",
+    "images": [
+      "/uploads/lesson-images/6-2-2/s10-1-uc-ana-cesit.jpg",
+      "/uploads/lesson-images/6-2-2/s10-2-farz-oruc.jpg",
+      "/uploads/lesson-images/6-2-2/s10-3-vacip-adak-oruc.jpg",
+      "/uploads/lesson-images/6-2-2/s10-4-sunnet-oruc.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "gameTemplate": "penalti",

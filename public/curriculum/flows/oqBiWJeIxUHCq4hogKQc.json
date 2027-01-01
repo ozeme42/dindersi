@@ -19,22 +19,50 @@
   {
     "content": "<ul>Merhamet; şefkat gösterme, acıma, yumuşak huylu olma, affetme ve bağışlama olarak tanımlanır.Yaratılanlara şefkatle yaklaşmak ancak onları sevmekle mümkündür.Merhametle ilişkili temel kavramlar sevgidir, şefkattir ve vicdandır.Tüm canlıların acıları karşısında duyarlı davranmak vicdani bir sorumluluktur.</ul>",
     "type": "content",
-    "title": "Merhametin Tanımı ve İlişkili Kavramlar"
+    "title": "Merhametin Tanımı ve İlişkili Kavramlar",
+    "images": [
+      "/uploads/lesson-images/6-3-2/s3-1-merhamet-sefkat-affetme.jpg",
+      "/uploads/lesson-images/6-3-2/s3-2-yaratilanlari-sevme.jpg",
+      "/uploads/lesson-images/6-3-2/s3-3-sevgi-sefkat-vicdan.jpg",
+      "/uploads/lesson-images/6-3-2/s3-4-canlilara-duyarlilik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "İslam Dininde Merhamet Anlayışı",
     "content": "<ul>Merhamet, İslam'da övülen ve tavsiye edilen ahlaki davranışlardandır.Kur'an-ı Kerim'de bu kavram genellikle “rahmet” kelimesiyle ifade edilir.Allah'ın Rahman ismi, dünyadaki tüm varlıklara merhamet etmesini; Rahîm ismi ise ahirette sadece inananlara merhamet etmesini belirtir.Peygamberimiz Hz. Muhammed (sav) de âlemlere rahmet olarak gönderilmiş ve ümmetine karşı çok şefkatli ve merhametli olmuştur.</ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-3-2/s4-1-islamda-merhamet.jpg",
+      "/uploads/lesson-images/6-3-2/s4-2-kuran-rahmet.jpg",
+      "/uploads/lesson-images/6-3-2/s4-3-rahman-rahim.jpg",
+      "/uploads/lesson-images/6-3-2/s4-4-alemlere-rahmet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "<ul>Merhametli kişi, karşısındakini bir can olarak kabul eder ve anlamaya çalışır.Bu durum, insanların empati yapma becerilerini geliştirir.Kaba ve kırıcı davranışlardan uzak durmayı sağlar.Kin, kibir, kıskançlık ve nefret gibi olumsuz duyguların önüne geçerek bireysel huzuru artırır.</ul>",
     "title": "Merhametin Bireysel Boyutları",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-3-2/s5-1-insani-anlama.jpg",
+      "/uploads/lesson-images/6-3-2/s5-2-empati-gelistirme.jpg",
+      "/uploads/lesson-images/6-3-2/s5-3-nazik-davranis.jpg",
+      "/uploads/lesson-images/6-3-2/s5-4-bireysel-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "title": "Merhametin Toplumsal Boyutları",
-    "content": "<ul>Merhamet, bireylerin güven ve huzur içinde yaşamasında önemli bir yere sahiptir.Merhametli insanlar, yaşamın her alanında sorunların çözümü için gayret gösterir.Dayanışma ve paylaşmanın artmasına katkıda bulunur.Bu sayede toplumda huzur ortamı ve karşılıklı anlayış oluşur.</ul>"
+    "content": "<ul>Merhamet, bireylerin güven ve huzur içinde yaşamasında önemli bir yere sahiptir.Merhametli insanlar, yaşamın her alanında sorunların çözümü için gayret gösterir.Dayanışma ve paylaşmanın artmasına katkıda bulunur.Bu sayede toplumda huzur ortamı ve karşılıklı anlayış oluşur.</ul>",
+    "images": [
+      "/uploads/lesson-images/6-3-2/s6-1-guven-ve-huzur.jpg",
+      "/uploads/lesson-images/6-3-2/s6-2-sorunlara-cozum.jpg",
+      "/uploads/lesson-images/6-3-2/s6-3-dayanisma-paylasma.jpg",
+      "/uploads/lesson-images/6-3-2/s6-4-karsilikli-anlayis.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "Veri Bankası Bilgi Kartları",

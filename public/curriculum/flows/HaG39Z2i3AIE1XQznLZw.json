@@ -184,7 +184,14 @@
     "type": "content",
     "title": "1. Oruç ve Kur’an Ayı Ramazan",
     "content": "<ul><li>Ramazan, hicri takvimin <mark>dokuzuncu</mark> ayıdır.</li><li>Kur'an-ı Kerim bu ayda indirilmeye başlanmıştır ve en hayırlı gece olan <mark>Kadir Gecesi</mark> bu aydadır.</li><li>Oruç ibadeti İslam'ın temel <mark>şartlarından</mark> biridir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-1/s7-1-ibadet-anlami.jpg",
+      "/uploads/lesson-images/6-2-1/s7-2-islamin-sarti.jpg",
+      "/uploads/lesson-images/6-2-1/s7-3-orucun-anlami.jpg",
+      "/uploads/lesson-images/6-2-1/s9-1-hicri-takvim.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -231,7 +238,14 @@
     "type": "content",
     "title": "2. Oruç İbadeti",
     "content": "<ul><li>Oruç, imsak vaktinden akşam güneşin batışına kadar <mark>yeme içme</mark> ve nefsi isteklerden uzak durmaktır.</li><li>İmsaktan önce sahur yemek sünnettir ve sahurda <mark>bereket</mark> vardır.</li><li>Oruçla ilgili sahur, imsak, iftar, teravih, mukabele ve <mark>fitre</mark> gibi kavramlar bulunmaktadır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-2/s6-1-temel-kavramlar.jpg",
+      "/uploads/lesson-images/6-2-2/s6-2-sahur-imsak-iftar.jpg",
+      "/uploads/lesson-images/6-2-2/s6-3-teravih-mukabele.jpg",
+      "/uploads/lesson-images/6-2-2/s6-4-fitre.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -264,13 +278,27 @@
     "type": "content",
     "title": "3. Oruç İbadetinin İnsana Kazandırdıkları",
     "content": "<ul><li>Oruç insanı bencillikten kurtarır, <mark>sabırlı</mark> olmayı ve iradeye hakim olmayı öğretir.</li><li>İftar davetleri ve fitreler toplumsal dayanışma, <mark>cömertlik</mark> ve kardeşlik bağlarını güçlendirir.</li><li>Oruç bedensel olarak hücreleri yeniler, vücudu hastalıklara karşı dirençli kılar ve <mark>sağlık</mark> kazandırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-3/s7-1-irade-ve-sabir.jpg",
+      "/uploads/lesson-images/6-2-3/s7-2-sabr-yarisi.jpg",
+      "/uploads/lesson-images/6-2-3/s9-1-iftar-fitre-sadaka.jpg",
+      "/uploads/lesson-images/6-2-3/s9-2-halden-anlama-paylasma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Bir Dua Öğreniyorum: İftar Duası",
     "content": "<ul><li>Oruç açılırken dua etmek ve verilen nimetler için <mark>şükretmek</mark> sünnettir.</li><li>İftar duası Allah'a olan inancı, güveni ve <mark>bağlılığı</mark> pekiştirir.</li><li>Hz. Peygamber oruçlunun iftar vaktindeki duasının <mark>geri çevrilmeyeceğini</mark> müjdelemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-4/s8-1-sunnet-dua.jpg",
+      "/uploads/lesson-images/6-2-4/s8-2-dua-kabul-mujdesi.jpg",
+      "/uploads/lesson-images/6-2-4/s8-3-nimetlere-sukur.jpg",
+      "/uploads/lesson-images/6-2-4/s10-1-inanc-guven-baglilik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

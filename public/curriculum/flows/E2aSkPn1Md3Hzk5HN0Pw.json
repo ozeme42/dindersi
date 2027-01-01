@@ -49,27 +49,53 @@
   {
     "title": "İlahi Kitaplar Nedir?",
     "content": "<ul><li>İlahi kitaplar, insanların dünya ve ahirette mutlu olabilmeleri için Allah tarafından peygamberler aracılığıyla gönderilen kutsal kitaplardır.</li><li>Bu kitaplar, insanlara doğru yolu göstermeyi ve Allah'ın emirlerini öğretmeyi amaçlar.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-3/s7-1-kutsal-kitaplar.jpg",
+      "/uploads/lesson-images/6-1-3/s7-2-dogru-yol-emirler.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Dört Büyük İlahi Kitap",
     "type": "content",
-    "content": "<ul><li>İslam inancına göre dört büyük ilahi kitap vardır: Tevrat (Hz.Musa'ya), Zebur (Hz.Davud'a), İncil (Hz.İsa'ya) ve Kur'an-ı Kerim (Hz.Muhammed'e). gönderilmiştir.</li><li>Kur'an-ı Kerim, Allah'ın son ve en kapsamlı mesajı olarak kabul edilir ve değişmeden günümüze kadar gelmiştir.</li></ul>"
+    "content": "<ul><li>İslam inancına göre dört büyük ilahi kitap vardır: Tevrat (Hz.Musa'ya), Zebur (Hz.Davud'a), İncil (Hz.İsa'ya) ve Kur'an-ı Kerim (Hz.Muhammed'e). gönderilmiştir.</li><li>Kur'an-ı Kerim, Allah'ın son ve en kapsamlı mesajı olarak kabul edilir ve değişmeden günümüze kadar gelmiştir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-3/s8-1-dort-ilahi-kitap.jpg",
+      "/uploads/lesson-images/6-1-3/s8-2-kuran-son-mesaj.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Suhuflar",
-    "content": "<ul><li>İlahi kitapların yanı sıra, bazı peygamberlere suhuf adı verilen sayfalar da gönderilmiştir.</li><li>Hz.Âdem, Hz.Şit, Hz.İdris ve Hz.İbrahim'e suhuf verildiği bilinmektedir.</li></ul>"
+    "content": "<ul><li>İlahi kitapların yanı sıra, bazı peygamberlere suhuf adı verilen sayfalar da gönderilmiştir.</li><li>Hz.Âdem, Hz.Şit, Hz.İdris ve Hz.İbrahim'e suhuf verildiği bilinmektedir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-3/s9-1-suhuf-sayfalar.jpg",
+      "/uploads/lesson-images/6-1-3/s9-2-dort-peygambere-suhuf.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "content": "<ul><li>İlahi kitaplara inanmak, İslam'ın temel inançlarından biridir ve imanın şartlarındandır.</li><li>Müslümanlar, Kur'an-ı Kerim'i okuyarak ve anlayarak hayatlarını Allah'ın emirlerine göre düzenlemeye çalışırlar.</li></ul>",
-    "title": "İlahi Kitaplara İnanmanın Önemi"
+    "title": "İlahi Kitaplara İnanmanın Önemi",
+    "images": [
+      "/uploads/lesson-images/6-1-3/s10-1-imanin-sartlarindan.jpg",
+      "/uploads/lesson-images/6-1-3/s10-2-okuyup-anlamak.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "<ul><li>Kur'an-ı Kerim, Arapça olarak indirilmiş ve kıyamete kadar korunacağı vaat edilmiştir.</li><li>İnsanlara doğru yolu gösterir, kalplere şifa verir ve müminler için bir rehberdir.</li><li>Kültürümüzde Kur'an'a büyük saygı gösterilir ve çeşitli vesilelerle okunur.</li></ul>",
     "title": "Kur'an-ı Kerim'in Özellikleri",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-3/s11-1-arapca-korunan.jpg",
+      "/uploads/lesson-images/6-1-3/s11-2-kalplere-sifa-rehber.jpg",
+      "/uploads/lesson-images/6-1-3/s11-3-kulturumuzde-saygi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Bilgi Kartları (Veri Bankası)",

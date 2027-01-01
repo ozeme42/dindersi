@@ -104,7 +104,14 @@
     "type": "content",
     "title": "1. Geleneğimizde Dinin İzleri",
     "content": "<ul><li><mark>Örf ve âdetler</mark>, toplumun yazılı olmayan ortak değerleridir.</li><li>Bebeklere ezan okunması ve ninniler dinî motifler taşır.</li><li>Asker uğurlama ve taziye gibi gelenekler din ile iç içedir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-1/s8-1-orf-adet.jpg",
+      "/uploads/lesson-images/6-5-1/s8-2-din-gelenek-rehber.jpg",
+      "/uploads/lesson-images/6-5-1/s8-3-bebek-isim-ezan.jpg",
+      "/uploads/lesson-images/6-5-1/s10-1-mevlit-sevgi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -151,7 +158,14 @@
     "type": "content",
     "title": "2. Edebiyatımızda Dinin İzleri",
     "content": "<ul><li>Dil, kültürün aktarılmasında en temel araçtır.</li><li><mark>Tevhit, münacat ve naat</mark> gibi türler edebiyatımızı zenginleştirmiştir.</li><li>Süleyman Çelebi'nin <mark>Vesiletü'n-Necat</mark> eseri en bilinen mevlittir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-2/s8-1-dil-kultur-araci.jpg",
+      "/uploads/lesson-images/6-5-2/s8-2-dini-kavramlar-aktarimi.jpg",
+      "/uploads/lesson-images/6-5-2/s8-3-sozlu-yazili-edebiyat.jpg",
+      "/uploads/lesson-images/6-5-2/s10-1-tevhit-munacat.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +198,14 @@
     "type": "content",
     "title": "3. Musikimizde Dinin İzleri",
     "content": "<ul><li>Musiki, insanları huzura ulaştıran bir sanat dalıdır.</li><li><mark>Ezan, sela, kamet ve ilahi</mark> dinî musikinin temel ögeleridir.</li><li>Itri gibi bestekârlar dinî musikiye büyük katkı sağlamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-3/s8-1-ezan-cagrisi.jpg",
+      "/uploads/lesson-images/6-5-3/s8-2-sela.jpg",
+      "/uploads/lesson-images/6-5-3/s8-3-kamet.jpg",
+      "/uploads/lesson-images/6-5-3/s10-1-ilahiler.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

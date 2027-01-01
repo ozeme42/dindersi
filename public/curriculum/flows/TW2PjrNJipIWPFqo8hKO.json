@@ -104,7 +104,13 @@
     "type": "content",
     "title": "Ebrehe'nin Planı ve Kâbe",
     "content": "<ul><li>Yemen Valisi <mark>Ebrehe</mark>, ticareti kendi şehrine çekmek için büyük bir kilise inşa etti.</li><li>İnsanlar Kâbe'yi ziyaret etmeye devam edince, Ebrehe Kâbe'yi yıkmaya karar verdi.</li><li>Ebrehe, fillerle donatılmış büyük bir ordu ile Mekke'ye doğru yola çıktı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-4/s8-1-ebrehe-kilise.jpg",
+      "/uploads/lesson-images/6-4-4/s8-2-kabeyi-yikma-karari.jpg",
+      "/uploads/lesson-images/6-4-4/s8-3-filli-ordu.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "Fil Vakası ve İbret",
     "content": "<ul><li>Abdülmuttalib, Kâbe'yi koruyacak olanın bizzat Allah olduğunu ifade etmiştir.</li><li>Ebrehe'nin fillerle donatılmış ordusu, Kâbe'ye yaklaştığında filler yerinden kımıldamadı.</li><li>Allah, <mark>Ebabil</mark> kuşlarını göndererek ordunun üzerine balçıktan pişmiş taşlar yağdırdı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-4/s10-1-abdulmuttalib-allah-korur.jpg",
+      "/uploads/lesson-images/6-4-4/s10-2-fillerin-durmasi.jpg",
+      "/uploads/lesson-images/6-4-4/s10-3-ebabil-kuslari.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "Fil Suresi'nin Mesajı",
     "content": "<ul><li>Sure, kötü niyetli kimselerin tuzaklarının Allah tarafından boşa çıkarılacağını anlatır.</li><li>Fil Vakası, Hz. Muhammed'in (sav) doğumundan kısa bir süre önce gerçekleşmiştir.</li><li>Sure, bizlere her türlü zorluk karşısında Allah'a güvenmemiz gerektiğini hatırlatır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-4/s12-1-tuzaklarin-bozulmasi.jpg",
+      "/uploads/lesson-images/6-4-4/s12-2-dogumdan-once.jpg",
+      "/uploads/lesson-images/6-4-4/s12-3-allaha-guven.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

@@ -105,7 +105,12 @@
     "type": "content",
     "title": "1. Bütün Peygamberlere İman ve Orta Ümmet (Bakara 135-143)",
     "content": "<ul><li><strong>136. Ayet:</strong> <mark>قُولُٓوا اٰمَنَّا بِاللّٰهِ وَمَٓا أُنْزِلَ إِلَيْنَا</mark> — Bütün peygamberlere ayrım gözetmeden iman etmek Müslüman olmanın gereğidir.</li><li><strong>143. Ayet:</strong> <mark>وَكَذٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا</mark> — İslam toplumu aşırılıktan uzak, adaletli ve dengeli bir 'orta ümmet' (<mark>أُمَّةً وَسَطًا</mark>) olarak tanımlanır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s8-1-peygamberlere-iman.jpg",
+      "/uploads/lesson-images/6-3-2/s8-2-orta-ummet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -163,7 +168,12 @@
     "type": "content",
     "title": "2. Kıble Değişikliği ve Kâbe'ye Yöneliş (Bakara 144-151)",
     "content": "<ul><li><strong>144. Ayet:</strong> <mark>فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ</mark> (Fe-velli vecheke şatra'l-mescidi'l-harâm) — Hicretten yaklaşık 16-17 ay sonra kıble Mescid-i Aksa'dan Kâbe'ye (Mescid-i Haram) çevrilmiştir.</li><li><strong>Tecvit Uygulaması:</strong> <mark>قُولُٓوا اٰمَنَّا</mark> (Medd-i Munfasıl), <mark>أُمَّةً وَسَطًا</mark> (İdgam-ı Mealgunne), <mark>مِنْ رَبِّكَ</mark> (İdgam-ı Bilâgunne).</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s10-1-kible-kabe.jpg",
+      "/uploads/lesson-images/6-3-2/s10-2-tecvit-katman.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -196,7 +206,12 @@
     "type": "content",
     "title": "3. Zikir, Sabır ve Safa-Merve Tepeleri (Bakara 152-163)",
     "content": "<ul><li><strong>152-153. Ayetler:</strong> <mark>فَاذْكُرُون۪ي أَذْكُرْكُمْ وَاشْكُرُوا ل۪ي</mark> (Beni anın, şükredin) ve <mark>إِنَّ اللّٰهَ مَعَ الصَّابِر۪ينَ</mark> (Şüphesiz Allah sabredenlerle beraberdir).</li><li><strong>156 & 158. Ayetler:</strong> Zorlukta <mark>إِنَّا لِلّٰهِ وَإِنَّٓا إِلَيْهِ رَاجِعُونَ</mark> demek ve hac/umrede <mark>الصَّفَا وَالْمَرْوَةَ</mark> tepeleri arasında sa'y yapmak (<mark>مِنْ شَعَٓائِرِ اللّٰهِ</mark>) anlatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s12-1-zikir-sabir.jpg",
+      "/uploads/lesson-images/6-3-2/s12-2-safa-merve.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

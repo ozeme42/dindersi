@@ -104,7 +104,13 @@
     "type": "content",
     "title": "1. Güvenilir Bir Genç: Muhammedü'l-Emin",
     "content": "<ul><li>Peygamberimiz, gençliğinde toplumun kötülüklerinden uzak durarak <mark>doğruluk ve iffet</mark> timsali olmuştur.</li><li>İnsanlar, değerli eşyalarını güvenle ona emanet ettikleri için kendisine <mark>el-emin</mark> lakabını vermişlerdir.</li><li>O, her zaman adaletten yana olmuş ve çevresindekilere güven vermiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-3/s8-1-dogruluk-iffet.jpg",
+      "/uploads/lesson-images/6-4-3/s8-2-el-emin-lakabi.jpg",
+      "/uploads/lesson-images/6-4-3/s8-3-adalet-ve-guven.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "2. Toplumsal Adalet ve Hilfülfudul",
     "content": "<ul><li>Cahiliye döneminde zayıfların ezilmesini önlemek amacıyla <mark>Hilfülfudul</mark> (Erdemliler Anlaşması) kurulmuştur.</li><li>Hz. Muhammed, yirmili yaşlarında bu topluluğa katılarak haksızlığa uğrayanların yanında yer almıştır.</li><li>Kâbe onarımı sırasında çıkan anlaşmazlığı, herkesi memnun eden <mark>zekice ve adil</mark> bir yöntemle çözmüştür.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-3/s10-1-hilfulfudul.jpg",
+      "/uploads/lesson-images/6-4-3/s10-2-haksizliga-karsi.jpg",
+      "/uploads/lesson-images/6-4-3/s10-3-kabe-hakemligi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "3. Örnek Bir Aile Hayatı",
     "content": "<ul><li>Hz. Hatice ile evliliği, karşılıklı sevgi, saygı ve <mark>güven</mark> üzerine kurulmuştur.</li><li>Hz. Hatice, peygamberlik öncesi ve sonrasında onun en büyük destekçisi ve <mark>Tahire</mark> lakaplı iffetli eşi olmuştur.</li><li>Çocuklarına karşı son derece şefkatli davranmış, ilk oğlu Kasım'dan dolayı <mark>Ebülkasım</mark> künyesiyle anılmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-3/s12-1-sevgi-saygi-evlilik.jpg",
+      "/uploads/lesson-images/6-4-3/s12-2-hz-hatice-destek.jpg",
+      "/uploads/lesson-images/6-4-3/s12-3-ebulkasim-sefkat.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

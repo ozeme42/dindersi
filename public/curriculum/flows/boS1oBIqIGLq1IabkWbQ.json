@@ -105,7 +105,12 @@
     "type": "content",
     "title": "1. Kur'an-ı Kerim'in Temel Özellikleri ve İsimleri",
     "content": "<ul><li><strong>Temel Tanım:</strong> Cebrail aracılığıyla Hz. Muhammed'e (s.a.v.) indirilen, Mushaflarda yazılı, tevâtürle nakledilen ve okunması ibadet olan son ilahi kelamdır.</li><li><strong>Kur'an'ın Başlıca İsimleri:</strong> <mark>اَلْفُرْقَانُ</mark> (hak ile batılı ayıran), <mark>اَلْهُدٰى</mark> (hidayet), <mark>اَلذِّكْرُ</mark> (öğüt/korunmuş zikir — Hicr 9: <mark>إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</mark>), <mark>اَلنُّورُ</mark> (aydınlık), <mark>اَلشِّفَٓاءُ</mark> (şifa).</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-1-1/s8-1-hira-vahiy.jpg",
+      "/uploads/lesson-images/7-1-1/s8-2-kuran-isimleri.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -163,7 +168,12 @@
     "type": "content",
     "title": "2. Kur'an'da İnanç, İbadet, Ahlak ve Toplumsal Adalet",
     "content": "<ul><li><strong>İnanç & İbadet:</strong> Tevhit (<mark>قُلْ هُوَ اللّٰهُ أَحَدٌ</mark>), melek, kitap, peygamber, ahiret ve kader inancı ile namaz, oruç, zekat ve hac ibadetlerini öğretir.</li><li><strong>Toplumsal Adalet (Nahl 90):</strong> <mark>إِنَّ اللّٰهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ</mark> (Şüphesiz Allah adaleti ve iyiliği emreder) ilkesiyle dürüstlük, emanet ve kardeşlik üzerine toplum kurar.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-1-1/s10-1-inanc-ibadet.jpg",
+      "/uploads/lesson-images/7-1-1/s10-2-toplumsal-adalet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -196,7 +206,12 @@
     "type": "content",
     "title": "3. Kur'an'ın Korunmuşluğu ve Evrenselliği",
     "content": "<ul><li><strong>Korunma Sözü (Hicr 9):</strong> Önceki kitaplardan farklı olarak Kur'an tek bir harfi bile değişmeden Yüce Allah'ın koruması altında günümüze ulaşmıştır.</li><li><strong>Evrensellik (İbrahim 1 / Sebe 28):</strong> <mark>لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ إِلَى النُّورِ</mark> — Bütün insanları karanlıklardan aydınlığa çıkarmak için tüm zaman ve mekânlara hitap eder.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/7-1-1/s12-1-korunmusluk.jpg",
+      "/uploads/lesson-images/7-1-1/s12-2-evrensellik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

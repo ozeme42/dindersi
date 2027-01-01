@@ -180,7 +180,14 @@
     "type": "content",
     "title": "1. İnsanlara Rehber: Peygamber",
     "content": "<ul><li>İlk insan ve ilk peygamber <mark>Hz. Âdem</mark>'dir.</li><li>Peygamberler Allah'ın seçtiği <mark>elçilerdir</mark>.</li><li>Farsça kökenli olan peygamber kelimesi <mark>haber getiren</mark> anlamına gelir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-1/s11-1-elcilerin-gorevi.jpg",
+      "/uploads/lesson-images/6-1-1/s11-2-hz-adem-ilk.jpg",
+      "/uploads/lesson-images/6-1-1/s11-3-secilmis-elciler.jpg",
+      "/uploads/lesson-images/6-1-1/s11-4-farkli-zamanlar.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -227,7 +234,14 @@
     "type": "content",
     "title": "2. Peygamberlerin İlettiği Mesaj: Vahiy",
     "content": "<ul><li>Yüce Allah emir ve hükümlerini peygamberlere <mark>vahiy</mark> yoluyla bildirmiştir.</li><li>Vahyin gönderiliş amacı insanları <mark>dünya ve ahiret</mark> mutluluğuna ulaştırmaktır.</li><li>Kur'an'da geçmiş milletlerle ilgili ibretli olaylara <mark>kıssa</mark> denir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-2/s8-1-ilahi-mesajlar.jpg",
+      "/uploads/lesson-images/6-1-2/s8-2-dogru-yanlis-anlam.jpg",
+      "/uploads/lesson-images/6-1-2/s9-1-dunya-ahiret-mutluluk.jpg",
+      "/uploads/lesson-images/6-1-2/s9-2-sorumluluk-tanitma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -260,13 +274,27 @@
     "type": "content",
     "title": "3. İlahi Kitaplar",
     "content": "<ul><li>Dört büyük ilahi kitap <mark>Tevrat, Zebur, İncil ve Kur'an-ı Kerim</mark>'dir.</li><li>Bazı peygamberlere gönderilen küçük kitapçıklara <mark>suhuf</mark> adı verilir.</li><li>Günümüze kadar asıl haliyle korunan tek ilahi kitap <mark>Kur'an-ı Kerim</mark>'dir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-3/s7-1-kutsal-kitaplar.jpg",
+      "/uploads/lesson-images/6-1-3/s7-2-dogru-yol-emirler.jpg",
+      "/uploads/lesson-images/6-1-3/s8-1-dort-ilahi-kitap.jpg",
+      "/uploads/lesson-images/6-1-3/s8-2-kuran-son-mesaj.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Bir Sure Öğreniyorum: Felak Suresi",
     "content": "<ul><li>Felak Suresi Kur'an-ı Kerim'in <mark>surelerinden</mark> biridir.</li><li>Surede sığınma ve <mark>kötülüklerden korunma</mark> temaları işlenir.</li><li>Felak kelimesi <mark>sabah</mark> anlamına gelir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-4/s6-1-yuz-on-ucuncu-sure.jpg",
+      "/uploads/lesson-images/6-1-4/s6-2-mekke-bes-ayet.jpg",
+      "/uploads/lesson-images/6-1-4/s6-3-felak-safak-sokmesi.jpg",
+      "/uploads/lesson-images/6-1-4/s9-1-kotuluklerden-siginma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

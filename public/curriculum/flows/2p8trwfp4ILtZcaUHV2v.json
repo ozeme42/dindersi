@@ -105,7 +105,12 @@
     "type": "content",
     "title": "1. Tertil Üzere Okuma ve Arkadaş Takibi (Bakara 106-114)",
     "content": "<ul><li><strong>Tertil (<mark>تَرْت۪يلٌ</mark>):</strong> Harfleri acele etmeden, med kurallarına uyarak tane tane okumaktır.</li><li><strong>Mukabele Usulü:</strong> Öğrencilerden biri okurken diğerleri Mushaf'tan parmak/kalemle takip eder; peltek (<mark>ث ذ ظ</mark>) ve med hatalarını okuma bitiminde nazikçe paylaşır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-2/s8-1-tertil.jpg",
+      "/uploads/lesson-images/6-2-2/s8-2-mukabele.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -163,7 +168,12 @@
     "type": "content",
     "title": "2. Doğu da Batı da Allah'ındır (Bakara 115-123)",
     "content": "<ul><li><strong>115. Ayet:</strong> <mark>وَلِلّٰهِ الْمَشْرِقُ وَالْمَغْرِبُ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللّٰهِ إِنَّ اللّٰهَ وَاسِعٌ عَل۪يمٌ</mark> — Doğu da Batı da Allah'ındır; nereye dönerseniz Allah'ın yüzü (rızası) oradadır.</li><li><strong>117. Ayet:</strong> <mark>إِذَا قَضٰى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ</mark> — Allah'ın sonsuz kudreti 'Ol!' (<mark>كُنْ فَيَكُونُ</mark>) ifadesiyle anlatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-2/s10-1-dogu-bati.jpg",
+      "/uploads/lesson-images/6-2-2/s10-2-kun-feyekun.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -196,7 +206,12 @@
     "type": "content",
     "title": "3. Kâbe'nin İnşası ve Teslimiyet (Bakara 124-134)",
     "content": "<ul><li><strong>127. Ayet:</strong> <mark>وَإِذْ يَرْفَعُ إِبْرَاه۪يمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاع۪يلُ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّم۪يعُ الْعَل۪يمُ</mark> — Hz. İbrahim ve oğlu Hz. İsmail Kâbe'nin temellerini yükseltirken ihlâsla 'Rabbimiz, bizden kabul et!' diye dua ettiler.</li><li><strong>132. Ayet:</strong> <mark>فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ</mark> — Hz. İbrahim ve Hz. Yakup evlatlarına Allah'a teslimiyet üzere yaşamayı vasiyet ettiler.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-2/s12-1-kabe-dua.jpg",
+      "/uploads/lesson-images/6-2-2/s12-2-vasiyet-teslimiyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

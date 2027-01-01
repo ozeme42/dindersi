@@ -104,7 +104,13 @@
     "type": "content",
     "title": "Dinî Musikinin Temel Türleri",
     "content": "<ul><li><mark>Ezan</mark>, namaz vakitlerini duyurmak için günde beş vakit okunan kutsal bir çağrıdır.</li><li><mark>Sela</mark>, önemli günleri ve cenaze namazlarını haber vermek için minarelerden okunur.</li><li><mark>Kamet</mark>, farz namazın hemen öncesinde namazın başladığını bildiren özel çağrıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-3/s8-1-ezan-cagrisi.jpg",
+      "/uploads/lesson-images/6-5-3/s8-2-sela.jpg",
+      "/uploads/lesson-images/6-5-3/s8-3-kamet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +157,13 @@
     "type": "content",
     "title": "İlahi ve Salavatlar",
     "content": "<ul><li><mark>İlahiler</mark>, Allah'ı övmek ve O'na dua etmek amacıyla yazılmış bestelenmiş şiirlerdir.</li><li><mark>Salavat</mark>, Hz. Peygamber'e selam ve dua etmek için hep bir ağızdan söylenir.</li><li>Bu eserler, toplumumuzun manevi duygularını besleyen önemli kültürel miraslarımızdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-3/s10-1-ilahiler.jpg",
+      "/uploads/lesson-images/6-5-3/s10-2-salavat.jpg",
+      "/uploads/lesson-images/6-5-3/s10-3-manevi-miras.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +196,13 @@
     "type": "content",
     "title": "Musiki ve Kültürümüz",
     "content": "<ul><li><mark>Buhurizade Mustafa Itri Efendi</mark>, tekbir bestesiyle musikimizde iz bırakmış büyük bir sanatçıdır.</li><li>Kur'an-ı Kerim, farklı makamlarda okunabilen musiki yönü güçlü kutsal kitabımızdır.</li><li>İslam dini, Türk müziğini etkileyerek eserlerde dinî kavramların yer almasını sağlamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-5-3/s12-1-itri-tekbir.jpg",
+      "/uploads/lesson-images/6-5-3/s12-2-kuran-makam.jpg",
+      "/uploads/lesson-images/6-5-3/s12-3-turk-muzigi-islam.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

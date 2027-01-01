@@ -137,7 +137,13 @@
     "type": "content",
     "title": "Vatan ve Millet Kavramı",
     "content": "<ul><li>Vatan, bir milletin üzerinde yaşadığı, <mark>ortak değerlerini</mark> paylaştığı kutsal topraktır.</li><li>Millet; din, dil, tarih ve gelenek birliği olan insan topluluğudur.</li><li>Vatan, milleti geçmişiyle birleştirir ve geleceğe güvenle taşır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-4/s11-1-vatan-kutsal-toprak.jpg",
+      "/uploads/lesson-images/6-3-4/s11-2-millet-birligi.jpg",
+      "/uploads/lesson-images/6-3-4/s11-3-gecmis-ve-gelecek.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -184,7 +190,13 @@
     "type": "content",
     "title": "Şehitlik ve Gazilik",
     "content": "<ul><li>Vatanı korumak <mark>dini bir görev</mark> olarak kabul edilir.</li><li>Şehitler ve gaziler, vatan sevgisini canları pahasına ortaya koyan kahramanlardır.</li><li>Hz. Muhammed (sav), şehitliğin çok yüce bir mertebe olduğunu müjdelemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-4/s13-1-vatan-koruma-gorevi.jpg",
+      "/uploads/lesson-images/6-3-4/s13-2-sehitler-gaziler.jpg",
+      "/uploads/lesson-images/6-3-4/s13-3-sehitlik-mertebesi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -217,7 +229,13 @@
     "type": "content",
     "title": "Vatanı Korumak ve Geliştirmek",
     "content": "<ul><li>Vatan savunması; Çanakkale, Kurtuluş Savaşı ve 15 Temmuz gibi örneklerle tarihimizde yaşatılmıştır.</li><li>Barış zamanında çok çalışmak ve <mark>savunma sanayiini</mark> geliştirmek vatanseverliktir.</li><li>Milli birlik ve beraberlik, vatanın bölünmez bütünlüğünün teminatıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-4/s15-1-tarihi-savunma.jpg",
+      "/uploads/lesson-images/6-3-4/s15-2-calismak-uretmek.jpg",
+      "/uploads/lesson-images/6-3-4/s15-3-milli-birlik-beraberlik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
