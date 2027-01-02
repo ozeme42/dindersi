@@ -134,25 +134,43 @@
     "isPublished": true,
     "content": "<ul><li>Peygamber Efendimiz doğduktan sonra sütannesi Halime'nin yanına, Sadoğulları yurduna verildi.</li><li>Sütannesi Halime onu öz evladı gibi sevdi ve aileye bolluk bereket getirdi.</li><li>Peygamberimiz dört yaşına kadar sütannesinin yanında sakin ve huzurlu bir şekilde yaşadı.</li></ul>",
     "title": "Sütanne Yanı ve Çocukluk Yılları",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s8-1-sutanne-bereket.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Altı yaşındayken annesi Hz. Amine ile Medine'ye giderek akrabalarını ve babasının kabrini ziyaret etti.</li><li>Dönüş yolunda annesi Ebva köyünde hastalanarak vefat etti.</li><li>Bunun üzerine dedesi Abdülmuttalib onu yanına aldı ve ölünceye kadar ona çok büyük bir şefkat gösterdi.</li></ul>",
     "isPublished": true,
     "title": "Annesinin Vefatı ve Dedesinin Himayesi",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s9-1-ebva-vefat-himaye.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "<ul><li>Dedesi vefat etmeden önce Peygamberimizi amcası Ebu Talib'e emanet etti.</li><li>Amcası Ebu Talib ve yengesi Fatıma ona kendi çocukları gibi baktı ve sıcak bir aile ortamı sundu.</li><li>Peygamberimiz on iki yaşındayken amcasıyla Şam'a ticaret yolculuğuna çıktı ve burada Rahip Bahira ile karşılaştı.</li></ul>",
     "title": "Amcası Ebu Talib'in Yanında ve Ticaret Yolculuğu",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-3/s10-1-sam-ticaret-kervani.jpg",
+      "/uploads/lesson-images/5-1-3/s10-2-rahip-bahira.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "isPublished": true,
     "title": "Peygamberimizin Üstün Ahlaki Özellikleri",
     "content": "<ul><li>Peygamberimiz çocukluğundan itibaren dürüst, güvenilir, adil ve merhametli bir insandı.</li><li>Hiçbir zaman cahiliye âdetlerine uymadı, kötü davranışlardan hep uzak durdu.</li><li>Ailesine her zaman maddi ve manevi destek oldu, çobanlık yaparak ailesinin ekonomisine katkı sağladı.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-3/s11-1-cobanlik-destek.jpg",
+      "/uploads/lesson-images/5-1-3/s11-2-durustluk-merhamet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "Bilgi Kartları",

@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Helal ve Temiz Beslenme",
     "content": "<ul><li>İslam dini temiz ve <mark>helal</mark> olan yiyeceklerin tüketilmesine büyük önem verir.</li><li>Yiyeceklerin helal olması emekle kazanılmasına ve yasaklı olmamasına bağlıdır.</li><li>Rızkın Allah'tan geldiği bilinciyle hareket edilmeli ve nimetlere şükredilmelidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s7-1-helal-temiz-gida.jpg",
+      "/uploads/lesson-images/5-3-2/s7-2-emek-rizik-sukur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Sofra Öncesi ve Sırasındaki Adab",
     "content": "<ul><li>Yemeğe <mark>Besmele</mark> ile başlamak ve sonunda \"Elhamdülillah\" diyerek şükretmek sünnettir.</li><li>Yemek daima <mark>sağ el</mark> ile yenilmeli ve herkes tabağın kendi önüne gelen kısmından almalıdır.</li><li>İkram edilen yemek eleştirilmemeli, ortak kaplara üflenmemeli ve su üç yudumda içilmelidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s9-1-besmele-sag-el.jpg",
+      "/uploads/lesson-images/5-3-2/s9-2-sofra-adabi-paylasim.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. İsraftan Kaçınma ve Ölçülülük",
     "content": "<ul><li>Nimetleri gereksiz yere harcamak yani <mark>israf</mark> etmek dinimizce yasaklanmıştır.</li><li>Peygamberimiz mideyi üç parçaya bölerek aşırı yemekten sakınılmasını tavsiye etmiştir.</li><li>Yemeğini bitirenler, diğerleri kalkmadan sofradan kalkmayarak sofra adabına uymalıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s11-1-israftan-kacinma.jpg",
+      "/uploads/lesson-images/5-3-2/s11-2-olculu-yeme.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

@@ -104,7 +104,12 @@
     "type": "content",
     "title": "Aile Hayatında Peygamberimiz",
     "content": "<ul><li>Peygamberimiz, aile fertlerine zaman ayırmış ve onlara <mark>sevgi ve şefkatle</mark> yaklaşmıştır.</li><li>O, eşine her durumda yardım eden, çocuklarına adaletli davranan bir aile reisiydi.</li><li>Aile, bireyin kişiliğinin şekillendiği ve toplumsal huzurun başladığı en temel kurumdur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s7-1-aile-sevgisi.jpg",
+      "/uploads/lesson-images/5-4-1/s7-2-ailede-adalet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "Ehlibeyt ve Önemi",
     "content": "<ul><li>Ehlibeyt, Peygamberimizin ev halkı anlamına gelir ve İslam'da <mark>özel bir yere</mark> sahiptir.</li><li>Peygamberimiz, Ehlibeyt'ini bir örtü altına alarak onlar için dua etmiştir.</li><li>Müslümanlar, Peygamberimize duydukları sevgi nedeniyle onun Ehlibeyt'ine de hürmet göstermişlerdir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s9-1-ehlibeyt-ortu.jpg",
+      "/uploads/lesson-images/5-4-1/s9-2-ehlibeyt-dua.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "Salli ve Barik Duaları",
     "content": "<ul><li>Namazlarda okuduğumuz bu dualar, Peygamberimize ve ailesine <mark>rahmet ve bereket</mark> dilemektir.</li><li>Bu dualar, Ehlibeyt'in Müslümanların gönlündeki yerini pekiştiren birer vesiledir.</li><li>Peygamberimizin sünnetinin sonraki nesillere aktarılmasında Ehlibeyt önemli bir rol üstlenmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s11-1-namazda-salavat.jpg",
+      "/uploads/lesson-images/5-4-1/s11-2-rahmet-bereket.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

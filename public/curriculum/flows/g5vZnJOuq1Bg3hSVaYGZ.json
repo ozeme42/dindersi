@@ -108,7 +108,14 @@
     "type": "content",
     "title": "1. Aile Hayatında Peygamberimiz",
     "content": "<ul><li>Aile, <mark>toplumsal hayatın temeli</mark> ve huzur kaynağıdır.</li><li>Peygamberimiz, aile bireylerine karşı her zaman şefkatli davranmıştır.</li><li>Aile içi iletişimde sevgi ve güven en önemli unsurdur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-1/s7-1-aile-sevgisi.jpg",
+      "/uploads/lesson-images/5-4-1/s7-2-ailede-adalet.jpg",
+      "/uploads/lesson-images/5-4-1/s9-1-ehlibeyt-ortu.jpg",
+      "/uploads/lesson-images/5-4-1/s9-2-ehlibeyt-dua.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -155,7 +162,14 @@
     "type": "content",
     "title": "2. Eş Olarak Peygamberimiz",
     "content": "<ul><li>Peygamberimiz eşlerine karşı <mark>nezaket ve hoşgörü</mark> göstermiştir.</li><li>Hz. Hatice ile olan evliliği, karşılıklı güven ve desteğe dayanır.</li><li>Eşler arasında huzur, sevgi ve merhametle sağlanır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s7-1-hz-hatice-evlilik.jpg",
+      "/uploads/lesson-images/5-4-2/s7-2-sadakat-destek.jpg",
+      "/uploads/lesson-images/5-4-2/s9-1-sevgi-nezaket.jpg",
+      "/uploads/lesson-images/5-4-2/s9-2-guzel-iletisim.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,7 +202,14 @@
     "type": "content",
     "title": "3. Baba ve Dede Olarak Peygamberimiz",
     "content": "<ul><li>Peygamberimiz çocuklarına karşı <mark>şefkatli ve adil</mark> bir babadır.</li><li>Torunları Hz. Hasan ve Hz. Hüseyin'e derin bir sevgi duymuştur.</li><li>Çocuklar ve torunlar, Peygamberimizin şefkatinden her zaman pay almıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s7-1-cocuklara-sevgi.jpg",
+      "/uploads/lesson-images/5-4-3/s7-2-kiz-cocuklari-deger.jpg",
+      "/uploads/lesson-images/5-4-4/s7-1-torunlar-aile-bagi.jpg",
+      "/uploads/lesson-images/5-4-4/s7-2-hasan-huseyin-sevgisi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

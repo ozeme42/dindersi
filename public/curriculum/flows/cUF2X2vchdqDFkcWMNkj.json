@@ -51,13 +51,23 @@
     "title": "1. Peygamberimizin Çocuklarla İletişimi — 1. Peygamberimizin Çocuklara Verdiği Değer ve Se",
     "content": "<ul><li>Peygamberimiz çocuklara karşı her zaman şefkat, sevgi ve merhametle yaklaşmıştır.</li><li>Çocuklarla oyunlar oynar, onlara selam verir ve meclisinde bulunmalarına izin verirdi.</li><li>Kuşu ölen Ebu Umeyr'i evinde ziyaret ederek onun üzüntüsünü paylaşmış ve onu teselli etmiştir.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s7-1-cocuklara-sevgi.jpg",
+      "/uploads/lesson-images/5-2-1/s7-2-ebu-umeyr-kus.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "content",
     "content": "<ul><li>Peygamberimiz hata yapan çocuklara asla kızmaz, onlara tatlı dille doğruyu öğretirdi.</li><li>Ezanı alaya alan Ebu Mahzure'ye hoşgörüyle yaklaşmış, ona ezan okumayı öğreterek Mekke müezzini yapmıştır.</li><li>Çocuklara yapabilecekleri sorumluluklar vererek onların öz güvenlerini geliştirmiştir.</li></ul>",
     "isPublished": true,
-    "title": "1. Peygamberimizin Çocuklarla İletişimi — 2. Hoşgörü, Eğitici Yaklaşım ve Öz Güven Kazandı"
+    "title": "1. Peygamberimizin Çocuklarla İletişimi — 2. Hoşgörü, Eğitici Yaklaşım ve Öz Güven Kazandı",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s9-1-hosgoru-egitim.jpg",
+      "/uploads/lesson-images/5-2-1/s9-2-sorumluluk-ozguven.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "isPublished": true,
@@ -102,13 +112,23 @@
     "isPublished": true,
     "content": "<ul><li>Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara sevgisini gösterirdi.</li><li>Çocukları dizine oturtur, onları bağrına basıp merhamet duyardı.</li><li>Asrısaadet döneminde yaşayan çocuklar Peygamberimizi çok severdi.</li></ul>",
     "title": "2. Çocukların Dünyasında Peygamberimiz — Peygamberimizin Çocuk Sevgisi",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-2/s6-1-cocuk-sevgisi.jpg",
+      "/uploads/lesson-images/5-2-2/s6-2-asri-saadet-cocuklar.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "<ul><li>Peygamberimiz için her çocuk özeldi ve yetimlerle daha çok ilgilenirdi.</li><li>Babası şehit olan Beşir'i kucaklayıp onu teselli etmişti.</li><li>Hz. Cafer'in yetim kalan çocuklarının velisi olduğunu söyleyip onları yalnız bırakmadı.</li></ul>",
     "title": "2. Çocukların Dünyasında Peygamberimiz — Yetim ve Korunmaya Muhtaç Çocuklar",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-2/s8-1-yetim-teselli.jpg",
+      "/uploads/lesson-images/5-2-2/s8-2-yetim-himaye.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "isPublished": true,
@@ -153,13 +173,23 @@
     "title": "3. Peygamberimizin Yanında Yetişen Çocuklar — Peygamberimizin Yanındaki Çocuklar",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>Asrısaadet döneminde bazı çocuklar Peygamberimizin yanında yetişti ve onunla aynı evi paylaştı.</li><li>Peygamberimiz çevresindeki çocukların her biriyle tek tek ilgilendi.</li><li>Çocukların Peygamberimizle ilgili anıları onların sevgisini ve bağlılığını gösterir.</li></ul>"
+    "content": "<ul><li>Asrısaadet döneminde bazı çocuklar Peygamberimizin yanında yetişti ve onunla aynı evi paylaştı.</li><li>Peygamberimiz çevresindeki çocukların her biriyle tek tek ilgilendi.</li><li>Çocukların Peygamberimizle ilgili anıları onların sevgisini ve bağlılığını gösterir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-2-3/s6-1-yanindaki-cocuklar.jpg",
+      "/uploads/lesson-images/5-2-3/s6-2-cocuk-sahabiler.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "3. Peygamberimizin Yanında Yetişen Çocuklar — İlk Müslüman Çocuk: Hz. Ali",
     "type": "content",
     "content": "<ul><li>Hz. Ali beş yaşından itibaren Peygamberimizin yanında yaşamaya başladı.</li><li>Kendi tercihiyle İslam'ı seçti ve ilk Müslüman çocuk oldu.</li><li>Hicret gecesi Hz. Muhammed'in yatağına yatarak büyük bir fedakarlık gösterdi.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-3/s8-1-hz-ali-genclik.jpg",
+      "/uploads/lesson-images/5-2-3/s8-2-hicret-fedakarlik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "📊 Peygamberimizin Yanında Yetişen Çocuk Sahabiler Tablosu",

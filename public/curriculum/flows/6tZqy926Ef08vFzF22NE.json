@@ -103,19 +103,34 @@
     "isPublished": true,
     "title": "Hz. Muhammed'in (sav) Dünyaya Gelişi",
     "content": "<ul><li>Peygamberimiz Hz. Muhammed (sav), 571 yılında Mekke'de dünyaya gelmiştir.</li><li>Doğduğu gece, tarihte Fil Vakası'nın yaşandığı yılın Rebiyülevvel ayının 12. gecesidir.</li><li>Müslümanlar her yıl bu kutlu günü 'Mevlit Kandili' olarak neşeyle kutlarlar.</li><li>Doğmadan önce babası Abdullah'ı kaybeden Peygamberimiz, yetim olarak doğmuştur.</li><li>Dedesi Abdülmuttalib, ona 'yerde ve gökte övülsün' dileğiyle Muhammed ismini vermiştir.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-2/s7-1-kutlu-dogum-571.jpg",
+      "/uploads/lesson-images/5-1-2/s7-2-mevlit-sevinci.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Mekke'nin sıcak iklimi bebeklerin sağlıklı büyümesini engelliyordu.</li><li>Mekke halkı, çocuklarının daha düzgün bir Arapça konuşmasını istiyordu.</li><li>Bu yüzden bebekler, havası temiz olan yaylalarda göçebe sütannelere verilirdi.</li><li>Böylece çocukların hem daha sağlıklı büyümesi hem de dili iyi konuşması amaçlanıyordu.</li></ul>",
     "type": "content",
     "title": "Sütanneye Verilme Sebepleri",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-2/s8-1-temiz-yayla-havasi.jpg",
+      "/uploads/lesson-images/5-1-2/s8-2-durust-arapca-yayla.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "Sütannesi Halime Hatun ve Çocukluk Yılları",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>Peygamberimiz yetim olduğu için başlangıçta onu kimse almak istememişti.</li><li>Sadoğulları kabilesinden Halime Hatun, onu sevgiyle bağrına bastı.</li><li>Peygamberimiz çocukluğunun ilk iki yılını Halime Hatun'un yanında, yaylada geçirdi.</li><li>Mekke'deki salgın hastalıklar nedeniyle annesi Amine onun bir süre daha yaylada kalmasını istedi.</li></ul>"
+    "content": "<ul><li>Peygamberimiz yetim olduğu için başlangıçta onu kimse almak istememişti.</li><li>Sadoğulları kabilesinden Halime Hatun, onu sevgiyle bağrına bastı.</li><li>Peygamberimiz çocukluğunun ilk iki yılını Halime Hatun'un yanında, yaylada geçirdi.</li><li>Mekke'deki salgın hastalıklar nedeniyle annesi Amine onun bir süre daha yaylada kalmasını istedi.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-2/s9-1-halime-hatun-sevgi.jpg",
+      "/uploads/lesson-images/5-1-2/s9-2-yayla-cocukluk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "categories": [

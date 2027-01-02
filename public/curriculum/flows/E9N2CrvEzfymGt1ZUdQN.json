@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Peygamberimizin Giyim Kuşam İlkeleri",
     "content": "<ul><li>Peygamber Efendimizin giyim anlayışında <mark>temizlik</mark>, <mark>sadelik</mark> ve <mark>ölçülülük</mark> olmak üzere üç temel ilke öne çıkar.</li><li>O, 'Sadelik imandandır' buyurarak gösterişli ve abartılı kıyafetlerden kaçınmayı tavsiye etmiştir.</li><li>Bununla birlikte imkânı olduğu hâlde eski ve dağınık giyinmeyi onaylamamış, Allah'ın verdiği nimetin kulun üzerinde görünmesini istemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-3/s7-1-sadelik-temizlik.jpg",
+      "/uploads/lesson-images/5-3-3/s7-2-olculu-giyim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Mütevazılık ve Kibrin Reddi",
     "content": "<ul><li>Peygamberimiz giyimiyle kendisini toplumdan ayırmamış, insanlarla arasına mesafe koymayan <mark>mütevazı</mark> bir yaşam sürmüştür.</li><li>Elbisesini gösteriş ve üstünlük taslamak için giymeyi <mark>kibir</mark> olarak görmüş ve bunu menetmiştir.</li><li>Zengin olan Müslümanların varlıklarını üstünlük aracı yapmak yerine <mark>sadaka</mark> ve infak ile paylaşması gerekir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-3/s9-1-mutevazilik.jpg",
+      "/uploads/lesson-images/5-3-3/s9-2-kibirden-kacinma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. İtidal, Tesettür ve Tasarruf",
     "content": "<ul><li>Giyim kuşamda dengeli ve ölçülü olmak anlamına gelen <mark>itidal</mark> esastır.</li><li>Kur'an-ı Kerim'de giysi hem bir süs hem de dinen örtünmeyi ifade eden <mark>tesettür</mark> aracı olarak tanımlanmıştır.</li><li>Marka ısrarcılığı ve aşırı harcamalardan kaçınarak kaynaklarda <mark>tasarruf</mark> sağlamak ve <mark>israf</mark> yapmamak dinimizin emridir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-3/s11-1-tesettur-ortu.jpg",
+      "/uploads/lesson-images/5-3-3/s11-2-tasarruf-denge.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

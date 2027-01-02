@@ -139,7 +139,12 @@
     "title": "1. Peygamberimizin Çocuklara Verdiği Değer ve Sevgi",
     "content": "<ul><li>Peygamberimiz çocuklara karşı her zaman şefkat, sevgi ve merhametle yaklaşmıştır.</li><li>Çocuklarla oyunlar oynar, onlara selam verir ve meclisinde bulunmalarına izin verirdi.</li><li>Kuşu ölen Ebu Umeyr'i evinde ziyaret ederek onun üzüntüsünü paylaşmış ve onu teselli etmiştir.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s7-1-cocuklara-sevgi.jpg",
+      "/uploads/lesson-images/5-2-1/s7-2-ebu-umeyr-kus.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "trueFalseList",
@@ -176,7 +181,12 @@
     "type": "content",
     "content": "<ul><li>Peygamberimiz hata yapan çocuklara asla kızmaz, onlara tatlı dille doğruyu öğretirdi.</li><li>Ezanı alaya alan Ebu Mahzure'ye hoşgörüyle yaklaşmış, ona ezan okumayı öğreterek Mekke müezzini yapmıştır.</li><li>Çocuklara yapabilecekleri sorumluluklar vererek onların öz güvenlerini geliştirmiştir.</li></ul>",
     "isPublished": true,
-    "title": "2. Hoşgörü, Eğitici Yaklaşım ve Öz Güven Kazandırma"
+    "title": "2. Hoşgörü, Eğitici Yaklaşım ve Öz Güven Kazandırma",
+    "images": [
+      "/uploads/lesson-images/5-2-1/s9-1-hosgoru-egitim.jpg",
+      "/uploads/lesson-images/5-2-1/s9-2-sorumluluk-ozguven.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -209,7 +219,12 @@
     "content": "<ul><li>Peygamberimiz kız ve erkek çocukları arasında adaletli olunmasını önemle tavsiye etmiştir.</li><li>Cahiliye dönemindeki kız çocuklarını küçük görme anlayışını tamamen yıkmıştır.</li><li>Çocukların Allah'ın bir emaneti olduğunu vurgulamış ve yetimlerin korunmasını istemiştir.</li></ul>",
     "title": "3. Çocuklar Arasında Adalet ve Kız Çocuklarına Verilen Önem",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-1/s11-1-cocuklar-arasi-adalet.jpg",
+      "/uploads/lesson-images/5-2-1/s11-2-kiz-cocuklari-emanet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

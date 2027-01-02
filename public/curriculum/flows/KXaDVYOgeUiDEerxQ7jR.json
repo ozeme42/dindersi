@@ -104,7 +104,14 @@
     "type": "content",
     "title": "1. Peygamberimizin Temizlik Adabı",
     "content": "<ul><li>Hz. Peygamber temizliği <mark>imanın yarısı</mark> olarak nitelendirmiştir.</li><li>Temizlik; <mark>maddi</mark> (beden, elbise, çevre) ve <mark>manevi</mark> (kalp, günahlardan arınma) olmak üzere ikiye ayrılır.</li><li>Taharet, dinen pis kabul edilen kirlerden su veya benzeri maddelerle arınmaktır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-1/s7-1-temizlik-iman.jpg",
+      "/uploads/lesson-images/5-3-1/s7-2-abdest-taharet.jpg",
+      "/uploads/lesson-images/5-3-1/s9-1-maddi-temizlik.jpg",
+      "/uploads/lesson-images/5-3-1/s9-2-manevi-temizlik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -151,7 +158,14 @@
     "type": "content",
     "title": "2. Peygamberimizin Yeme İçme Adabı",
     "content": "<ul><li>Yeme içme adabı, beslenirken dikkat edilmesi gereken <mark>sofra kurallarını</mark> ve ölçüleri ifade eder.</li><li>İslam dini, yiyeceklerin hem <mark>helal</mark> yollardan kazanılmasını hem de temiz olmasını ister.</li><li>Peygamberimiz rızkın Allah tarafından verildiğini hatırlatarak israftan kaçınmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-2/s7-1-helal-temiz-gida.jpg",
+      "/uploads/lesson-images/5-3-2/s7-2-emek-rizik-sukur.jpg",
+      "/uploads/lesson-images/5-3-2/s9-1-besmele-sag-el.jpg",
+      "/uploads/lesson-images/5-3-2/s9-2-sofra-adabi-paylasim.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +198,14 @@
     "type": "content",
     "title": "3. Peygamberimizin Giyim Kuşam Adabı",
     "content": "<ul><li>Peygamberimizin giyim kuşamındaki üç temel ilke; <mark>temiz, sade ve ölçülü</mark> giyinmektir.</li><li>Hz. Muhammed <mark>sadelik imandandır</mark> buyurarak abartılı ve gösterişli giyinmeyi uygun bulmamıştır.</li><li>İmkanlar ölçüsünde temiz ve düzgün giyinmek, Allah'ın verdiği nimeti üzerimizde sergilemek güzel görülmüştür.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-3-3/s7-1-sadelik-temizlik.jpg",
+      "/uploads/lesson-images/5-3-3/s7-2-olculu-giyim.jpg",
+      "/uploads/lesson-images/5-3-3/s9-1-mutevazilik.jpg",
+      "/uploads/lesson-images/5-3-3/s9-2-kibirden-kacinma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Çocuklara Sevgi ve Şefkat",
     "content": "<ul><li>Peygamberimiz çocuklara her zaman <mark>sevgi ve şefkatle</mark> yaklaşmıştır.</li><li>Çocukların dünya hayatının süsü olduğunu belirtmiş, onlara değer vermiştir.</li><li>Kız çocuklarına karşı gösterdiği sevgi, o dönemin anlayışına karşı bir devrim niteliğindedir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s7-1-cocuklara-sevgi.jpg",
+      "/uploads/lesson-images/5-4-3/s7-2-kiz-cocuklari-deger.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Adalet ve Örnek Baba",
     "content": "<ul><li>Çocukları arasında <mark>adaleti gözetmiş</mark>, kız-erkek ayrımı yapmamıştır.</li><li>Hz. Fatıma'yı gördüğünde ayağa kalkar, elinden tutar ve ona derin saygı gösterirdi.</li><li>Aile içi anlaşmazlıklarda arabuluculuk yaparak huzuru korumayı öğütlemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s9-1-adalet-saygi.jpg",
+      "/uploads/lesson-images/5-4-3/s9-2-aile-barisi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Hüzün ve Sabır",
     "content": "<ul><li>Evlat acısı gibi zor anlarda bile <mark>sabır ve tevekkül</mark> göstermiştir.</li><li>İbrahim vefat ettiğinde gözyaşlarını tutamamış ancak Allah'ın rızasına aykırı söz söylememiştir.</li><li>Çocuklarının vefatı karşısında insani duygularını gizlememiş, metanetini korumuştur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-3/s11-1-sabir-tevekkul.jpg",
+      "/uploads/lesson-images/5-4-3/s11-2-allaha-teslimiyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

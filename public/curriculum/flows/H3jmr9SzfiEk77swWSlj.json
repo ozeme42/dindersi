@@ -102,13 +102,23 @@
     "content": "<ul><li>İlk peygamber Hz. Âdem, son peygamber ise Hz. Muhammed'dir (sav).</li><li>Peygamber Efendimiz Arap Yarımadası'nın Hicaz bölgesinde yer alan Mekke şehrinde doğmuştur.</li><li>Mekke, Kur'an-ı Kerim'de şehirlerin anası anlamına gelen Ümmülkura olarak anılır.</li><li>Müslümanların kıblesi olan Kâbe, Mekke şehrinde bulunmaktadır.</li><li>Kâbe, Hz. İbrahim ve oğlu Hz. İsmail tarafından yeniden inşa edilmiştir.</li></ul>",
     "type": "content",
     "isPublished": true,
-    "title": "Peygamberimizin Doğduğu Şehir: Mekke ve Kâbe"
+    "title": "Peygamberimizin Doğduğu Şehir: Mekke ve Kâbe",
+    "images": [
+      "/uploads/lesson-images/5-1-1/s7-1-mekke-vadisi.jpg",
+      "/uploads/lesson-images/5-1-1/s7-2-kabe-makke.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Fil Vakası ve Kâbe'nin Korunması",
     "isPublished": true,
     "content": "<ul><li>Yemen Valisi Ebrehe, Kâbe'ye olan ilgiyi azaltmak için San'a şehrinde büyük bir kilise yaptırdı.</li><li>İstediği ilgiyi göremeyince Kâbe'yi yıkmak amacıyla fillerle desteklenmiş büyük bir ordu kurdu.</li><li>Peygamberimizin dedesi Abdülmuttalib, Kâbe'yi gerçek sahibi olan Allah'ın koruyacağını ifade etti.</li><li>Ebrehe'nin ordusu, Allah'ın gönderdiği ebabil kuşlarının attığı taşlarla bozguna uğradı.</li><li>İslam tarihinde bu önemli olaya Fil Vakası, yaşandığı yıla ise Fil Yılı adı verilmiştir.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-1-1/s8-1-fil-ordusu.jpg",
+      "/uploads/lesson-images/5-1-1/s8-2-ebabil-kuslari.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "htmlSlide",
@@ -119,13 +129,23 @@
     "type": "content",
     "title": "Cahiliye Dönemi ve Sosyal Yaşam",
     "isPublished": true,
-    "content": "<ul><li>İslam öncesinde haksızlık, kibir ve putperestlik yaygın olduğu için bu döneme Cahiliye Dönemi denir.</li><li>Toplumda güçlüler zayıfları ezer, kadınlara ve kölelere eşit davranılmazdı.</li><li>İnsanlar çöllerde göçebe yaşayan bedeviler ve şehirlerde yerleşik yaşayan hadariler olarak ayrılırdı.</li><li>Savaşmanın yasak olduğu haram aylarda kurulan panayırlar, Mekke'nin sosyal ve ticari hayatını canlandırırdı.</li></ul>"
+    "content": "<ul><li>İslam öncesinde haksızlık, kibir ve putperestlik yaygın olduğu için bu döneme Cahiliye Dönemi denir.</li><li>Toplumda güçlüler zayıfları ezer, kadınlara ve kölelere eşit davranılmazdı.</li><li>İnsanlar çöllerde göçebe yaşayan bedeviler ve şehirlerde yerleşik yaşayan hadariler olarak ayrılırdı.</li><li>Savaşmanın yasak olduğu haram aylarda kurulan panayırlar, Mekke'nin sosyal ve ticari hayatını canlandırırdı.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-1/s10-1-bedevi-hadari.jpg",
+      "/uploads/lesson-images/5-1-1/s10-2-mekke-panayir.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "İslam Öncesi Dinî Yapı ve Zemzem Kuyusu",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>Arap Yarımadası'nda en yaygın inanç putperestlikti ve Mekkeliler yaptıkları putlara taparlardı.</li><li>Toplumda Hristiyanlık ve Yahudilik dışında Hz. İbrahim'in tevhit inancını koruyan Hanifler de vardı.</li><li>Zemzem suyu, Hz. Hacer'in oğlu Hz. İsmail için su aradığı sırada Allah tarafından ihsan edilmiştir.</li><li>Zamanla yeri unutulan Zemzem kuyusu, Peygamberimizin dedesi Abdülmuttalib tarafından yeniden kazılarak çıkarılmıştır.</li></ul>"
+    "content": "<ul><li>Arap Yarımadası'nda en yaygın inanç putperestlikti ve Mekkeliler yaptıkları putlara taparlardı.</li><li>Toplumda Hristiyanlık ve Yahudilik dışında Hz. İbrahim'in tevhit inancını koruyan Hanifler de vardı.</li><li>Zemzem suyu, Hz. Hacer'in oğlu Hz. İsmail için su aradığı sırada Allah tarafından ihsan edilmiştir.</li><li>Zamanla yeri unutulan Zemzem kuyusu, Peygamberimizin dedesi Abdülmuttalib tarafından yeniden kazılarak çıkarılmıştır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/5-1-1/s11-1-hanif-inanci.jpg",
+      "/uploads/lesson-images/5-1-1/s11-2-zemzem-kuyusu.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "title": "Bilgi Kartları",

@@ -128,7 +128,12 @@
     "isPublished": true,
     "content": "<ul><li>Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara sevgisini gösterirdi.</li><li>Çocukları dizine oturtur, onları bağrına basıp merhamet duyardı.</li><li>Asrısaadet döneminde yaşayan çocuklar Peygamberimizi çok severdi.</li></ul>",
     "title": "Peygamberimizin Çocuk Sevgisi",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-2/s6-1-cocuk-sevgisi.jpg",
+      "/uploads/lesson-images/5-2-2/s6-2-asri-saadet-cocuklar.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "paragraphWithBlanks": "Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara büyük bir [1] gösterirdi. Onları dizine oturtup bağrına basarak her zaman [2] duyardı. Hz. Peygamber'in yaşadığı [3] döneminde yetişen çocuklar da onu çok severdi.",
@@ -161,7 +166,12 @@
     "content": "<ul><li>Peygamberimiz için her çocuk özeldi ve yetimlerle daha çok ilgilenirdi.</li><li>Babası şehit olan Beşir'i kucaklayıp onu teselli etmişti.</li><li>Hz. Cafer'in yetim kalan çocuklarının velisi olduğunu söyleyip onları yalnız bırakmadı.</li></ul>",
     "title": "Yetim ve Korunmaya Muhtaç Çocuklar",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-2-2/s8-1-yetim-teselli.jpg",
+      "/uploads/lesson-images/5-2-2/s8-2-yetim-himaye.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "trueFalseList",
@@ -198,7 +208,12 @@
     "title": "Peygamberimizi Örnek Alan Çocuklar",
     "content": "<ul><li>Çocuk sahabiler Peygamberimizin tavsiyelerine uymaya çalışırlardı.</li><li>Doğruluktan ayrılmaz, büyüklerine saygı ve küçüklere sevgi gösterirlerdi.</li><li>Çevreye zarar vermez, aile büyüklerine ev işlerinde yardımcı olurlardı.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/5-2-2/s10-1-saygi-sevgi-dogruluk.jpg",
+      "/uploads/lesson-images/5-2-2/s10-2-cevre-aile-yardim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [

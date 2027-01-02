@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Peygamberimizin Torunları ve Aile Bağları",
     "content": "<ul><li>Peygamberimizin kızları Hz. Zeyneb, Hz. Rukıyye ve Hz. Fatıma'dan toplam <mark>sekiz torunu</mark> dünyaya gelmiştir.</li><li>Hz. Fatıma ile Hz. Ali'nin evliliğinden Hasan, Hüseyin, Muhassin, Ümmü Gülsüm ve Zeyneb doğmuştur.</li><li>Peygamberimizin mübarek soyu Hz. Hasan ve Hz. Hüseyin üzerinden devam etmiş; Hz. Hüseyin'in soyuna <mark>seyit</mark>, Hz. Hasan'ın soyuna ise <mark>şerif</mark> denilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s7-1-torunlar-aile-bagi.jpg",
+      "/uploads/lesson-images/5-4-4/s7-2-hasan-huseyin-sevgisi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Torunlarına Gösterdiği Sevgi, Şefkat ve Hoşgörü",
     "content": "<ul><li>Peygamberimiz torunlarıyla oyunlar oynar, onları omuzlarında taşır ve onlara <mark>şefkatle</mark> yaklaşırdı.</li><li>Mescid-i Nebevi'de hutbe okurken kırmızı gömlekli torunlarının acemi adımlarla yürüdüğünü görünce konuşmasını kesip minberden inerek onları kucaklamıştır.</li><li>Namazda secde halindeyken torunları sırtına çıktığında sabırla inmelerini bekler, secde süresini onlar için uzatırdı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s9-1-torunlarla-oyun.jpg",
+      "/uploads/lesson-images/5-4-4/s9-2-sefkat-hosgoru.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Torunlarına Karşı Görevleri ve Sünnet Uygulamaları",
     "content": "<ul><li>Hz. Ali çocuklarına 'savaş' anlamına gelen 'Harp' ismini vermek istediğinde Peygamberimiz buna engel olarak iyilik ve güzellik anlamına gelen <mark>Hasan ve Hüseyin</mark> isimlerini vermiştir.</li><li>Torunları doğduğunda onlar için <mark>akika kurbanı</mark> kesmiş ve saçlarının ağırlığınca gümüşü sadaka olarak dağıttırmıştır.</li><li>Hz. Hasan ve Hz. Hüseyin için <mark>\"Dünyadaki iki reyhanım\"</mark> ve \"Cennet gençlerinin iki efendisi\" buyurarak onlara sevgiyle dua etmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-4/s11-1-guzel-isim-koyma.jpg",
+      "/uploads/lesson-images/5-4-4/s11-2-akika-sadaka-sunnet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

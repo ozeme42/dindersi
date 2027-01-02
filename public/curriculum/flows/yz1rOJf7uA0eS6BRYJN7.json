@@ -104,7 +104,14 @@
     "type": "content",
     "title": "1. Peygamberimizin Doğduğu Çevre",
     "content": "<ul><li>Peygamberimiz <mark>Mekke</mark> şehrinde dünyaya gelmiştir.</li><li>Mekke, Arap Yarımadası'nın <mark>Hicaz</mark> bölgesinde yer alır.</li><li>Yemen Valisi Ebrehe Kâbe'yi yıkmak için <mark>Fil Vakası</mark>'nı gerçekleştirmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-1/s7-1-mekke-vadisi.jpg",
+      "/uploads/lesson-images/5-1-1/s7-2-kabe-makke.jpg",
+      "/uploads/lesson-images/5-1-1/s8-1-fil-ordusu.jpg",
+      "/uploads/lesson-images/5-1-1/s8-2-ebabil-kuslari.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -151,7 +158,14 @@
     "type": "content",
     "title": "2. Peygamberimizin Doğumu",
     "content": "<ul><li>Peygamberimiz <mark>571</mark> yılında Fil Vakası'ndan kısa süre sonra doğmuştur.</li><li>Babası <mark>Abdullah</mark>, annesi <mark>Amine</mark>'dir.</li><li>Doğumundan sonra sağlıklı büyümesi için <mark>Sadoğulları</mark> yurduna sütanneye verilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-2/s7-1-kutlu-dogum-571.jpg",
+      "/uploads/lesson-images/5-1-2/s7-2-mevlit-sevinci.jpg",
+      "/uploads/lesson-images/5-1-2/s8-1-temiz-yayla-havasi.jpg",
+      "/uploads/lesson-images/5-1-2/s8-2-durust-arapca-yayla.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +198,14 @@
     "type": "content",
     "title": "3. Peygamberimizin Çocukluğu",
     "content": "<ul><li>Sütannesi <mark>Halime</mark>'nin yanında dört yaşına kadar kalmıştır.</li><li>Altı yaşındayken annesi ile <mark>Medine</mark> ziyareti dönüşü annesi vefat etmiştir.</li><li>Annesinin vefatından sonra dedesi <mark>Abdülmuttalib</mark> ile yaşamaya başlamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-1-3/s8-1-sutanne-bereket.jpg",
+      "/uploads/lesson-images/5-1-3/s9-1-ebva-vefat-himaye.jpg",
+      "/uploads/lesson-images/5-1-3/s10-1-sam-ticaret-kervani.jpg",
+      "/uploads/lesson-images/5-1-3/s10-2-rahip-bahira.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

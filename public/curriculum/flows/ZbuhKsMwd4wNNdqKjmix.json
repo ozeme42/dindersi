@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Hz. Hatice ile Örnek Evlilik Hayatı",
     "content": "<ul><li>Peygamberimiz ilk evliliğini <mark>Hz. Hatice</mark> ile gerçekleştirmiş ve onunla ömür boyu süren bir hayat arkadaşlığı kurmuştur.</li><li>İlk vahiy geldiğinde yaşanan heyecanı ilk olarak Hz. Hatice ile paylaşmış, ondan büyük bir <mark>vefa</mark> ve destek görmüştür.</li><li>Hz. Hatice'nin vefatından sonra bile onu her zaman rahmetle anmış, dostlarına ve akrabalarına ikramda bulunarak ahde vefa göstermiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s7-1-hz-hatice-evlilik.jpg",
+      "/uploads/lesson-images/5-4-2/s7-2-sadakat-destek.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Hz. Aişe ile Sevgi ve Nezaket Dolu İletişim",
     "content": "<ul><li>Hz. Hatice'nin vefatından sonra <mark>Hz. Aişe</mark> ile dokuz yıl süren örnek bir evlilik hayatı yaşamıştır.</li><li>Eşine karşı son derece nazik davranmış, ona 'Uveyş' ve 'Hümeyra' gibi güzel ve tatlı sözlerle hitap etmiştir.</li><li>Eşlerinin isteklerine değer vermiş, Habeşlilerin gösterisini izlemek isteyen Hz. Aişe'nin bu isteğini geri çevirmemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s9-1-sevgi-nezaket.jpg",
+      "/uploads/lesson-images/5-4-2/s9-2-guzel-iletisim.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Ev İşlerinde Yardımlaşma ve Sorumluluk",
     "content": "<ul><li>Peygamberimiz evde oturan ve sadece emir veren biri olmamış, aksine <mark>sorumluluk</mark> bilinciyle hareket etmiştir.</li><li>Elbisesini temizler, koyununu sağıverir ve kendi işlerini bizzat kendisi görerek eşine ev işlerinde yardımcı olurdu.</li><li>'Sizin en hayırlınız ailesine karşı en hayırlı olanınızdır' hadisiyle aileye verilen değeri ve güzel ahlakı vurgulamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/5-4-2/s11-1-ev-isleri-yardim.jpg",
+      "/uploads/lesson-images/5-4-2/s11-2-sorumluluk-paylasimi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
