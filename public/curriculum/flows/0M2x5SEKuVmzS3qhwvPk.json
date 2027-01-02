@@ -100,7 +100,14 @@
     "type": "content",
     "title": "1. Ahlaki Özellikleri",
     "content": "<ul><li>Peygamberimiz gençliğinde <mark>ticaretle</mark> uğraşmış ve dürüstlüğüyle tanınmıştır.</li><li>İnsanlara karşı her zaman <mark>sevgi, saygı ve adalet</mark> ile yaklaşmıştır.</li><li>Emanetleri korumadaki titizliği nedeniyle ona <mark>Muhammedülemin</mark> denilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-1/s7-1-genclik-ticaret.jpg",
+      "/uploads/lesson-images/6-1-1/s8-1-el-emin-durustluk.jpg",
+      "/uploads/lesson-images/6-1-1/s9-1-hilfulfudul-adalet.jpg",
+      "/uploads/lesson-images/6-1-1/s10-1-kabe-hakemligi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -147,7 +154,14 @@
     "type": "content",
     "title": "2. Cahiliye Dönemi",
     "content": "<ul><li>Toplumda <mark>soy üstünlüğü</mark> ve kabilecilik anlayışı hakimdi.</li><li>Zayıf olanlar, kadınlar ve çocuklar sık sık <mark>haksızlığa</mark> uğruyordu.</li><li>İnsanlar putlara tapıyor ve <mark>kötü alışkanlıklar</mark> yaygınlaşıyordu.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-1/s9-1-hilfulfudul-adalet.jpg",
+      "/uploads/lesson-images/6-1-1/s10-1-kabe-hakemligi.jpg",
+      "/uploads/lesson-images/6-1-1/s11-1-sevgi-saygi-evlilik.jpg",
+      "/uploads/lesson-images/6-1-1/s11-2-huzurlu-yuva.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -180,7 +194,14 @@
     "type": "content",
     "title": "3. Vahyin Gelişi",
     "content": "<ul><li>Peygamberimiz toplumdaki adaletsizliklerden dolayı <mark>tefekkür</mark> etmeyi seçmiştir.</li><li><mark>Hira Mağarası</mark>, onun yalnız kalıp kâinatı düşündüğü yer olmuştur.</li><li>Vahiy öncesi dönemde rüyaların çıkması <mark>peygamberliğin</mark> ilk işaretleridir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-2/s7-1-hira-magarasi.jpg",
+      "/uploads/lesson-images/6-1-2/s7-2-ilk-vahiy-nuru.jpg",
+      "/uploads/lesson-images/6-1-2/s9-1-habesistan-hicret.jpg",
+      "/uploads/lesson-images/6-1-2/s9-2-medine-hicreti.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

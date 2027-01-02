@@ -117,7 +117,14 @@
     "type": "content",
     "title": "1. Peygamberimizin Allah'a Bağlılığı",
     "content": "<ul><li>Hz. Muhammed (sav) <mark>Allah'a olan bağlılığını</mark> hayatının her alanında göstermiştir.</li><li>Yüce Allah'ın sevgisini kazanmanın yolları <mark>Kur'an-ı Kerim'de</mark> en güzel şekilde anlatılmıştır.</li><li>İbadet etmek, Allah'a olan sevgi ve <mark>bağlılığı göstermenin</mark> en güzel yollarından biridir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s7-1-allaha-baglilik-dua.jpg",
+      "/uploads/lesson-images/6-3-1/s7-2-gunluk-dua.jpg",
+      "/uploads/lesson-images/6-3-1/s9-1-takva-cevre-bilinci.jpg",
+      "/uploads/lesson-images/6-3-1/s9-2-vefa-merhamet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -164,7 +171,14 @@
     "type": "content",
     "title": "2. Peygamberimizin Hayatında Namaz",
     "content": "<ul><li>Peygamber Efendimiz namazı çok sever ve namaz kılmak ona <mark>huzur</mark> verirdi.</li><li>Kur'an-ı Kerim'de salat olarak geçen <mark>namaz</mark>, insanın ruh sağlığını koruyan en önemli ibadettir.</li><li>Hz. Peygamber zor ve çetin olan <mark>savaş zamanlarında</mark> bile namazını kılmayı ihmal etmemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s7-1-namaz-huzur.jpg",
+      "/uploads/lesson-images/6-3-2/s7-2-namaz-siginak.jpg",
+      "/uploads/lesson-images/6-3-2/s9-1-ruhun-sifasi-namaz.jpg",
+      "/uploads/lesson-images/6-3-2/s9-2-gozumun-nuru-namaz.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "clozeParagraph",
@@ -197,7 +211,14 @@
     "type": "content",
     "title": "3. Peygamberimizin Hayatında Şükür",
     "content": "<ul><li>Yüce Allah insanları en güzel biçimde yaratmış ve <mark>kendimizi başkalarıyla</mark> kıyaslamamızı istememiştir.</li><li>İnsan, zorluk anında bile Allah'ın kulları için bir hayır dilediğini bilmeli ve <mark>hamdetmelidir</mark>.</li><li>Eksikliklere odaklanmak yerine <mark>sahip olunanları takdir etmek</mark> insana mutluluk verir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s7-1-nimetlerin-farkina-varma.jpg",
+      "/uploads/lesson-images/6-3-3/s7-2-sukur-huzur.jpg",
+      "/uploads/lesson-images/6-3-3/s9-1-sabir-hamd.jpg",
+      "/uploads/lesson-images/6-3-3/s9-2-insanlara-tesekkur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

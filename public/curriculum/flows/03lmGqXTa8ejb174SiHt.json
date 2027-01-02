@@ -100,7 +100,13 @@
     "type": "content",
     "title": "Toplumsal İlişkilerde Nezaket",
     "content": "<ul><li>Peygamberimiz <mark>selamlaşmaya</mark> büyük önem verirdi.</li><li>İnsanlara karşı her zaman <mark>tebessüm</mark> ederdi.</li><li>Herkesin halini hatırını sorar, kimseyi dışlamazdı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s7-1-sevgi-saygi-iletisim.jpg",
+      "/uploads/lesson-images/6-4-1/s7-2-merhamet-ve-deger.jpg",
+      "/uploads/lesson-images/6-4-1/s9-1-selamlasma-tebessum.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -147,7 +153,13 @@
     "type": "content",
     "title": "Sosyal Sorumluluk ve Vefa",
     "content": "<ul><li><mark>Sılayırahim</mark> yaparak akrabalık bağlarını korurdu.</li><li>Komşuluk haklarına riayet edilmesini emrederdi.</li><li><mark>Vefa</mark> duygusuyla dostlukları sürdürürdü.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s9-2-toplumsal-huzur.jpg",
+      "/uploads/lesson-images/6-4-1/s11-1-silayirahim-akrabalik.jpg",
+      "/uploads/lesson-images/6-4-1/s11-2-komsuluk-ikrami.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -180,13 +192,25 @@
     "type": "content",
     "title": "Çevre Bilinci ve Emanet",
     "content": "<ul><li>Yeryüzü, Allah'ın insana emanet ettiği bir <mark>emanettir</mark>.</li><li>Doğal kaynakları kullanırken <mark>israf</mark> edilmemelidir.</li><li>Dengeyi bozmadan tabiatla uyum içinde yaşanmalıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s7-1-yeryuzu-emaneti.jpg",
+      "/uploads/lesson-images/6-4-2/s7-2-cevre-sorumlulugu.jpg",
+      "/uploads/lesson-images/6-4-2/s9-1-fidan-dikme.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Doğayı Koruma ve Ağaçlandırma",
     "content": "<ul><li>Peygamberimiz <mark>ağaç</mark> dikmeyi teşvik etmiştir.</li><li>Dikilen her ağaçtan yararlananlar için <mark>sadaka</mark> sevabı vardır.</li><li>Canlılara karşı şefkatli olunması öğütlenmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s9-2-yesil-alan-koruma.jpg",
+      "/uploads/lesson-images/6-4-2/s11-1-hayvanlara-merhamet.jpg",
+      "/uploads/lesson-images/6-4-2/s11-2-su-israftan-kacinma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

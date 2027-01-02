@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Genel İletişim ve Değer Veren Yaklaşım",
     "content": "<ul><li>Hz. Peygamber, insanlarla sevgi, saygı ve <mark>güler yüzle</mark> iletişim kurmuştur.</li><li>Büyük küçük, zengin fakir fark etmeksizin toplumun her kesimine değer vermiştir.</li><li>Küçüklere merhamet etmeyi, büyüklere ise saygı göstermeyi Müslümanlara emretmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s7-1-sevgi-saygi-iletisim.jpg",
+      "/uploads/lesson-images/6-4-1/s7-2-merhamet-ve-deger.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Selamlaşma, Tebessüm ve Toplumsal Huzur",
     "content": "<ul><li>Toplumda güven ortamı için insanların birbirini sevmesini ve <mark>selamlaşmasını</mark> teşvik etmiştir.</li><li>Selam, tuğlaları birbirine bağlayan bir harç gibi insanlar arasındaki bağı güçlendirir.</li><li>İnsanların gönlünün huzurla dolması için <mark>tebessüm etmeyi</mark> tavsiye etmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s9-1-selamlasma-tebessum.jpg",
+      "/uploads/lesson-images/6-4-1/s9-2-toplumsal-huzur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Akrabalık (Sılayırahim) ve Komşuluk İlişkileri",
     "content": "<ul><li>Akrabalık bağlarına büyük önem vermiş, <mark>sılayırahim</mark> yaparak akrabaları gözetmeyi buyurmuştur.</li><li>Akrabaya yapılan yardımların hem sadaka hem de akrabayı gözetme sevabıyla iki kat sevap kazandırdığını belirtmiştir.</li><li>Komşuluk haklarını gözetmeyi, komşulara iyilik yapmayı ve vefalı olmayı hayatıyla örneklendirmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-1/s11-1-silayirahim-akrabalik.jpg",
+      "/uploads/lesson-images/6-4-1/s11-2-komsuluk-ikrami.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

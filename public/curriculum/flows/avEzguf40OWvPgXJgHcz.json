@@ -104,7 +104,12 @@
     "type": "content",
     "title": "Namaz: Cennetin Anahtarı",
     "content": "<ul><li>Peygamberimiz namazı <mark>cennetin anahtarı</mark> olarak tanımlamıştır.</li><li>Zor ve sıkıntılı anlarda namaz vaktini bir sığınak gibi beklemiştir.</li><li>Hz. Bilal'e 'Bizi rahatlat' diyerek namazın huzur verici yönünü vurgulamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s7-1-namaz-huzur.jpg",
+      "/uploads/lesson-images/6-3-2/s7-2-namaz-siginak.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "Manevi Bir İhtiyaç Olarak Namaz",
     "content": "<ul><li>Namaz, ruhun şifası ve <mark>manevi ihtiyaçların</mark> en önemli karşılayıcısıdır.</li><li>Kur'an-ı Kerim'de namaz için 'salat' terimi kullanılmaktadır.</li><li>Peygamberimiz namazı 'gözümün nuru' olarak nitelendirmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s9-1-ruhun-sifasi-namaz.jpg",
+      "/uploads/lesson-images/6-3-2/s9-2-gozumun-nuru-namaz.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "Namaz ve Şükür İlişkisi",
     "content": "<ul><li>Namaz, Allah'ın verdiği nimetlere karşı yapılabilecek <mark>en büyük şükürdür</mark>.</li><li>Vaktinde kılınan namaz, Allah katındaki en güzel amellerdendir.</li><li>Beş vakit namaz, günahların silinmesine vesile olan bir temizlik gibidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-2/s11-1-namaz-sukur.jpg",
+      "/uploads/lesson-images/6-3-2/s11-2-bes-vakit-namaz.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

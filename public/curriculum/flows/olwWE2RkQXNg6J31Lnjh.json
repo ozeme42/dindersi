@@ -104,7 +104,12 @@
     "type": "content",
     "title": "Kendini Kıyaslamaktan Şükretmeye",
     "content": "<ul><li>Allah her insanı özel yaratmıştır, bu yüzden kendimizi başkalarıyla <mark>kıyaslamamalıyız</mark>.</li><li>Eksiklerimize odaklanmak yerine sahip olduğumuz nimetlerin farkına varmalıyız.</li><li>Şükür, hayata olumlu bakmamızı sağlar ve öz güvenimizi artırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s7-1-nimetlerin-farkina-varma.jpg",
+      "/uploads/lesson-images/6-3-3/s7-2-sukur-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "Hz. Peygamber'in Şükür Anlayışı",
     "content": "<ul><li>Peygamberimiz (sav) zorluk anlarında bile şikâyet etmemiş, <mark>sabrederek</mark> hamdetmiştir.</li><li>O, hayatındaki olumsuzluklara değil, Allah'ın verdiği güzelliklere odaklanmıştır.</li><li>\"İnsanlara teşekkür etmeyen, Allah'a şükredemez\" hadisi şükrün önemini vurgular.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s9-1-sabir-hamd.jpg",
+      "/uploads/lesson-images/6-3-3/s9-2-insanlara-tesekkur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "Şükrün İfade Edilmesi",
     "content": "<ul><li>Hz. Peygamber, \"Elhamdülillah\" diyerek Allah'a olan <mark>minnettarlığını</mark> dile getirmiştir.</li><li>Namaz kılmak ve şükür secdesi yapmak, şükrün en güzel davranışsal ifadeleridir.</li><li>Şükretmek, Allah'ın nimetlerini artırmasına vesile olan bir ibadettir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-3/s11-1-elhamdulillah.jpg",
+      "/uploads/lesson-images/6-3-3/s11-2-sukur-secdesi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

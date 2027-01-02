@@ -92,7 +92,12 @@
     "title": "Hz. Peygamber’in Gençlik Yılları ve Ahlakı",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>Hz. Muhammed (sav), gençlik yıllarında çalışkanlığı, dürüstlüğü ve güvenilirliği ile tanınan bir gençti.</li><li>Genç yaşta sahip olduğu üstün ahlak sayesinde çevresindeki herkesin sevgi ve saygısını kazandı.</li><li>Kendi gençlik tecrübeleri, peygamberliği döneminde gençlerin duygularını anlamasını ve onlara empatiyle yaklaşmasını sağladı.</li></ul>"
+    "content": "<ul><li>Hz. Muhammed (sav), gençlik yıllarında çalışkanlığı, dürüstlüğü ve güvenilirliği ile tanınan bir gençti.</li><li>Genç yaşta sahip olduğu üstün ahlak sayesinde çevresindeki herkesin sevgi ve saygısını kazandı.</li><li>Kendi gençlik tecrübeleri, peygamberliği döneminde gençlerin duygularını anlamasını ve onlara empatiyle yaklaşmasını sağladı.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-2-1/s6-1-genclik-caliskanlik.jpg",
+      "/uploads/lesson-images/6-2-1/s6-2-durustluk-sevgi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [
@@ -139,7 +144,12 @@
     "title": "Hz. Peygamber’in Gençlerle İletişiminde Sevgi ve Merhamet",
     "type": "content",
     "content": "<ul><li>Peygamber Efendimiz, tüm insanlığa bir <mark>rahmet</mark> ve merhamet elçisi olarak gönderilmiştir.</li><li>Ebu Mahzure olayında olduğu gibi, kendisiyle alay eden gençleri bile cezalandırmak yerine sevgi ve tatlı dille kazanmıştır.</li><li>Yanında uzun yıllar kalan Enes bin Malik'e (ra) bir kez bile <mark>'Öf!'</mark> dememiş ve hatalarında kırıcı davranmamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-1/s8-1-genclerle-sevgi.jpg",
+      "/uploads/lesson-images/6-2-1/s8-2-ebu-mahzure-hosgoru.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -172,7 +182,12 @@
     "isPublished": true,
     "title": "Gençlere Sorumluluk Verme ve İstişare Etme",
     "content": "<ul><li>Peygamberimiz önemli kararlar almadan önce çevresindekilerle <mark>istişare</mark> etmiş, gençlerin fikirlerine de değer vermiştir.</li><li>Genç sahabilerin yeteneklerini keşfederek Muaz bin Cebel'i (ra) genç yaşta Yemen'e kadı (yönetici/hâkim) olarak görevlendirmiştir.</li><li>Hata yapan gençlere hatalarını telafi etmeyi ve kötü bir davranışın ardından hemen iyilik yapmayı öğütlemiştir.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-2-1/s10-1-istisare-meclisi.jpg",
+      "/uploads/lesson-images/6-2-1/s10-2-genclere-sorumluluk.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

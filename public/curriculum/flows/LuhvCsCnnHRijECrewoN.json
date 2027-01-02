@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Peygamberimizin Hayatında Allah'a Bağlılık ve Dua",
     "content": "<ul><li>Hz. Muhammed, Allah'a olan sevgi ve bağlılığını yatmadan önceki dualarından günlük yaşamına kadar her alanda göstermiştir.</li><li>İnsan, <mark>dua</mark> yoluyla nimetlere şükreder ve zorluklarla başa çıkmak için Yüce Allah'tan yardım diler.</li><li>Peygamberimiz amcası Ebu Talib'in vefatında ve Taif'te yaşadığı zorluklarda yalnız Allah'a sığınmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s7-1-allaha-baglilik-dua.jpg",
+      "/uploads/lesson-images/6-3-1/s7-2-gunluk-dua.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Takva, Vefa ve Çevre Bilinci",
     "content": "<ul><li>Hz. Peygamber, âlemlere rahmet olarak gönderildiği için insanlara, hayvanlara ve bitkilere karşı hassas davranarak <mark>takva</mark> sahibi olmuştur.</li><li>Müslüman, 'Sana yapılmasını istemediğin bir şeyi sen de başkasına yapma' ilkesiyle hareket eder.</li><li>Ümmü Mihcen'in Mescid-i Nebevi temizliği konusundaki hassasiyeti vefa ve değer bilmenin en güzel örneğidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s9-1-takva-cevre-bilinci.jpg",
+      "/uploads/lesson-images/6-3-1/s9-2-vefa-merhamet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. İhlas, İhsan ve Riyadan Kaçınma",
     "content": "<ul><li><mark>İhlas</mark>, insanın bütün davranışlarında ve ibadetlerinde yalnızca Allah'ın rızasını gözetmesidir.</li><li><mark>İhsan</mark>, kulun kendisinin Allah'ın huzurunda olduğunu hissederek O'nu görüyormuşçasına ibadet etmesidir.</li><li>Ameller yalnızca Allah rızası için yapılmalı, şöhret veya çıkar sağlayan <mark>riya</mark> yani gösterişten kesinlikle kaçınılmalıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-3-1/s11-1-ihlas-samimiyet.jpg",
+      "/uploads/lesson-images/6-3-1/s11-2-ihsan-bilinci.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

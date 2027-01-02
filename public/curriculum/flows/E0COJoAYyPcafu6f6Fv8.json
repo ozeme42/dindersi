@@ -211,7 +211,12 @@
     "type": "content",
     "title": "Vahyin Gelişi ve İlk Vahiy Süreci",
     "content": "<ul><li>Mekke'deki ahlaki çöküntü ve putperestlik Peygamberimizi derinden üzüyordu.</li><li>Bu kötü ortamdan uzaklaşmak için Hira Mağarası'nda inzivaya çekilip tefekkür ediyordu.</li><li>610 yılı Ramazan ayında Cebrail (as) aracılığıyla ilk vahiy olan Alak suresi indirildi.</li><li>İlk vahiy ile Hz. Muhammed'in (sav) peygamberlik (risalet) görevi başlamış oldu.</li><li>Peygamberimiz yaşadığı heyecanı eşi Hz. Hatice ve bilgin Varaka bin Nevfel ile paylaştı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-2/s7-1-hira-magarasi.jpg",
+      "/uploads/lesson-images/6-1-2/s7-2-ilk-vahiy-nuru.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "htmlSlide",
@@ -223,13 +228,23 @@
     "type": "content",
     "title": "Mekke'deki Zor Yıllar ve Hicret",
     "content": "<ul><li>Peygamberimiz İslam davetine yakın çevresinden başlayarak insanları gizlice Darülerkam'da topladı.</li><li>Zulüm gören ilk Müslümanlara adil bir hükümdarı olan Habeşistan'a hicret etmelerini tavsiye etti.</li><li>Müşriklerin üç yıl süren boykotunun ardından en büyük destekçileri vefat edince o yıla Hüzün Yılı dendi.</li><li>Medineliler ile yapılan Akabe Biatleri sonucunda Müslümanlar 622 yılında Medine'ye hicret etti.</li><li>Medine'de dinî, sosyal ve siyasi birliği kurmak için ünlü Medine Vesikası antlaşması yapıldı.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-2/s9-1-habesistan-hicret.jpg",
+      "/uploads/lesson-images/6-1-2/s9-2-medine-hicreti.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Medine Dönemi Savaşları, Fetih ve Veda",
     "content": "<ul><li>Müslümanlar varlıklarını korumak için Bedir, Uhud ve Hendek savaşlarında mücadele ettiler.</li><li>Hudeybiye Antlaşması ile Mekkeli müşrikler Müslümanları resmen siyasi bir güç olarak tanıdı.</li><li>630 yılında Mekke savaşsız fethedildi ve Peygamberimiz herkese merhamet ederek genel af ilan etti.</li><li>Peygamberimiz vefatından önce binlerce Müslümana seslendiği tarihi Veda Hutbesi'ni okudu.</li><li>Son ilahi elçi olan Peygamberimiz 8 Haziran 632 tarihinde Medine'de vefat etti.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-1-2/s10-1-mekke-fethi-baris.jpg",
+      "/uploads/lesson-images/6-1-2/s10-2-veda-hutbesi-kabe.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "visual",

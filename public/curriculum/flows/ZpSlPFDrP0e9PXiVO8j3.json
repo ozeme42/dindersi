@@ -48,27 +48,48 @@
   {
     "content": "<ul><li>Hz.Muhammed (sav), gençlik yıllarını Mekke'de amcası Ebu Talib'in yanında geçirdi.</li><li>Bu dönemde ticaretle meşgul oldu ve amcasıyla çeşitli seyahatlere çıktı.</li></ul>",
     "title": "Hz. Muhammed'in Gençliği",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s7-1-genclik-ticaret.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Hz.Muhammed (sav), genç yaştan itibaren dürüstlüğü, güvenilirliği ve adaleti ile tanınıyordu.</li><li>Bu nedenle \"emin\" lakabıyla anılıyordu.</li><li>Küçüklerle şefkatli, büyüklere saygılıydı ve her zaman yardımseverdi.</li></ul>",
     "title": "Ahlaki Özellikleri",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s8-1-el-emin-durustluk.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "Hilfülfudul",
-    "content": "<ul><li>Hz.Muhammed, gençliğinde Hilfülfudul (Erdemliler Birliği) adlı bir antlaşmaya katıldı.</li><li>Bu antlaşma, Mekke'de haksızlığa uğrayanların haklarını korumayı amaçlıyordu.</li><li>Hz.Muhammed'in adalet anlayışını gösteriyordu.</li></ul>"
+    "content": "<ul><li>Hz.Muhammed, gençliğinde Hilfülfudul (Erdemliler Birliği) adlı bir antlaşmaya katıldı.</li><li>Bu antlaşma, Mekke'de haksızlığa uğrayanların haklarını korumayı amaçlıyordu.</li><li>Hz.Muhammed'in adalet anlayışını gösteriyordu.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s9-1-hilfulfudul-adalet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Kâbe Hakemliği",
     "type": "content",
-    "content": "<ul><li>Kâbe'nin onarımı sırasında Hacerülesved taşının yerine konulması konusunda çıkan anlaşmazlıkta Hz.Muhammed hakem olarak seçildi.</li><li>Adil bir çözüm sunarak, kabileler arasında uzlaşma sağladı ve güvenilirliğini pekiştirdi.</li></ul>"
+    "content": "<ul><li>Kâbe'nin onarımı sırasında Hacerülesved taşının yerine konulması konusunda çıkan anlaşmazlıkta Hz.Muhammed hakem olarak seçildi.</li><li>Adil bir çözüm sunarak, kabileler arasında uzlaşma sağladı ve güvenilirliğini pekiştirdi.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s10-1-kabe-hakemligi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "content": "<ul><li>Hz.Muhammed (sav), Hz.Hatice ile evlendi.</li><li>Hz.Hatice, onun dürüstlüğünden ve ahlakından etkilenmişti.</li><li>Bu evlilik, karşılıklı sevgi ve saygıya dayanan örnek bir evlilikti.</li></ul>",
-    "title": "Evlilik Hayatı"
+    "title": "Evlilik Hayatı",
+    "images": [
+      "/uploads/lesson-images/6-1-1/s11-1-sevgi-saygi-evlilik.jpg",
+      "/uploads/lesson-images/6-1-1/s11-2-huzurlu-yuva.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "visual",

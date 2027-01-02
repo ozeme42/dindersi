@@ -236,7 +236,14 @@
     "type": "content",
     "title": "1. Peygamberimizin Gençlerle İletişimi",
     "content": "<ul><li>Hz. Peygamber gençlere <mark>değer ve sorumluluk</mark> verirdi.</li><li>Gençler onun yanında <mark>saygı ve dikkatle</mark> bulunurlardı.</li><li>O, gençlerin yeteneklerini keşfedip onları doğru yönlendirirdi.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-1/s6-1-genclik-caliskanlik.jpg",
+      "/uploads/lesson-images/6-2-1/s6-2-durustluk-sevgi.jpg",
+      "/uploads/lesson-images/6-2-1/s8-1-genclerle-sevgi.jpg",
+      "/uploads/lesson-images/6-2-1/s8-2-ebu-mahzure-hosgoru.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -283,7 +290,14 @@
     "type": "content",
     "title": "2. Gençlerin Dünyasında Peygamberimiz",
     "content": "<ul><li>Gençler Peygamberimizi <mark>canlarından çok</mark> seviyorlardı.</li><li>Peygamberimizin mirası <mark>ilim ve güzel ahlaktır</mark>.</li><li>Sahabiler onun vefatından sonra da sadakatlerini korumuşlardır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-2/s7-1-asri-saadet-gencler.jpg",
+      "/uploads/lesson-images/6-2-2/s9-1-ilim-kuran-miras.jpg",
+      "/uploads/lesson-images/6-2-2/s9-2-mescitte-ilim.jpg",
+      "/uploads/lesson-images/6-2-2/s11-1-sehadet-iman.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -316,7 +330,14 @@
     "type": "content",
     "title": "3. Peygamberimizin Yanında Yetişen Gençler",
     "content": "<ul><li>İslam'ın davetine <mark>ilk koşanlar</mark> gençler olmuştur.</li><li>Gençler, Peygamberimizin rehberliğinde <mark>adaleti ve doğruluğu</mark> öğrendiler.</li><li>Hz. Ali ve Hz. Fatıma gibi gençler İslam'ın öncüleri oldular.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-2-3/s8-1-cahiliye.jpg",
+      "/uploads/lesson-images/6-2-3/s8-2-etkilenen-gencler.jpg",
+      "/uploads/lesson-images/6-2-3/s8-3-sorgulama.jpg",
+      "/uploads/lesson-images/6-2-3/s8-4-adalet-isigi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

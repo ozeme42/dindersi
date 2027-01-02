@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Yeryüzü Emaneti ve Çevre Bilinci",
     "content": "<ul><li>Yeryüzü, Allah'ın insana yüklediği en büyük <mark>emanet</mark>tir.</li><li>İnsan, çevresindeki canlı ve cansız bütün varlıklara karşı sorumlu davranmalıdır.</li><li><mark>Vicdan</mark>, çevremizdeki varlıklara karşı davranışlarımızı düzenleyen önemli bir ahlaki ilkedir.</li><li>Doğal dengenin korunması, tabiatla uyumlu ve ölçülü bir hayat sürmekle mümkündür.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s7-1-yeryuzu-emaneti.jpg",
+      "/uploads/lesson-images/6-4-2/s7-2-cevre-sorumlulugu.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Peygamberimizin Ağaç ve Doğa Sevgisi",
     "content": "<ul><li>Hz. Peygamber, ağaç dikmeyi teşvik etmiş ve <mark>fidan</mark> dikmenin önemini vurgulamıştır.</li><li>\"Kıyamet kopsa bile elinizdeki fidanı dikin\" buyurarak yeşil alanların korunmasını istemiştir.</li><li>Dikilen ağaçlardan insanların ve hayvanların yararlanmasının diken kişi için <mark>sadaka</mark> olduğunu belirtmiştir.</li><li>Geçerli bir sebep olmaksızın ağaçların kesilmesini kesin bir şekilde yasaklamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s9-1-fidan-dikme.jpg",
+      "/uploads/lesson-images/6-4-2/s9-2-yesil-alan-koruma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Canlılara Merhamet ve İsraftan Kaçınma",
     "content": "<ul><li>Peygamberimiz hayvanlara merhametle yaklaşmış, onlara taşıyabileceklerinden fazla yük yüklenmesini yasaklamıştır.</li><li>Su dahil tüm kaynakların kullanımında ölçülü olunmalı, <mark>israf</mark> kesinlikle yapılmamalıdır.</li><li>Çevre temizliğine büyük önem verilmiş, <mark>temizlik</mark> imanın yarısı kabul edilmiştir.</li><li>Gelecek nesillere yaşanabilir bir çevre bırakmak güzel <mark>ahlak</mark> sahibi olmanın gereğidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-4-2/s11-1-hayvanlara-merhamet.jpg",
+      "/uploads/lesson-images/6-4-2/s11-2-su-israftan-kacinma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
