@@ -147,25 +147,43 @@
     "content": "<ul><li>İnsan hayatını doğru sürdürebilmek için ilahi bir yol göstericiye ihtiyaç duyar.</li><li>Müslümanlar için en güzel rehberler Kur'an-ı Kerim ve Peygamberimizin sünnetidir.</li><li>Kur'an ve sünnet birbirini tamamlayan iki temel kaynaktır.</li></ul>",
     "title": "Kur'an ve Sünnetin Hayatımızdaki Yeri",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-1/s8-1-kuran-sunnet-rehber.jpg",
+      "/uploads/lesson-images/6-tdb1-1-1/s8-2-yol-gosterici.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "content": "<ul><li>Kur'an, Hz. Muhammed'e vahiy yoluyla gelen Allah kelamıdır.</li><li>Allah Kur'an'ı koruyacağını vadetmiş ve kitap hiç değişmeden günümüze ulaşmıştır.</li><li>Kur'an'da iman, ibadet, ahlak ve kıssalar yer alır.</li></ul>",
     "title": "Yüce Kitabımız Kur'an-ı Kerim",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-1/s9-1-yuce-kuran.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "isPublished": true,
     "type": "content",
     "content": "<ul><li>Sünnet, Peygamberimizin sözleri, davranışları ve onayladığı güzel işlerdir.</li><li>Kur'an'daki genel hükümler sünnet sayesinde ayrıntılı olarak anlaşılır.</li><li>Örneğin namazın ve zekâtın nasıl uygulanacağı sünnetle açıklanmıştır.</li></ul>",
-    "title": "Peygamberimizin Sünneti"
+    "title": "Peygamberimizin Sünneti",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-1/s10-1-sunnet-uygulama.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Güzel Ahlak Örneğimiz Hz. Muhammed",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>Peygamberimiz üstün ahlakı ile tüm insanlığa en güzel örnektir.</li><li>Adaletli olmak, dürüstlük, temizlik ve merhamet sünnetin temel unsurlarıdır.</li><li>Bizler de sünneti örnek alarak iyi birer Müslüman ve insan olmaya çalışırız.</li></ul>"
+    "content": "<ul><li>Peygamberimiz üstün ahlakı ile tüm insanlığa en güzel örnektir.</li><li>Adaletli olmak, dürüstlük, temizlik ve merhamet sünnetin temel unsurlarıdır.</li><li>Bizler de sünneti örnek alarak iyi birer Müslüman ve insan olmaya çalışırız.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-1/s11-1-guzel-ahlak.jpg",
+      "/uploads/lesson-images/6-tdb1-1-1/s11-2-merhamet-adalet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "visual",

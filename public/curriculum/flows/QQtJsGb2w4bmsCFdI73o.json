@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Hayâ ve Edep Kavramları",
     "content": "<ul><li><mark>Hayâ</mark>, sözlükte utanma anlamına gelirken terim olarak kişinin Allah'a duyduğu sevgi ve saygıyla çirkin davranışlardan kaçınmasıdır.</li><li><mark>Edep</mark>, iyi ahlak ve güzel terbiye olup söz ve davranışlarda zarif ve güzel olanı tercih etmektir.</li><li>Peygamberimiz 'Her dinin bir ahlakı vardır; İslam'ın ahlakı da hayâdır.' buyurmuştur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-3/s7-1-haya-edep.jpg",
+      "/uploads/lesson-images/6-tdb1-4-3/s7-2-nezaket-saygi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Hayânın Kapsamı ve Boyutları",
     "content": "<ul><li>Hayâ; Allah'a karşı, insanlara karşı ve kişinin kendi vicdanına karşı olmak üzere üç boyutta yaşanır.</li><li>Kuldan utanmak ahlaki kurallara uyarak yanlış davranışlardan kaçınmak, Allah'tan hayâ etmek ise O'nun her an bizi gördüğünü bilmektir.</li><li>Hayâ imanın bir şubesidir ve bulunduğu her şeyi güzelleştirir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-3/s9-1-allaha-karsi-haya.jpg",
+      "/uploads/lesson-images/6-tdb1-4-3/s9-2-insanlara-karsi-haya.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Dijital Dünyada ve Günlük Hayatta Mahremiyet",
     "content": "<ul><li>Gerçek hayattaki hayâ ve edep kuralları <mark>sanal ortamda</mark> ve sosyal medyada da geçerlidir.</li><li><mark>Mahremiyet</mark> bilinciyle insanları küçük düşüren paylaşımlardan ve kırıcı yorumlardan uzak durulmalıdır.</li><li><mark>İsti'zân</mark> yani izin isteme kuralı özel alanlara saygı göstermenin temelidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-3/s11-1-dijital-edep.jpg",
+      "/uploads/lesson-images/6-tdb1-4-3/s11-2-gunluk-mahremiyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

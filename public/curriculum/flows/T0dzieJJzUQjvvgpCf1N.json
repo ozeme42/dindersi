@@ -55,13 +55,23 @@
     "content": "<ul><li>Yüce Allah'ın insanlara emrettiği ve insanların Allah'a karşı yapmakla yükümlü olduğu davranışlara <mark>ibadet</mark> denir.</li><li>İbadet etmek; Allah'ı yüceltmek, övmek, O'na boyun eğmek, itaat etmek ve saygı göstermektir.</li><li>Kainattaki her varlık kendi diliyle Allah'a ibadet etmekte ve O'nu tespih etmektedir.</li></ul>",
     "title": "1. Allah’a Yaklaşmanın Yolu: İbadet — İbadet Kavramı ve Anlamı",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s6-1-ibadet-anlami.jpg",
+      "/uploads/lesson-images/6-tdb1-2-1/s8-1-ibadet-amaci.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "1. Allah’a Yaklaşmanın Yolu: İbadet — İbadetin Amacı",
     "content": "<ul><li>İbadetin temel gayesi Yüce Allah'ın <mark>rızasını kazanmak</mark> ve O'nu hoşnut etmektir.</li><li>İnsan, yaratıcısının verdiği sonsuz nimetlere karşı <mark>şükretmek</mark> ve teşekkür etmek için ibadet eder.</li><li>İnsanın yaratılış amacı Rabbine kulluk etmek ve O'na itaat etmektir.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s10-1-salih-amel.jpg",
+      "/uploads/lesson-images/6-tdb1-2-1/s12-1-vakitli-ibadetler.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "tableTitle": "İbadetlerin Vakit ve Şartlarına Göre Dağılımı",
@@ -98,13 +108,23 @@
     "title": "2. İbadetin Temel İlkeleri — İbadetin Temel İlkeleri: İman ve Niyet",
     "isPublished": true,
     "content": "<ul><li>İbadetlerin Allah katında geçerli olması için öncelikle <mark>iman</mark> etmek gerekir.</li><li><mark>Niyet</mark>, yapılan bir işin ve ibadetin amacını belirlemek demektir.</li><li>İbadetler yalnızca <mark>Allah rızası</mark> için yapılmalı, gösteriş ve çıkarlardan uzak tutulmalıdır.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-2/s7-1-iman-ve-niyet.jpg",
+      "/uploads/lesson-images/6-tdb1-2-2/s7-2-kalbi-niyet.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "isPublished": true,
     "title": "2. İbadetin Temel İlkeleri — İbadette İhlas ve Samimiyet",
-    "content": "<ul><li><mark>İhlas</mark>; ibadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmektir.</li><li>İbadetin özü, kalpten ve içten gelen bir samimiyetle yerine getirilmesidir.</li><li>Peygamberler, zorluklara rağmen dünyevi çıkarları reddederek <mark>ihlaslı kul</mark> olmanın en güzel örnekleridir.</li></ul>"
+    "content": "<ul><li><mark>İhlas</mark>; ibadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmektir.</li><li>İbadetin özü, kalpten ve içten gelen bir samimiyetle yerine getirilmesidir.</li><li>Peygamberler, zorluklara rağmen dünyevi çıkarları reddederek <mark>ihlaslı kul</mark> olmanın en güzel örnekleridir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-2/s9-1-ihlas-samimiyet.jpg",
+      "/uploads/lesson-images/6-tdb1-2-2/s9-2-riyadan-kacinma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "isPublished": true,
@@ -159,13 +179,23 @@
     "type": "content",
     "content": "<ul><li>İslam dininde akli dengesi yerinde olan ve <mark>ergenlik çağına</mark> ulaşan kişilere <mark>mükellef</mark> denir.</li><li>Mükellef olan bir kimse Allah'ın emirlerinden, yasaklarından ve ibadetlerden doğrudan sorumlu olur.</li><li>Mükellef birey hem <mark>bedensel</mark> hem de <mark>zihinsel olgunluğa</mark> erişmiş kişidir.</li></ul>",
     "title": "3. Hükümlerine Göre İbadetler — 1. Dinî Sorumluluk ve Mükellef Kavramı",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-3/s7-1-dini-sorumluluk.jpg",
+      "/uploads/lesson-images/6-tdb1-2-3/s7-2-mukellef-akil-bulug.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "3. Hükümlerine Göre İbadetler — 2. Farz ve Vacip İbadetler",
     "type": "content",
     "isPublished": true,
-    "content": "<ul><li><mark>Farz</mark>, Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetlerdir; terk eden günah işler, inkâr eden dinden çıkar.</li><li>Beş vakit namaz kılmak, Ramazan orucu tutmak, zekât vermek ve hacca gitmek <mark>farz</mark> olan ibadetlerdendir.</li><li><mark>Vacip</mark>, farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetlerdir.</li><li>Kurban kesmek, fıtır sadakası vermek, bayram namazı ve vitir namazı kılmak <mark>vacip</mark> ibadetlere örnektir.</li></ul>"
+    "content": "<ul><li><mark>Farz</mark>, Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetlerdir; terk eden günah işler, inkâr eden dinden çıkar.</li><li>Beş vakit namaz kılmak, Ramazan orucu tutmak, zekât vermek ve hacca gitmek <mark>farz</mark> olan ibadetlerdendir.</li><li><mark>Vacip</mark>, farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetlerdir.</li><li>Kurban kesmek, fıtır sadakası vermek, bayram namazı ve vitir namazı kılmak <mark>vacip</mark> ibadetlere örnektir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-3/s9-1-farz-ibadetler.jpg",
+      "/uploads/lesson-images/6-tdb1-2-3/s9-2-vacip-ibadetler.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "tableTitle": "İbadet Hükümleri, Tanımları ve Örnekleri",
@@ -222,13 +252,23 @@
     "content": "<ul><li>İbadetlerin farz, vacip, sünnet ve müstehap gibi farklı dini <mark>hükümleri</mark> vardır.</li><li>İbadetlerin hükümlerini bilmek, sorumluluklarımızı doğru öğrenmemizi sağlar.</li><li>Neyi niçin yaptığımızı bilmek ibadetlerimizdeki <mark>samimiyeti</mark> artırır.</li></ul>",
     "isPublished": true,
     "title": "4. Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid — İbadetlerin Hükümleri ve Önemi",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-4/s7-1-ibadet-hukumleri.jpg",
+      "/uploads/lesson-images/6-tdb1-2-4/s9-1-er-rakib-gozeten.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid — Allah'ın Güzel İsmi: er-Rakîb",
     "content": "<ul><li>er-Rakîb, Allah'ın her varlığı daima <mark>gözetleyip kontrol etmesi</mark> demektir.</li><li>Yüce Allah yarattığı hiçbir şeyden bir an bile habersiz değildir.</li><li>Rakîb ismini bilen mümin, her an Allah'ın huzurunda olduğunun bilinciyle dürüst yaşar.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-4/s9-2-otokontrol-bilinci.jpg",
+      "/uploads/lesson-images/6-tdb1-2-4/s11-1-es-sekur-sukur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "categoryTable",

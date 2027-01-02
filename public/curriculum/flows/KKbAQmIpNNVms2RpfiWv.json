@@ -108,7 +108,14 @@
     "type": "content",
     "title": "1. Mahremiyette Ölçümüz",
     "content": "<ul><li>İslam'da hayatın her alanında dengeli olmayı ifade eden <mark>itidal</mark> kavramı esastır.</li><li>Kişinin özel hayatının gizliliğini korumak <mark>mahremiyet</mark> kavramıyla ifade edilir.</li><li>Başkalarının özel hayatını araştırmak yasaklanmış olup <mark>tecessüs</mark> olarak adlandırılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-1/s7-1-beden-mahremiyeti.jpg",
+      "/uploads/lesson-images/6-tdb1-3-1/s7-2-tesettur-olcu.jpg",
+      "/uploads/lesson-images/6-tdb1-3-1/s9-1-kapi-calma-izin.jpg",
+      "/uploads/lesson-images/6-tdb1-3-1/s9-2-aile-mekan-saygi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -155,7 +162,14 @@
     "type": "content",
     "title": "2. Kardeşlikte Ölçümüz",
     "content": "<ul><li>Din kardeşliğinin temel ölçüsü <mark>iman bağı</mark> ve samimiyettir.</li><li>Müslüman, kardeşine zarar vermez ve onun <mark>ırzı, malı ve kanı</mark> saygındır.</li><li>Kardeşlik ilişkisi sevgi, saygı, adalet ve <mark>paylaşma</mark> değerleriyle yaşatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-2/s7-1-iman-kardesligi.jpg",
+      "/uploads/lesson-images/6-tdb1-3-2/s7-2-birlik-beraberlik.jpg",
+      "/uploads/lesson-images/6-tdb1-3-2/s9-1-muahat-ensar-muhacir.jpg",
+      "/uploads/lesson-images/6-tdb1-3-2/s9-2-paylasma-dayanisma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +202,27 @@
     "type": "content",
     "title": "3. Tasarrufta Ölçümüz",
     "content": "<ul><li>Sahip olduğumuz imkânları bilinçli ve ölçülü kullanmak <mark>tasarruf</mark> olarak tanımlanır.</li><li>Dünyadaki bütün imkânlar ve nimetler bize Yüce Allah'ın birer <mark>emanetidir</mark>.</li><li>İnsan, yeryüzünü imar etmekle ve <mark>çevreyi korumakla</mark> sorumludur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-3/s7-1-tasarruf-denge.jpg",
+      "/uploads/lesson-images/6-tdb1-3-3/s7-2-israftan-kacinma.jpg",
+      "/uploads/lesson-images/6-tdb1-3-3/s9-1-su-enerji-tasarrufu.jpg",
+      "/uploads/lesson-images/6-tdb1-3-3/s9-2-cevre-bilinci.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Allah’ın Güzel İsimleri",
     "content": "<ul><li>Her şeyi koruyan ve gözeten Yüce Allah'ın ismi <mark>Hafiz</mark>'dir.</li><li>Kullarını çok seven ve onlara merhamet eden Allah'ın ismi <mark>Vedud</mark>'dur.</li><li>Sonsuz cömertlik sahibi olan ve bol ikramda bulunan Allah'ın ismi <mark>Kerim</mark>'dir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-4/s7-1-el-hafiz-koruyan.jpg",
+      "/uploads/lesson-images/6-tdb1-3-4/s7-2-emanet-koruma.jpg",
+      "/uploads/lesson-images/6-tdb1-3-4/s9-1-el-vedud-sevgi.jpg",
+      "/uploads/lesson-images/6-tdb1-3-4/s9-2-karsiliksiz-sevgi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

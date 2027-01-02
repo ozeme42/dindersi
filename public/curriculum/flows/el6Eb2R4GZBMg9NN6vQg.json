@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. El-Hafîz: Koruyup Gözeten",
     "content": "<ul><li><mark>El-Hafîz</mark> ismi; koruyan, kollayan, gözeten ve hiçbir ameli unutmayıp zayi etmeyen demektir.</li><li>Kâinattaki en küçük zerreden en büyük yıldıza kadar her şey O'nun gözetimi altındadır.</li><li>Gece ile gündüzün birbirini izlemesi ve mevsimlerin düzeni Hafîz isminin tecellisindendir.</li><li>Mümin kul canını, aklını, dinini, malını ve namusunu koruyarak bu isme uygun hareket eder.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-4/s7-1-el-hafiz-koruyan.jpg",
+      "/uploads/lesson-images/6-tdb1-3-4/s7-2-emanet-koruma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. El-Vedûd: Karşılıksız Seven",
     "content": "<ul><li><mark>El-Vedûd</mark> ismi, salih kullarını çok seven, sevilmeye en layık olan ve sevginin kaynağı olan demektir.</li><li>Rabbimiz bu sevgiyle insanlara hayat verir, sayısız nimetler bahşeder ve kullarını yalnız bırakmaz.</li><li>Anne ile yavrusu arasındaki merhamet bağı ve canlılardaki şefkat duygusu Vedûd isminin göstergesidir.</li><li>Kendisine yönelenleri geri çevirmez, kullarının tevbesini kabul edip onları sever.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-4/s9-1-el-vedud-sevgi.jpg",
+      "/uploads/lesson-images/6-tdb1-3-4/s9-2-karsiliksiz-sevgi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. El-Kerîm: Sonsuz Cömertlik Sahibi",
     "content": "<ul><li><mark>El-Kerîm</mark> ismi, lütuf ve ihsanı sınırsız olan, karşılıksız cömertçe ikram eden demektir.</li><li>Soluduğumuz havadan içtiğimiz suya kadar her şey Yüce Allah'ın bize ikramıdır.</li><li>Yağmur damlaları ayrıntı gözetmeksizin çiçeğe, kuruyan toprağa ve karıncaya aynı cömertlikle yağar.</li><li>İnkar edenlere bile rızkını kesmeyen, hata yapanlara tövbe etmeleri için süre tanıyan Kerim'dir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-4/s11-1-el-kerim-comertlik.jpg",
+      "/uploads/lesson-images/6-tdb1-3-4/s11-2-ikram-ve-paylasim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

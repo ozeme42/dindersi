@@ -109,7 +109,11 @@
     "content": "<ul><li>İbadetlerin farz, vacip, sünnet ve müstehap gibi farklı dini <mark>hükümleri</mark> vardır.</li><li>İbadetlerin hükümlerini bilmek, sorumluluklarımızı doğru öğrenmemizi sağlar.</li><li>Neyi niçin yaptığımızı bilmek ibadetlerimizdeki <mark>samimiyeti</mark> artırır.</li></ul>",
     "isPublished": true,
     "title": "İbadetlerin Hükümleri ve Önemi",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-4/s7-1-ibadet-hukumleri.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -156,7 +160,12 @@
     "type": "content",
     "title": "Allah'ın Güzel İsmi: er-Rakîb",
     "content": "<ul><li>er-Rakîb, Allah'ın her varlığı daima <mark>gözetleyip kontrol etmesi</mark> demektir.</li><li>Yüce Allah yarattığı hiçbir şeyden bir an bile habersiz değildir.</li><li>Rakîb ismini bilen mümin, her an Allah'ın huzurunda olduğunun bilinciyle dürüst yaşar.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-4/s9-1-er-rakib-gozeten.jpg",
+      "/uploads/lesson-images/6-tdb1-2-4/s9-2-otokontrol-bilinci.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "paragraphWithBlanks": "Allah'ın her varlığı daima gözetleyip kontrol etmesi anlamına gelen güzel ismi [1] kavramıdır.\nYüce Allah yarattığı hiçbir şeyden bir an bile [2] değildir.\nRakîb isminin bilincinde olan bir mümin, her an Allah'ın huzurunda olduğunu bilerek [3] bir yaşam sürer.",
@@ -189,7 +198,11 @@
     "title": "Allah'ın Güzel İsmi: eş-Şekûr",
     "isPublished": true,
     "type": "content",
-    "content": "<ul><li>eş-Şekûr, Allah'ın kullarının azıcık ameline bile <mark>bolca mükâfat</mark> vermesidir.</li><li>Yüce Allah yapılan hiçbir iyiliği karşılıksız bırakmaz ve kat kat sevap verir.</li><li>Şekûr ismini öğrenen insan, küçük de olsa iyilik yapmaya özen gösterir.</li></ul>"
+    "content": "<ul><li>eş-Şekûr, Allah'ın kullarının azıcık ameline bile <mark>bolca mükâfat</mark> vermesidir.</li><li>Yüce Allah yapılan hiçbir iyiliği karşılıksız bırakmaz ve kat kat sevap verir.</li><li>Şekûr ismini öğrenen insan, küçük de olsa iyilik yapmaya özen gösterir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-4/s11-1-es-sekur-sukur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [
@@ -226,7 +239,12 @@
     "isPublished": true,
     "type": "content",
     "title": "Allah'ın Güzel İsmi: el-Hamîd",
-    "content": "<ul><li>el-Hamîd, Bütün övgülere layık olan ve <mark>kendisine hamdedilen</mark> tek Yaratıcı demektir.</li><li>Evrendeki muhteşem düzen ve bize verilen nimetler Allah'ın övülmeye layık olduğunu gösterir.</li><li>Müminler her durumda 'Elhamdülillah' diyerek Yüce Allah'a <mark>hamd ve şükür</mark> ederler.</li></ul>"
+    "content": "<ul><li>el-Hamîd, Bütün övgülere layık olan ve <mark>kendisine hamdedilen</mark> tek Yaratıcı demektir.</li><li>Evrendeki muhteşem düzen ve bize verilen nimetler Allah'ın övülmeye layık olduğunu gösterir.</li><li>Müminler her durumda 'Elhamdülillah' diyerek Yüce Allah'a <mark>hamd ve şükür</mark> ederler.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-4/s13-1-el-hamid-ovgu.jpg",
+      "/uploads/lesson-images/6-tdb1-2-4/s13-2-hamd-ve-tesekkur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "timeLimit": 30,

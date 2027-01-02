@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Esmâ-i Hüsnâ ve el-Muktedir",
     "content": "<ul><li><mark>Esmâ-i Hüsnâ</mark>, Yüce Allah'ın Kur'an ve hadislerde zikredilen en güzel isimleridir.</li><li><mark>el-Muktedir</mark>; sonsuz kudret ve kuvvet sahibi, hiçbir şey karşısında aciz kalmayan demektir.</li><li>İnsan kendi acizliğini bilip kibre düşmemeli, her işinde Allah'ın kudretine sığınmalıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-4/s7-1-el-muktedir-kudret.jpg",
+      "/uploads/lesson-images/6-tdb1-4-4/s7-2-kainat-duzeni.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. el-Hakîm İsmi ve Hikmet",
     "content": "<ul><li><mark>el-Hakîm</mark>; her işi ilim ve hikmetle yapan, her şeyi en doğru şekilde yaratan ve adaletle hüküm verendir.</li><li>Kâinatta hiçbir şey gelişigüzel yaratılmamış, her varlık belirli bir amaç ve ölçüyle var edilmiştir.</li><li><mark>Hikmet</mark>, bir işin doğru, yerinde ve amaca uygun şekilde gerçekleştirilmesidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-4/s9-1-el-hakim-hikmet.jpg",
+      "/uploads/lesson-images/6-tdb1-4-4/s9-2-doga-uyumu.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. el-Cemîl İsmi ve Estetik Bilinci",
     "content": "<ul><li><mark>el-Cemîl</mark>; mutlak güzellik sahibi olan ve yarattığı her şeyi en güzel şekilde donatandır.</li><li>Âlemdeki her türlü güzellik ve ahenk, ilahi güzelliğin yansımasından ibarettir.</li><li>Peygamber Efendimiz \"Muhakkak ki Allah güzeldir, güzelliği sever\" buyurarak bu bilinci vurgulamıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-4/s11-1-el-cemil-guzellik.jpg",
+      "/uploads/lesson-images/6-tdb1-4-4/s11-2-estetik-sanat.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

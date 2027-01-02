@@ -108,7 +108,14 @@
     "type": "content",
     "title": "1. Müslüman İrade Sahibidir",
     "content": "<ul><li>İnsan <mark>akıl ve irade</mark> sahibi bir varlık olarak yaratılmıştır.</li><li>İrade, kişinin önündeki seçeneklerden birini <mark>bilinçli olarak</mark> tercih etmesidir.</li><li>İnsan yaptığı seçimlerden ve davranışlarından <mark>sorumludur</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-1/s7-1-irade-secim.jpg",
+      "/uploads/lesson-images/6-tdb1-4-1/s7-2-akil-ve-irade.jpg",
+      "/uploads/lesson-images/6-tdb1-4-1/s9-1-irade-guclendirme.jpg",
+      "/uploads/lesson-images/6-tdb1-4-1/s9-2-sabir-kararlilik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -155,7 +162,14 @@
     "type": "content",
     "title": "2. Müslüman İlim ile Yücelir",
     "content": "<ul><li>İslam dini ilme, bilgiye ve <mark>öğrenmeye</mark> büyük önem vermiştir.</li><li>İmam Buhari gibi büyük âlimler ilim için <mark>büyük fedakârlıklar</mark> yapmışlardır.</li><li>Doğru bilgiye ulaşmak için <mark>çalışmak</mark> ve gayret etmek gerekir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-2/s7-1-ilmin-degeri.jpg",
+      "/uploads/lesson-images/6-tdb1-4-2/s7-2-okuma-ogrenme.jpg",
+      "/uploads/lesson-images/6-tdb1-4-2/s9-1-buhari-yolculuk.jpg",
+      "/uploads/lesson-images/6-tdb1-4-2/s9-2-hadis-ilmi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +202,27 @@
     "type": "content",
     "title": "3. Müslüman Hayâ ile Güzelleşir",
     "content": "<ul><li>Hayâ, kişinin Allah'a duyduğu sevgi ve saygıdan ötürü <mark>kötü davranışlardan</mark> kaçınmasıdır.</li><li>Edep, söz ve davranışlarda <mark>zarif ve güzel olanı</mark> tercih etmektir.</li><li>Güzel ahlak, bir Müslümanın <mark>en önemli</mark> süsüdür.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-3/s7-1-haya-edep.jpg",
+      "/uploads/lesson-images/6-tdb1-4-3/s7-2-nezaket-saygi.jpg",
+      "/uploads/lesson-images/6-tdb1-4-3/s9-1-allaha-karsi-haya.jpg",
+      "/uploads/lesson-images/6-tdb1-4-3/s9-2-insanlara-karsi-haya.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
     "content": "<ul><li><mark>Muktedir</mark>, her şeye gücü yeten ve evreni idare eden demektir.</li><li><mark>Hakim</mark>, her işi hikmetle yapan ve adaletle hükmeden demektir.</li><li><mark>Cemil</mark>, tüm güzellikleri kendisinde toplayan ve her şeyi güzel yaratan demektir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-4/s7-1-el-muktedir-kudret.jpg",
+      "/uploads/lesson-images/6-tdb1-4-4/s7-2-kainat-duzeni.jpg",
+      "/uploads/lesson-images/6-tdb1-4-4/s9-1-el-hakim-hikmet.jpg",
+      "/uploads/lesson-images/6-tdb1-4-4/s9-2-doga-uyumu.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

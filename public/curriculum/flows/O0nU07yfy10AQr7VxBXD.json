@@ -140,19 +140,34 @@
     "type": "content",
     "title": "Allah'ı Tanımak ve Esmayıhüsna",
     "content": "<ul><li>Yüce Allah'ın en güzel isimleri esmayıhüsna olarak adlandırılır.</li><li>Allah'ın isimlerini öğrenmek O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.</li><li>Peygamberimiz, Allah'ın doksan dokuz ismini öğrenip gereğiyle amel edenlerin cennete gireceğini müjdelemiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-4/s8-1-esma-i-husna.jpg",
+      "/uploads/lesson-images/6-tdb1-1-4/s8-2-allaha-dua.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "Hâdi, Selam ve Vekîl İsimlerinin Anlamları",
     "isPublished": true,
     "content": "<ul><li>Hâdi ismi, insanlara doğru yolu gösteren ve rehberlik eden anlamına gelir.</li><li>Selam ismi, eksiklikten uzak olan, kullarına huzur, güvenlik ve esenlik veren demektir.</li><li>Vekîl ismi, işleri düzenleyen, koruyup gözeten ve kendisine güvenilen anlamını taşır.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-4/s9-1-hadi-dogru-yol.jpg",
+      "/uploads/lesson-images/6-tdb1-1-4/s9-2-selam-vekil-huzur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "isPublished": true,
     "content": "<ul><li>Hâdi ismini bilen bir insan, doğru yolu bulmak için sürekli Allah'tan yardım ister.</li><li>Selam ismini bilen bir Müslüman, çevresine güven verir ve insanlarla güzel ilişkiler kurar.</li><li>Vekîl ismini bilen bir kişi, üzerine düşen görevi yaptıktan sonra işin sonucunu Allah'a bırakarak tevekkül eder.</li></ul>",
-    "title": "Esmayıhüsna'nın Hayatımıza Yansıması"
+    "title": "Esmayıhüsna'nın Hayatımıza Yansıması",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-4/s10-1-guven-ve-huzur.jpg",
+      "/uploads/lesson-images/6-tdb1-1-4/s10-2-tevekkul-gayret.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "visual",

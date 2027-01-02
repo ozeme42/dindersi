@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. Kardeşliğin Temeli: İman Bağı",
     "content": "<ul><li>İslam'da kardeşliğin temeli kan bağı değil, <mark>ortak iman</mark> bağıdır.</li><li>Müminler, birbirini sevmede ve merhamet etmede tek bir <mark>beden</mark> gibidir.</li><li>Kardeşlik, sevgi, saygı, adalet ve paylaşma gibi değerlerle yaşatılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-2/s7-1-iman-kardesligi.jpg",
+      "/uploads/lesson-images/6-tdb1-3-2/s7-2-birlik-beraberlik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Tarihi Bir Örnek: Muâhât",
     "content": "<ul><li>Mekke'den göç edenlere <mark>Muhacir</mark>, onlara kucak açan Medinelilere <mark>Ensar</mark> denir.</li><li>Peygamberimiz, Muhacir ile Ensar arasında <mark>Muâhât</mark> (kardeşlik) kurmuştur.</li><li>Bu kardeşlik, düşman kabileleri bile barıştırıp huzurlu bir toplum oluşturmuştur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-2/s9-1-muahat-ensar-muhacir.jpg",
+      "/uploads/lesson-images/6-tdb1-3-2/s9-2-paylasma-dayanisma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Kardeşlik Hukukunun Sorumlulukları",
     "content": "<ul><li>Müslüman, kardeşinin elinden ve dilinden <mark>selamette</mark> olduğu kişidir.</li><li>Gıybet, haset ve tecessüs gibi davranışlar kardeşlik bağını zayıflatır.</li><li>Selamlaşmak, güzel söz söylemek ve yardımlaşmak kardeşliği güçlendiren <mark>temel görevlerdir</mark>.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-2/s11-1-kardeslik-hukuku.jpg",
+      "/uploads/lesson-images/6-tdb1-3-2/s11-2-affetmek-ve-destek.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

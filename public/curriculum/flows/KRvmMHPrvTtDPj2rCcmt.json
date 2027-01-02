@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. İslam'da İlmin Değeri ve Önemi",
     "content": "<ul><li>İslam'ın ilk emri <mark>Oku!</mark> olmuştur; bu da dinimizin bilgiye dayandığını gösterir.</li><li>İlim öğrenmek kadın ve erkek her Müslümana <mark>farzdır</mark>.</li><li>Kur'an-ı Kerim'de bilenlerle bilmeyenlerin bir olmayacağı vurgulanarak ilim sahiplerinin derecesi yükseltilmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-2/s7-1-ilmin-degeri.jpg",
+      "/uploads/lesson-images/6-tdb1-4-2/s7-2-okuma-ogrenme.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. İmam Buhari'nin İlim Yolculuğu",
     "content": "<ul><li>Büyük hadis âlimi <mark>İmam Buhari</mark> doğru bilgiye ulaşmak için şehir şehir dolaşmıştır.</li><li>1080 farklı hoca ile görüşmüş, duyduğu bilgileri titizlikle araştırarak <mark>Sahih-i Buhari</mark> eserini kaleme almıştır.</li><li>Onun hayatı ilmin ancak emek, sabır ve büyük bir <mark>fedakarlıkla</mark> elde edileceğini göstermektedir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-2/s9-1-buhari-yolculuk.jpg",
+      "/uploads/lesson-images/6-tdb1-4-2/s9-2-hadis-ilmi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. İlim ile Amelin Birlikteliği",
     "content": "<ul><li>Müslüman öğrendiği bilgiyi hayata geçirmeli, yani <mark>amel</mark> ile taçlandırmalıdır.</li><li>İlim insanı Rabbine karşı daha saygılı hale getirmeli ve <mark>ahlakını</mark> güzelleştirmelidir.</li><li>Faydalı ilim peşinden koşulmalı, <mark>cehalet</mark> ve faydasız bilgilerden sakınılmalıdır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-2/s11-1-ilim-amel-uyumu.jpg",
+      "/uploads/lesson-images/6-tdb1-4-2/s11-2-faydali-bilgi.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

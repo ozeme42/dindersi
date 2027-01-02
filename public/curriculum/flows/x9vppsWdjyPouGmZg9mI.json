@@ -104,7 +104,12 @@
     "type": "content",
     "title": "Tasarrufun Temel İlkeleri",
     "content": "<ul><li>İslam dini harcamalarda ve tüketimde <mark>itidal</mark> yani orta yolu emreder.</li><li>Tasarruf, var olan nimetleri bilinçli kullanmak ve gereksiz harcamaları önlemektir.</li><li>Cimrilik ile israf iki aşırı uçtur; iktisat ise bu iki ucun arasındaki dengeli yoldur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-3/s7-1-tasarruf-denge.jpg",
+      "/uploads/lesson-images/6-tdb1-3-3/s7-2-israftan-kacinma.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "Maddi ve Çevresel Tasarruf",
     "content": "<ul><li>Akan nehir kenarında bile olsa abdest alırken <mark>suyu israf etmek</mark> yasaklanmıştır.</li><li>Ekmek ve gıda israfı, yeryüzündeki nimetlere nankörlük ve kul hakkı ihlalidir.</li><li>İnsan, yeryüzünü imar etmek ve çevreyi korumakla sorumlu bir emanetçidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-3/s9-1-su-enerji-tasarrufu.jpg",
+      "/uploads/lesson-images/6-tdb1-3-3/s9-2-cevre-bilinci.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "Peygamberimizin Örnekliği",
     "content": "<ul><li>Peygamberimiz dünya malına karşı mesafeli olmuş, <mark>sade ve mütevazı</mark> bir hayat yaşamıştır.</li><li>O, ashabına hırsla istenen malın hayır getirmeyeceğini öğütlemiştir.</li><li>Dünyayı geçici bir konak yeri olarak görmüş, ümmetine ölçülü olmayı tavsiye etmiştir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-3/s11-1-olculu-yasam.jpg",
+      "/uploads/lesson-images/6-tdb1-3-3/s11-2-paylasim-bereket.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

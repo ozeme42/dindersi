@@ -145,19 +145,34 @@
     "content": "<ul><li>İman; kelime olarak güvenmek, şüphe duymadan kabullenmek ve tasdik etmek demektir.</li><li>İslam dininde iman; Allah'ın varlığını, birliğini, peygamberlerini ve ahiret gününü kalp ile tasdik edip dil ile söylemektir.</li><li>İnsan doğası gereği yüce bir yaratıcıya inanma ve sığınma ihtiyacı hisseder.</li></ul>",
     "type": "content",
     "isPublished": true,
-    "title": "İmanın Anlamı ve Önemi"
+    "title": "İmanın Anlamı ve Önemi",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-2/s8-1-iman-guven.jpg",
+      "/uploads/lesson-images/6-tdb1-1-2/s8-2-kalp-ile-tasdik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "title": "İslam'ın İnanç Esasları",
     "isPublished": true,
     "content": "<ul><li>İslam'ın temel inanç esasları Amentü duası çerçevesinde şekillenir.</li><li>İnanç esasları Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere iman olarak 6 tanedir.</li><li>Bu esaslar birbirini tamamlayan ayrılmaz bir bütündür.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-2/s9-1-inanc-esaslari.jpg",
+      "/uploads/lesson-images/6-tdb1-1-2/s9-2-kainat-tefekkur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "content": "<ul><li>İman sadece dilde kalan bir söz değil, davranışlarla hayata yansıyan bir inançtır.</li><li>Güzel davranışlara salih amel denir ve iman ile salih amel bir ağacın kökü ile dalları gibidir.</li><li>İmanın olgunlaşması ve meyve vermesi için salih amellerle desteklenmesi gerekir.</li></ul>",
     "title": "İman ve Salih Amel İlişkisi",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-2/s10-1-salih-amel-agac.jpg",
+      "/uploads/lesson-images/6-tdb1-1-2/s10-2-iyilik-yardim.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "visual",

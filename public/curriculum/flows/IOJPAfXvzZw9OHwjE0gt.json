@@ -104,7 +104,12 @@
     "type": "content",
     "title": "1. İrade ve İnsan",
     "content": "<ul><li>İnsan; düşünebilen, karar veren ve davranışlarını seçen şerefli bir varlıktır.</li><li>Seçeneklerden birini bilinçli biçimde tercih etmeyi sağlayan zihinsel güce <mark>irade</mark> denir.</li><li>Yüce Allah insanı <mark>akıl ve irade</mark> sahibi yaratarak doğru yolu göstermiş ve tercihi ona bırakmıştır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-1/s7-1-irade-secim.jpg",
+      "/uploads/lesson-images/6-tdb1-4-1/s7-2-akil-ve-irade.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "2. Müslüman İradesine Sahip Çıkar",
     "content": "<ul><li>Müslüman hayatını gelişigüzel değil değerlerine göre bilinçli yaşar.</li><li>Öfke anında kendine hâkim olmak ve nefsine uymamak güçlü bir iradenin göstergesidir.</li><li>İbadetleri düzenli yapmak ve sorumlulukları ertelememek iradeyi güçlendirir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-1/s9-1-irade-guclendirme.jpg",
+      "/uploads/lesson-images/6-tdb1-4-1/s9-2-sabir-kararlilik.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "3. Zaman, Sağlık ve Emanet Bilinci",
     "content": "<ul><li>Bedenimiz, sağlığımız ve boş vaktimiz Yüce Allah'ın bize emanetidir.</li><li>Peygamberimiz sağlık ve boş vaktin değerini bilmenin önemine dikkat çekmiştir.</li><li>Güzel alışkanlıklar küçük ama her gün sürdürülen düzenli davranışlarla kazanılır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-4-1/s11-1-zaman-emaneti.jpg",
+      "/uploads/lesson-images/6-tdb1-4-1/s11-2-saglik-emaneti.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

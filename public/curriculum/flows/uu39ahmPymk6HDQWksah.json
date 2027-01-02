@@ -108,7 +108,14 @@
     "type": "content",
     "title": "1. Kur’an ve Sünnetin Hayatımdaki Yeri",
     "content": "<ul><li>İnsan, hayatını doğru sürdürebilmek için <mark>Kur'an-ı Kerim</mark> ve sünnete ihtiyaç duyar.</li><li>Kur'an Allah'ın emirlerini bildirirken, <mark>sünnet</mark> bu emirlerin uygulanışını gösterir.</li><li>Bu iki temel kaynak Müslümanları dünya ve ahirette <mark>mutluluğa</mark> ulaştırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-1/s8-1-kuran-sunnet-rehber.jpg",
+      "/uploads/lesson-images/6-tdb1-1-1/s8-2-yol-gosterici.jpg",
+      "/uploads/lesson-images/6-tdb1-1-1/s9-1-yuce-kuran.jpg",
+      "/uploads/lesson-images/6-tdb1-1-1/s10-1-sunnet-uygulama.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",
@@ -155,7 +162,14 @@
     "type": "content",
     "title": "2. Niçin İnanıyorum?",
     "content": "<ul><li>İnsan, doğası gereği yüce bir yaratıcıya <mark>inanma</mark> ve sığınma ihtiyacı hisseder.</li><li>Çevredeki tüm güzellikler ve düzen, Allah'ın <mark>kudretini</mark> ve varlığını gösterir.</li><li>İman etmek insanın kalbine derin bir <mark>huzur</mark> ve güven duygusu kazandırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-2/s8-1-iman-guven.jpg",
+      "/uploads/lesson-images/6-tdb1-1-2/s8-2-kalp-ile-tasdik.jpg",
+      "/uploads/lesson-images/6-tdb1-1-2/s9-1-inanc-esaslari.jpg",
+      "/uploads/lesson-images/6-tdb1-1-2/s9-2-kainat-tefekkur.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -188,13 +202,27 @@
     "type": "content",
     "title": "3. Mümin Kimliğim",
     "content": "<ul><li>İslam çağrısını kabul edip Allah'ın birliğine inanan kişiye <mark>mümin</mark> denir.</li><li>Mümin olmanın ve bu inancı dile getirmenin anahtarı <mark>kelimeişehadettir</mark>.</li><li>İslam'ın beş temel şartı bir binayı ayakta tutan <mark>ana sütunlar</mark> gibidir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-3/s8-1-mumin-kimligi.jpg",
+      "/uploads/lesson-images/6-tdb1-1-3/s8-2-kelime-i-sehadet.jpg",
+      "/uploads/lesson-images/6-tdb1-1-3/s9-1-bes-sutun-islam.jpg",
+      "/uploads/lesson-images/6-tdb1-1-3/s9-2-ibadet-hayati.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "content",
     "title": "4. Allah’ın Güzel İsimleri: Hâdi, Selam, Vekîl",
     "content": "<ul><li>Yüce Allah'ın en güzel isimleri <mark>esmayıhüsna</mark> olarak adlandırılır.</li><li><mark>Hâdi</mark> ismi insanlara doğru yolu gösteren ve rehberlik eden anlamına gelir.</li><li>Selam ve Vekîl isimleri Allah'ın kullarına <mark>güvenlik</mark> ve yardım sağladığını bildirir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-1-4/s8-1-esma-i-husna.jpg",
+      "/uploads/lesson-images/6-tdb1-1-4/s8-2-allaha-dua.jpg",
+      "/uploads/lesson-images/6-tdb1-1-4/s9-1-hadi-dogru-yol.jpg",
+      "/uploads/lesson-images/6-tdb1-1-4/s9-2-selam-vekil-huzur.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",

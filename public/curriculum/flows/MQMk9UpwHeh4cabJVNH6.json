@@ -121,7 +121,11 @@
     "content": "<ul><li>Yüce Allah'ın insanlara emrettiği ve insanların Allah'a karşı yapmakla yükümlü olduğu davranışlara <mark>ibadet</mark> denir.</li><li>İbadet etmek; Allah'ı yüceltmek, övmek, O'na boyun eğmek, itaat etmek ve saygı göstermektir.</li><li>Kainattaki her varlık kendi diliyle Allah'a ibadet etmekte ve O'nu tespih etmektedir.</li></ul>",
     "title": "İbadet Kavramı ve Anlamı",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s6-1-ibadet-anlami.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "clozeParagraph",
@@ -154,7 +158,11 @@
     "title": "İbadetin Amacı",
     "content": "<ul><li>İbadetin temel gayesi Yüce Allah'ın <mark>rızasını kazanmak</mark> ve O'nu hoşnut etmektir.</li><li>İnsan, yaratıcısının verdiği sonsuz nimetlere karşı <mark>şükretmek</mark> ve teşekkür etmek için ibadet eder.</li><li>İnsanın yaratılış amacı Rabbine kulluk etmek ve O'na itaat etmektir.</li></ul>",
     "isPublished": true,
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s8-1-ibadet-amaci.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "trueFalseList",
@@ -191,7 +199,11 @@
     "content": "<ul><li>İslam'da Allah rızası için yapılan iyi, doğru ve faydalı işlere <mark>salih amel</mark> denir.</li><li>Namaz kılmak, oruç tutmak gibi ibadetlerin yanı sıra tebessüm etmek ve ağaç dikmek de salih ameldendir.</li><li>Bir iyiliğin salih amel sayılabilmesi için öncelikli şart, kişinin <mark>iman</mark> etmiş olmasıdır.</li></ul>",
     "type": "content",
     "title": "Salih Amel Kavramı",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s10-1-salih-amel.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -238,7 +250,11 @@
     "type": "content",
     "title": "Vakti ve Şartları Belirlenmiş İbadetler",
     "content": "<ul><li>Dinimizde namaz, oruç, zekât, hac ve kurban gibi ibadetlerin vakitleri ve şartları önceden belirlenmiştir.</li><li>Namaz dinin direği kabul edilir ve kul ile Allah arasında bağ kurar.</li><li>Zekât ve kurban gibi ibadetler toplumsal dayanışmayı ve kardeşliği güçlendirir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s12-1-vakitli-ibadetler.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -271,7 +287,11 @@
     "title": "Vakti ve Şartları Belirlenmemiş İbadetler",
     "content": "<ul><li>Dua etmek, Kur'an okumak, ilim öğrenmek ve tespih çekmek belirli bir vakte bağlı değildir.</li><li>İslam'ın ölçülerine uygun olarak yapılan güler yüz göstermek, doğayı korumak gibi davranışlar da ibadet sayılır.</li><li>Helal rızık için emek sarf etmek ve aileye iyi davranmak günlük hayatta yapılan ibadetlerdendir.</li></ul>",
     "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s14-1-vakitsiz-ibadetler.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "trueFalseList",
@@ -308,7 +328,11 @@
     "isPublished": true,
     "title": "İbadetin İnsana ve Topluma Kazandırdıkları",
     "type": "content",
-    "content": "<ul><li>İbadetler insanın ahlaken gelişmesini, manevi olarak olgunlaşmasını ve kötülüklerden uzaklaşmasını sağlar.</li><li>Cemaatle kılınan namazlar ve hac ibadeti Müslümanlar arasındaki birlik ve beraberliği pekiştirir.</li><li>Zekât ve sadaka gibi yardımlaşma ibadetleri zengin ile yoksul arasındaki ekonomik adaletsizliği önler.</li></ul>"
+    "content": "<ul><li>İbadetler insanın ahlaken gelişmesini, manevi olarak olgunlaşmasını ve kötülüklerden uzaklaşmasını sağlar.</li><li>Cemaatle kılınan namazlar ve hac ibadeti Müslümanlar arasındaki birlik ve beraberliği pekiştirir.</li><li>Zekât ve sadaka gibi yardımlaşma ibadetleri zengin ile yoksul arasındaki ekonomik adaletsizliği önler.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-1/s16-1-ibadet-toplum-huzuru.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "miniGame",

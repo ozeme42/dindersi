@@ -110,7 +110,12 @@
     "type": "content",
     "content": "<ul><li>İslam dininde akli dengesi yerinde olan ve <mark>ergenlik çağına</mark> ulaşan kişilere <mark>mükellef</mark> denir.</li><li>Mükellef olan bir kimse Allah'ın emirlerinden, yasaklarından ve ibadetlerden doğrudan sorumlu olur.</li><li>Mükellef birey hem <mark>bedensel</mark> hem de <mark>zihinsel olgunluğa</mark> erişmiş kişidir.</li></ul>",
     "title": "1. Dinî Sorumluluk ve Mükellef Kavramı",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-3/s7-1-dini-sorumluluk.jpg",
+      "/uploads/lesson-images/6-tdb1-2-3/s7-2-mukellef-akil-bulug.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "timeLimit": 30,
@@ -157,7 +162,12 @@
     "title": "2. Farz ve Vacip İbadetler",
     "type": "content",
     "isPublished": true,
-    "content": "<ul><li><mark>Farz</mark>, Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetlerdir; terk eden günah işler, inkâr eden dinden çıkar.</li><li>Beş vakit namaz kılmak, Ramazan orucu tutmak, zekât vermek ve hacca gitmek <mark>farz</mark> olan ibadetlerdendir.</li><li><mark>Vacip</mark>, farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetlerdir.</li><li>Kurban kesmek, fıtır sadakası vermek, bayram namazı ve vitir namazı kılmak <mark>vacip</mark> ibadetlere örnektir.</li></ul>"
+    "content": "<ul><li><mark>Farz</mark>, Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetlerdir; terk eden günah işler, inkâr eden dinden çıkar.</li><li>Beş vakit namaz kılmak, Ramazan orucu tutmak, zekât vermek ve hacca gitmek <mark>farz</mark> olan ibadetlerdendir.</li><li><mark>Vacip</mark>, farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetlerdir.</li><li>Kurban kesmek, fıtır sadakası vermek, bayram namazı ve vitir namazı kılmak <mark>vacip</mark> ibadetlere örnektir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-3/s9-1-farz-ibadetler.jpg",
+      "/uploads/lesson-images/6-tdb1-2-3/s9-2-vacip-ibadetler.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "description": "Aşağıda verilen ibadetleri dini hükümlerine (Farz veya Vacip) göre doğru kategorilere sürükleyiniz veya dokunarak yerleştiriniz:",
@@ -234,7 +244,12 @@
     "type": "content",
     "title": "3. Sünnet ve Müstehap İbadetler",
     "isPublished": true,
-    "content": "<ul><li><mark>Sünnet</mark>, Peygamber Efendimizin farz ve vacipler dışında yaptığı ve tavsiye ettiği ibadetler ile davranışlardır.</li><li>Peygamberimizin devamlı yaptığı sünnetlere <mark>sünnet-i müekkede</mark>, bazen yapıp bazen terk ettiklerine <mark>sünnet-i gayrimüekkede</mark> denir.</li><li><mark>Müstehap</mark>, yapılması güzel karşılanan ama zorunlu tutulmayan, Peygamberimizin ara sıra yaptığı ibadetlerdir.</li><li>Sabah namazını aydınlıkta kılmak ile nafile namaz kılmak ve nafile oruç tutmak <mark>müstehap</mark> kapsamındadır.</li></ul>"
+    "content": "<ul><li><mark>Sünnet</mark>, Peygamber Efendimizin farz ve vacipler dışında yaptığı ve tavsiye ettiği ibadetler ile davranışlardır.</li><li>Peygamberimizin devamlı yaptığı sünnetlere <mark>sünnet-i müekkede</mark>, bazen yapıp bazen terk ettiklerine <mark>sünnet-i gayrimüekkede</mark> denir.</li><li><mark>Müstehap</mark>, yapılması güzel karşılanan ama zorunlu tutulmayan, Peygamberimizin ara sıra yaptığı ibadetlerdir.</li><li>Sabah namazını aydınlıkta kılmak ile nafile namaz kılmak ve nafile oruç tutmak <mark>müstehap</mark> kapsamındadır.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-3/s11-1-sunnet-ibadetler.jpg",
+      "/uploads/lesson-images/6-tdb1-2-3/s11-2-mustehap-guzellik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "cards": [

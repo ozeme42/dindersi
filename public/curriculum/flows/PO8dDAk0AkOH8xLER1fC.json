@@ -106,7 +106,12 @@
     "title": "İbadetin Temel İlkeleri: İman ve Niyet",
     "isPublished": true,
     "content": "<ul><li>İbadetlerin Allah katında geçerli olması için öncelikle <mark>iman</mark> etmek gerekir.</li><li><mark>Niyet</mark>, yapılan bir işin ve ibadetin amacını belirlemek demektir.</li><li>İbadetler yalnızca <mark>Allah rızası</mark> için yapılmalı, gösteriş ve çıkarlardan uzak tutulmalıdır.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-2/s7-1-iman-ve-niyet.jpg",
+      "/uploads/lesson-images/6-tdb1-2-2/s7-2-kalbi-niyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "questions": [
@@ -153,7 +158,12 @@
     "type": "content",
     "isPublished": true,
     "title": "İbadette İhlas ve Samimiyet",
-    "content": "<ul><li><mark>İhlas</mark>; ibadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmektir.</li><li>İbadetin özü, kalpten ve içten gelen bir samimiyetle yerine getirilmesidir.</li><li>Peygamberler, zorluklara rağmen dünyevi çıkarları reddederek <mark>ihlaslı kul</mark> olmanın en güzel örnekleridir.</li></ul>"
+    "content": "<ul><li><mark>İhlas</mark>; ibadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmektir.</li><li>İbadetin özü, kalpten ve içten gelen bir samimiyetle yerine getirilmesidir.</li><li>Peygamberler, zorluklara rağmen dünyevi çıkarları reddederek <mark>ihlaslı kul</mark> olmanın en güzel örnekleridir.</li></ul>",
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-2/s9-1-ihlas-samimiyet.jpg",
+      "/uploads/lesson-images/6-tdb1-2-2/s9-2-riyadan-kacinma.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "blanks": [
@@ -186,7 +196,12 @@
     "content": "<ul><li>İbadetler, Hz. Muhammed'in (<mark>sav</mark>) açıkladığı ve uyguladığı şekliyle yapılmalıdır.</li><li>Peygamberimizin söz ve davranışlarını takip etmeye <mark>sünnete uygunluk</mark> adı verilir.</li><li>İslam'da az da olsa <mark>devamlı</mark> yapılan ibadetler Allah katında en sevimli amellerdendir.</li></ul>",
     "type": "content",
     "title": "Sünnete Uygunluk ve İbadetlerde Devamlılık",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-2-2/s11-1-sunnete-uygunluk.jpg",
+      "/uploads/lesson-images/6-tdb1-2-2/s11-2-ibadette-devamlilik.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "flashcard",

@@ -104,7 +104,12 @@
     "type": "content",
     "title": "Beden Mahremiyeti",
     "content": "<ul><li>Beden mahremiyeti, <mark>tesettür</mark> ile sağlanır ve kişinin onurunu korur.</li><li>Giyimde sade, temiz ve edebe uygun tercihler yapmak esastır.</li><li>Gözleri haramdan sakınmak olan <mark>gadd-ı basar</mark>, ahlaki bir duruştur.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-1/s7-1-beden-mahremiyeti.jpg",
+      "/uploads/lesson-images/6-tdb1-3-1/s7-2-tesettur-olcu.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
@@ -151,7 +156,12 @@
     "type": "content",
     "title": "Mekân Mahremiyeti",
     "content": "<ul><li>Evler ve odalar özel alanlardır; girmeden önce <mark>istizân</mark> edilmelidir.</li><li>Kapı çalınırken doğrudan içeri bakılmamalı, kenarda durulmalıdır.</li><li>Aile içinde dahi nezaket ve izin alma kuralları güveni artırır.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-1/s9-1-kapi-calma-izin.jpg",
+      "/uploads/lesson-images/6-tdb1-3-1/s9-2-aile-mekan-saygi.jpg"
+    ],
+    "imagePosition": "left"
   },
   {
     "type": "clozeParagraph",
@@ -184,7 +194,12 @@
     "type": "content",
     "title": "Bilgi Mahremiyeti",
     "content": "<ul><li>Başkalarının özel hayatını merak edip araştırmak olan <mark>tecessüs</mark> yasaktır.</li><li>İnsanların gizli hallerini ve kusurlarını araştırmak mahremiyet ihlalidir.</li><li>Başkalarına ait bilgileri izinsiz paylaşmak ve yaymak doğru değildir.</li></ul>",
-    "isPublished": true
+    "isPublished": true,
+    "images": [
+      "/uploads/lesson-images/6-tdb1-3-1/s11-1-ozel-bilgi-koruma.jpg",
+      "/uploads/lesson-images/6-tdb1-3-1/s11-2-dijital-mahremiyet.jpg"
+    ],
+    "imagePosition": "right"
   },
   {
     "type": "miniGame",
